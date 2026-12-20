@@ -1,34 +1,28 @@
 {
- "gerado_em": "2026-12-20T20:09:08.121241+00:00",
+ "gerado_em": "2026-12-20T23:39:59.489650+00:00",
  "janela_horas": 50,
  "modo": "claude",
  "frentes": {
   "ECONOMIA": [
    {
-    "id": "858dec1584",
+    "id": "bd159abc46",
     "frente": "ECONOMIA",
     "titulo": "Agenda da semana: IPCA-15 no Brasil e inflação dos EUA guiam período encurtado pelo Natal",
     "resumo": "",
     "por_que_importa": "",
-    "nota": 7,
+    "nota": 6,
     "angulos": [],
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "ipca encurtado brasil inflacao pelo",
-    "busca_social": "ipca encurtado brasil",
+    "busca_contexto": "encurtado agenda brasil eua natal",
+    "busca_social": "encurtado agenda brasil",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
-    "primeira_publicacao": "2026-12-18T19:00:18+00:00",
+    "primeira_publicacao": "2026-12-20T14:40:00+00:00",
     "ultima_publicacao": "2026-12-20T20:00:00+00:00",
     "materias": [
-     {
-      "titulo": "Inflação no Brasil e nos EUA pauta a semana de Natal",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd0dGc3RweVlMMWJNSFdGS1huS290UW5PdUh6TkFXX3NzS1RmbmxMTzloaURjdFFSYWxHbjBwSTlJSVN2bElFUnlxMEVrRzFfMHprRGNWaWl6UnU0Nk1DLVN2MEk3QXlfM1RvNHJjeTZJVUhlUGFFYmI0TUtyVW5HREhNQXVaNExqanpaVDBPb1lOVm02X3dOWjd0MWVFVVJuU3JTRFI5Qlg?oc=5",
-      "fonte": "VEJA",
-      "publicado": "2026-12-18T19:00:18+00:00"
-     },
      {
       "titulo": "Ainda não acabou: IPCA-15 e inflação nos EUA; o que esperar da semana de Natal nos mercados",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN25KSFZnMWlSVkUwd0pPMWRLQ3dQMUFuQ25mN0x2V2dlb2JzX1hsb3ZUb01JSnJ2YmlSYUs2cUZBSU5xMVE1QlRkZklkdUxzMF9jTEt2bjc2ZTNUcUc1eEpJZHQzaGRBbHBDWnRWc0JLQ0xqaXN6NmgteTRhUlNmNU9pQU5BMF9TNkFSaDFELWl5elNCODFlLVFCa0ZrWHFlT2ptQk4zVW1pMEE0WEdyTTBnTkpRNXFUejdyd0pUQWhnSUk?oc=5",
@@ -53,211 +47,80 @@
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "ipca encurtado brasil",
-      "link": "https://www.tiktok.com/search?q=ipca+encurtado+brasil"
+      "termo": "encurtado agenda brasil",
+      "link": "https://www.tiktok.com/search?q=encurtado+agenda+brasil"
      },
      {
       "rede": "Instagram",
-      "termo": "#ipcaencurtadobrasil",
-      "link": "https://www.instagram.com/explore/tags/ipcaencurtadobrasil/"
+      "termo": "#encurtadoagendabrasil",
+      "link": "https://www.instagram.com/explore/tags/encurtadoagendabrasil/"
      },
      {
       "rede": "YouTube",
-      "termo": "ipca encurtado brasil",
-      "link": "https://www.youtube.com/results?search_query=ipca+encurtado+brasil"
+      "termo": "encurtado agenda brasil",
+      "link": "https://www.youtube.com/results?search_query=encurtado+agenda+brasil"
      },
      {
       "rede": "X",
-      "termo": "ipca encurtado brasil",
-      "link": "https://x.com/search?f=live&q=ipca+encurtado+brasil"
+      "termo": "encurtado agenda brasil",
+      "link": "https://x.com/search?f=live&q=encurtado+agenda+brasil"
      }
     ]
    },
    {
-    "id": "6c73d81dd4",
+    "id": "4089bbb188",
     "frente": "ECONOMIA",
-    "titulo": "Adiamento da reforma tributária: veja o que muda para as empresas",
-    "resumo": "Governo aceitou levar ao Supremo proposta que estende os testes até 1º de março e mantém PIS, Cofins e IPI em janeiro e fevereiro. Até a decisão da Corte, vale o calendário original The post Adiamento da reforma tributária: veja o que muda para as empresas appeared first on InfoMoney .",
-    "por_que_importa": "",
-    "nota": 6,
-    "angulos": [],
-    "ganchos": [],
-    "perguntas": [],
-    "hashtags": [],
-    "busca_contexto": "empresas adiamento muda reforma tributaria",
-    "busca_social": "empresas adiamento muda",
-    "empresa": "",
-    "raio_x": {},
-    "estrutura_video": [],
-    "primeira_publicacao": "2026-12-19T21:12:00+00:00",
-    "ultima_publicacao": "2026-12-20T19:17:51+00:00",
-    "materias": [
-     {
-      "titulo": "Adiamento da reforma tributária alivia empresas, mas gera dúvidas constitucionais, diz tributarista",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeFRhOERPcHRGaE5jNDItdDU0MkRkRjZXS3N0cTU2Z2JDejFOSnNXak5nMmpJbkUxaWVnTzBLVERwcU8zSHJIS2lXYUtDSWpNdlMtTUx6M1M3dm94Tkc3dE9rNW14dHVnVnpRcmN6TUZaUGZIN0hlRHg2Q2VnZ21GcmdXeHg3VkZ3Q3NRMFZEWUJFRktIeFB5OTEtTDNUQ1RQblo4R0xLVG9iOWJkTWIwQTR2c1hSQ2RNNFdSSGNqV014NXRTR1UtVG5MWlhySHfSAdQBQVVfeXFMUE9EX3NTemxEU3BCUDNnbTYyQWY5WU9LY0x4djdsS2F0T1lsZ2FQTHdxVlNJbEo5c2E1cl9nSlRTaGNmNmc2NVlUZENXU2h0WnRiVHU0Q19XYXBKSjBCX3lFaWFzMFJBRlNPenNRYW9jSzdnZHpkUXlqR0NkcXlsbi01eGZlTC1wOURtQ3BPUUprMjdIX3lUNElrM2pMRG1UWENqZ1NoU2JaVVBlUXBmYmFFelA0ZWltcHJNRFk3SkJxeVhOTHBrMS1kX0QtblVuV0ZkYUM?oc=5",
-      "fonte": "Estadão",
-      "publicado": "2026-12-19T21:12:00+00:00"
-     },
-     {
-      "titulo": "O que muda com o possível adiamento da reforma tributária, segundo especialistas",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWXBlZGRhbU5xQmtMZDBmOGxueWZJOXFsRDZEWDFhQ28yYkV5RDdzb3FMRE4wS3A5d3lSX2ZHWGxGUVN1b0tORHJhbkF3S0I5R3h1NWxxdGRWajdIdG9HVk9qRl9Nb1YybjFqczJURk5HMHpQQVZPOUpGODVRTGdzUW5YT3E2ZnREMFllMWFCVE9LMTlqTkFTWkxyblYxYkM5cmZvcG1pTF95WWZxQTR3WEdGaWVOWERobGVqQ2FFbGNXN2wy0gHTAUFVX3lxTE9fbmFLVDZrekstTGhQME5LZVVVOFEtX3lTNklmcGI5ZlFSSFk4ZS1PVC1VSWhrY2JLa1JkVXFsU0QzRExEb2NvSGRYejhHRDhsSEdQbzBSTGNKVTVDWGxvMmNFcHkxQlh2a2IwV0dIUjZuWkpvbUJTRjJrcVZfMGdyd0hWVVFZWGpqVWM2Yy1MRGFWZ2hBOFlETXBHVFAzZ3FDbXZzU0cxellYNWY0UVYtY1l4aXRJMV9PLUpNMlhCTFc2QXhkVkJNc2prMmNTYmE5d0U?oc=5",
-      "fonte": "Valor Econômico",
-      "publicado": "2026-12-20T12:23:46+00:00"
-     },
-     {
-      "titulo": "Adiamento da reforma tributária: veja o que muda para as empresas",
-      "link": "https://www.infomoney.com.br/business/adiamento-da-reforma-tributaria-veja-o-que-muda-para-as-empresas/",
-      "fonte": "InfoMoney",
-      "publicado": "2026-12-20T19:17:51+00:00"
-     }
-    ],
-    "contexto": [
-     {
-      "titulo": "Com adiamento improvável, reforma tributária aperta caixa das empresas e abre mercado para fintechs",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSnVDSE9Fc0hBbXJoWElqUXFlRnpmSkpFc1E2cU9wcjRrYUx1Z290RFVOWERuVzJTVTRPQVFtTTZBOWg5Q2Z2MzFTck15Zkx3cmZHODhSRDl6S0RsSE5ZTzl3N1hXdGo3Um1OeExwQW1yYlJsOEw2d3ZBQV9FUjNrWnp3YjU1c2VENEFkQ0JkVmFScXRPREJacl80LURfQ016QmZCcVJReEtvUldTcWk5dlE3VTJES3BRd0o2VkVzTnNMRW1rQzhLZnQxQTJBSGtPd0czZVNYUHN4MENOYVo3bEhFTExPU2cxR0pMYV9JV1hzUQ?oc=5",
-      "fonte": "Finsiders Brasil",
-      "publicado": "2026-12-15T19:13:28+00:00"
-     },
-     {
-      "titulo": "Adiamento da reforma tributária dá fôlego às empresas e pode evitar paralisação de vendas",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYVlrTEg2aXJHTzRrM1lpQXVsczRoSElOWV80QTFTa1FHN2hWenRQbmZJYjhOUEJ0Y3M2M2ZfRkxub0lMLVVIX3pQR0JGQ2cyUmYtcGRwLVlvckFNSllsVmJmeWM5dlFQYjJaT0R3VTRUY2tCRG9Vd1J3bHpDY2FnNF9jY2EzUzBjcFpTUnlEQ2NCaXZNMkxxeE5CMUhEckRUa2VXR2Z6Qld3aHYzNldUZ2czV0c5NGxPOEtsa1RRUnVKZHfSAcgBQVVfeXFMUHlYLTFEMXhGLWZ6R2lfTHlmaXQySC0tcDdURVRZOFJBODZaSzVSOUtsQlAwREhrdTZDRmhuelZHdFpDMjdoSEhtd1JKLUZkRmRsdkV6VVNVWFhrUWRyd1lvQU5oWExSZTZ3X1YwZXJNbzkzVWRkLTdWWTZ6LVQtRXZ2ZXBWSmNnWjYxWVRfVlVkVTFoeXhDYzVadktXaTEzQ0N5dzd0OEhpMVJHNmJTVko1NzJha3M0SG5iT2dFQy1sMU9nRmlSZXA?oc=5",
-      "fonte": "InvestNews",
-      "publicado": "2026-12-20T14:15:15+00:00"
-     },
-     {
-      "titulo": "8 em 10 indústrias pedem adiamento da reforma tributária, indica pesquisa da CNI",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNFVteXZSaExQTnlydHJEMlBSdU0zRVNDUTJZUTBsSXAwYklfbl9qZHlILTM3aDlqX0lBYkVtektKR0VLVzJrRW9BS1RndEdPSXpYWGVlMmJhRVVSUjZjUzJ6UVVDVGQyUml5MHJjTkFCQm9VVnU0ZHZYZE4zUlVETFpiWU42MjhzeXhsWGJxZ3ZlanJCaUhWblNOQlpjRFRONktUZi03M2I4THRFbGtXRGh3Ujl3bmVUMVRueGtDajRjUkVRUVhleXhQbTJkOTFUM0RtOHcwSQ?oc=5",
-      "fonte": "Agência de Notícias da Indústria",
-      "publicado": "2026-12-11T08:00:00+00:00"
-     },
-     {
-      "titulo": "Fazenda acolhe pedido para adiar reforma tributária para março",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcjhGVlBJcjlCdHdsTXBrVjVuYlo5Wlo1WEJ2UE9tOV96cm82ZjFSNDhyWVNfUGVjMkJOeldNb0FTUVBTaUx3Vy1JS2hOVjE3dlg5dENYRzhCUnNrR1VTazVBd25pZThvREw4YTNVXzE3bFhZRXRHOVcwUi00anhkSlo3aEt5WjV1VHhEa1hHYzBKTE1wS3R5ei1ZejhsMk04b2pWOEYta1kyLWVQcFJYY1dFRFk0ZjRmcmMxbVpFWUR1YVN4Vm9waURCLUpQelZUek0tVGRnSQ?oc=5",
-      "fonte": "Agência Brasil",
-      "publicado": "2026-12-20T17:45:00+00:00"
-     },
-     {
-      "titulo": "Reforma tributária e ajuste fiscal: o que muda para as empresas em 2027?",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNTVRbHVxeUhOQ0VRYk5PSXdBa3NSTWtMMTRMeXdsU1p6azdVOW5pakdkNzRUVWRUaEtZTGE4Ml8yN1pfckFJeWk4dE5zNnNXWFhlckFzSWRjcUtEUllibmNxczRILUFkSkNmUzdDM0o1dlA0Q2V2SVMyVF9haVVhMlhDTGNNVjB4MFVLRjV4cWZ4OE9XVUZlRXhEb2hLTUFVZjF0YXhwY2I2a3BUekFR?oc=5",
-      "fonte": "Migalhas",
-      "publicado": "2026-12-10T08:00:00+00:00"
-     }
-    ],
-    "videos": [],
-    "buscas_sociais": [
-     {
-      "rede": "TikTok",
-      "termo": "empresas adiamento muda",
-      "link": "https://www.tiktok.com/search?q=empresas+adiamento+muda"
-     },
-     {
-      "rede": "Instagram",
-      "termo": "#empresasadiamentomuda",
-      "link": "https://www.instagram.com/explore/tags/empresasadiamentomuda/"
-     },
-     {
-      "rede": "YouTube",
-      "termo": "empresas adiamento muda",
-      "link": "https://www.youtube.com/results?search_query=empresas+adiamento+muda"
-     },
-     {
-      "rede": "X",
-      "termo": "empresas adiamento muda",
-      "link": "https://x.com/search?f=live&q=empresas+adiamento+muda"
-     }
-    ]
-   },
-   {
-    "id": "551b8a1596",
-    "frente": "ECONOMIA",
-    "titulo": "STF aprova proposta que barra ‘pautas-bomba’ do Congresso",
+    "titulo": "Governo projeta impacto fiscal de até R$ 11,3 bi com adiamento da reforma tributária",
     "resumo": "",
     "por_que_importa": "",
-    "nota": 6,
+    "nota": 5,
     "angulos": [],
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "barra stf proposta congresso aprova",
-    "busca_social": "barra stf proposta",
+    "busca_contexto": "adiamento reforma projeta governo impacto",
+    "busca_social": "adiamento reforma projeta",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
-    "primeira_publicacao": "2026-12-18T21:34:00+00:00",
-    "ultima_publicacao": "2026-12-19T14:50:00+00:00",
+    "primeira_publicacao": "2026-12-19T18:59:33+00:00",
+    "ultima_publicacao": "2026-12-20T22:17:00+00:00",
     "materias": [
      {
-      "titulo": "STF tem maioria para aprovar proposta de Gilmar Mendes que barra pautas-bomba",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYnUwTklmY0FZRUJsRkszenlOWU9OTFV3UTNzLVRvT3NWakVPWHZkTllUNHk3clp0UVR0MG90VXdVVVRlMUFLeVVuREozOG0tcHRtazV2OWw0RVRYcU50QXNsQUMzMUhyTHNWNEhOTjRIUXZBeUVrZ01QUlQ2a2ZiTjh2VmUtV3pqd25hVlpZcG51cVRLcXZ2UnQ4eVFiY2ZfZ0pkTzlsR3RKejVHakRjNW1zR2VhU3JnMlZKUmwyOW9JbVRmYmhOX3dQQ0c?oc=5",
+      "titulo": "Governo propõe ao STF adiamento da reforma tributária para março de 2027",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb0REM1V0b2FReTBIRFVPS2J6Y2ZWeVQ1cVVFSklNT1NIS0Q5VDVCMHpuTlVJTGs0cnF3YjFFeFplMGFxNU0tMDJiSUZfbmpWVVo3Q1RJWkxtTWpUdmF0LWRteHpxUHBjbi0wWmxHTHR5aW44WS1sYm80VGV2ZUJlTU9vTEh4SzJackRpanFrWXVyWEo4c1JtbWxtTGlkSExQTVE?oc=5",
+      "fonte": "Exame",
+      "publicado": "2026-12-19T18:59:33+00:00"
+     },
+     {
+      "titulo": "Governo projeta impacto fiscal de até R$ 11,3 bi com adiamento da reforma tributária",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMUgxeHl1ZWRrTXFUMllpU3M4anR3eVNTUWthcEs2cXhmNjAwSUpYcVlXSm1RYTBLNi1OTi1aYTktczNYanByZEpKUm9qZjMyU2ZtTVhHenhUSjQzaGp4Y1NUTDZKeWM1bGVSei1DRmRFWXhSczZ5WUczTmxvbzFwTWtQUVE4SWpmRjBtcjVOWFNETXVQWWNWQTRvQmpSbDBvbU5NNUlNQTdqV09ualRfUERlSjZ5STBHNU05dXBaS19VS1o4NWlISEk5M3FKeGs?oc=5",
       "fonte": "Folha de S.Paulo",
-      "publicado": "2026-12-18T21:34:00+00:00"
-     },
-     {
-      "titulo": "STF aprova, por unanimidade, proposta para conter pautas-bomba",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUEctMElSMkRZZzJpVDNyWmsxN0ViYUFYbE1TbVpDdS1vcE1NNklqTmFNcTdTVU5lNWxiMTFYaFRzWjBDWFBXckJ4TFN1eF9jWThkNXJhU2d4U05ndWw2Vkp0RTBJT2RLdG5MZUl4aDVaOVc4X3dONEd3Rk9HZF9CX18zOF9xRkRDWWRFWENfZmZuc08tWV9HSEZKMkh1bjJkTkJzbEd0LU9abmd4U255RVhJbkhZUTFPWGfSAcgBQVVfeXFMTlU4bVlSRGJkWkxYVzFrOFg4MkpsTDZmcUhxV1VQb0twVzNGbGNhb25KbVI1LXZXWmFFQlliMkc4Z25wTlVHNmJDdGtDVWZUMklLdFRFb0FhZjdjdzlkLVpteU82dnpLNUZQdmhqbjk0NGFsczBYc0Jicl9GVmxEMXp6Z1dSZkRGTDlXTkZSMXltNzR3dm9CNDV0WGFvUGhuc1pzemgwd2NQWkMzcUJ6TGljbjRxWm5qMkloREZTMnp6T0tHMHROOWM?oc=5",
-      "fonte": "Valor Econômico",
-      "publicado": "2026-12-18T23:54:31+00:00"
-     },
-     {
-      "titulo": "STF aprova proposta que barra ‘pautas-bomba’ do Congresso",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTFfdkEzQk0zM2FpQ0FYUlhENHdRNWM1dTJsN3NlLVVvNlhCTF83cGJxM3lHYjhkYVdNT1lwOUxlZHB6SVBVWWxJcngtRWFJN3hmemNjWlNXczNXOV9taUNZX0dzMkJjNFRhM2twdFVZRldqN1NCVWZsZkJjQVpJWTZ5eTNZOUhoTnV1aUx6cFFpSlVyY0NOdUstZnDSAaIBQVVfeXFMT3d2ZjN4THh2azlCUncyRUZsTXpxWExaU0xlNkVxYzhmZ1dWVHY0Ykd5Zkc0T3A0RDd0OE9zWWxSeXFaVXA5TU1ZWUpSbUhSUm5neUswMDJnOE54QV9GaUp3QkhwbmVwbXNxMGw4R0FoUDZtSldnZ2VWZGE0WjVIeEd0MUoyaWg0dDRuWEtTazRSbG9oaWRIakh6V3FSMUtYNW5R?oc=5",
-      "fonte": "Estadão",
-      "publicado": "2026-12-19T14:50:00+00:00"
+      "publicado": "2026-12-20T22:17:00+00:00"
      }
     ],
-    "contexto": [
-     {
-      "titulo": "STF tem 6 votos para aprovar proposta que barra votação de 'pautas-bomba' pelo Congresso",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcUNvOHRqUkxRdnlXV3dhXy14WnZvNW1vVFV1aHhTNmlVY0t0YWZqako0WlVwN29yN3diREtEMm5abmZ6LVRqdmNXaEZTeGxqY3hkRERVVVpuWDd4QXNPcDBlZmY0VFptTFVQa1RxeEJZX1huRVYwQnJQSERnNnczVTRtVHZDUjhDbmJHeW1iZm02ZGx6ZDNwQXIyWTFjdm1pYWZHWk1FbXdzY1JxV2lEYVNPZ0JIUnRybmp0R2s4cmRNVkplZ2ZucnpfcEc2TExjMWhPRlpOV1LSAecBQVVfeXFMUDdlY1VDaHYxcGhjU1FQMDhHcktWQXNGNHdaU0ZiRlVRVTQ2N0xWS3dLelczOV9oMkhvOXZ3eDRGNTV0SXRydG5HemhyQW5pejlxd3Nkb0xydDFZS0ZXekxBQWhWUnVXelpVLUdKYmR4cnBvOGdzdEhlUGlVSzRFVkZON21WWGpZaElwY0dFeC1UR2dDME56eTZpQVYtYkRIMEVjWUcwYmEzSWN1MjBWSk51MnBPdWVnRXJpbGhOaHVKeFBfd3lMQUN1Nl9uUVVqazhORE42R2pxVkE3aUVkeWdoMk1MRnhB?oc=5",
-      "fonte": "G1",
-      "publicado": "2026-12-17T15:27:49+00:00"
-     },
-     {
-      "titulo": "O STF (Supremo Tribunal Federal) reúne oito votos favoráveis à edição de uma súmula para impedir que o Congresso Nacional aprove pautas-bomba. A proposta foi apresentada pelo ministro Gilmar Mendes e busca barrar projetos que criem despesas sem",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DVU5kOHZqZTZsY1BJckRJeUZGeldYOTh0VlE2NjhubUF1ZFdGWTBDR0F0N19TUW1nRGY4QkhsdTJMQlYxaXFBWEFNMnhRU2ZwVUE?oc=5",
-      "fonte": "Instagram",
-      "publicado": "2026-12-20T01:05:34+00:00"
-     },
-     {
-      "titulo": "Em meio a debate sobre salário, Fachin defende responsabilidade fiscal",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcE9FNy1pTzZLZjJOVDZTUnVaeFczSExRNGN0aG8wT1d4SVhZZFFlVmVfWkN0TUs3ZEtxaGM0OHJsamNRWGQ0SHFzVTRGbWtzeHZLYW1QTkZnTFl2V3pEUE4wcUF5eWZMTVBWUHl5VVRZdDZyYmh4ZUs0T09jb0RfXzlhOGNfa05PWjk2TjA3NGJNWi0tcGEteVluTURBLTdUQ2xxX3JJSXFJVzg2Rmt5OHBUVUFtSEFKanloczhjb3F5Zw?oc=5",
-      "fonte": "Agência Brasil",
-      "publicado": "2026-12-15T14:34:00+00:00"
-     },
-     {
-      "titulo": "STF aprova regra que proíbe “pautas-bomba” no Congresso sem previsão orçamentária",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNWUxYnpSSlJSNnBqTm5zRi1QTGZUZ21UVi16dk44SFBERWhFaGU5V2ZvMmdfMFZlT3pqVlE0STNjUXdZako1dzFYZTZ3VmQtdS1hcm1kOFRkM3JMdF9fNXY2b1pfR0o4ZlZueTN0QnFGcElBeTFSS1BYTVpHQkh6S05nclRRLU5iXzU1bzlxSmVQWEFZeGtlQVNTWkhWT2UyWlRNV1pMVFgxM2h0Z2lpYjYteHFxUQ?oc=5",
-      "fonte": "Gazeta do Povo",
-      "publicado": "2026-12-19T01:45:00+00:00"
-     },
-     {
-      "titulo": "STF forma maioria para barrar ‘pautas-bombas’ do Congresso Nacional",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdURxSUdvV0FhSldBZFRoTVcyODJLMU9XVS11Z3hhaFpydXI4ZGwwbmxhQkU2dENtcUx0ZV9ZSEFCcENhcUROdkpXNjJjYXBvemFRNFZoeHI5R2dtRXNDeXF3dnBwdHhKcE9OOElpeko0QzI5SDIwck5GN0tWWTFRVXg2U2F3bURxd0EwNlZhSFpoLXlrZlZ2b0Zoaw?oc=5",
-      "fonte": "amazonas atual",
-      "publicado": "2026-12-17T18:10:00+00:00"
-     }
-    ],
+    "contexto": [],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "barra stf proposta",
-      "link": "https://www.tiktok.com/search?q=barra+stf+proposta"
+      "termo": "adiamento reforma projeta",
+      "link": "https://www.tiktok.com/search?q=adiamento+reforma+projeta"
      },
      {
       "rede": "Instagram",
-      "termo": "#barrastfproposta",
-      "link": "https://www.instagram.com/explore/tags/barrastfproposta/"
+      "termo": "#adiamentoreformaprojeta",
+      "link": "https://www.instagram.com/explore/tags/adiamentoreformaprojeta/"
      },
      {
       "rede": "YouTube",
-      "termo": "barra stf proposta",
-      "link": "https://www.youtube.com/results?search_query=barra+stf+proposta"
+      "termo": "adiamento reforma projeta",
+      "link": "https://www.youtube.com/results?search_query=adiamento+reforma+projeta"
      },
      {
       "rede": "X",
-      "termo": "barra stf proposta",
-      "link": "https://x.com/search?f=live&q=barra+stf+proposta"
+      "termo": "adiamento reforma projeta",
+      "link": "https://x.com/search?f=live&q=adiamento+reforma+projeta"
      }
     ]
    },
@@ -272,8 +135,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "crescimento participar trabalhadores presidente inflacao",
-    "busca_social": "crescimento participar trabalhadores",
+    "busca_contexto": "continuar pais participar presidente vou",
+    "busca_social": "continuar pais participar",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -295,57 +158,57 @@
     ],
     "contexto": [
      {
-      "titulo": "Presidente do Fed vê crescimento ‘modesto’ da força de trabalho e inflação ‘alta demais’",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTW1mV2RqS2U3eE83cWYwamR0c1g1Z2Z4T3hkRHVtdW1OdkNYUU9RR2dfLXBDNXNGZHRkTlRZWmw2TnNKbkNkdVVfaVpNWTNxMHM4NEJPSmNzSEFyQm5jQUpqZEZuNDFfN2puTnVvcThDLXVUbno4ZmxQVkRRLXh5YV9kcjhxRnp3UmZRM05MMWMxZzRSakJ2ZURrU3hFZkx2bVhvUE5MSlpUUTViSU9MSnpSdHR6QVYtUThqR2lZTHB3RWl3R1pVR0JSM2Rrb1JqVm5qaWNSZkpJd9IB6AFBVV95cUxObnoyMUNWaG84eEVmSlN0TlF1dEdZWDhEbmxmUkxBYUNWTWY5TjJXbUJfLVBoNzB0ZHFXWkVlMjF0anJ5VUJOQ1RnZFU3cDhRaXZJeENzRWVTTGZUeF93bmJwRnJ5cjg3R214enZWc083T2pPUDFzb3l3cko1eTMycXlPT3RfN29JR1IwSlBSVHZDNWxaRTZjbXZMVGttakFoWU94Nm9WdkZGRWFpUWFLbk92cUZNNWJSMDQ0NUMtTkhWWWdQaUlyZFVvazNBY3RFYlAyZWl0SjlvSjFzbWVURlBUTGZVdFJ3?oc=5",
-      "fonte": "Valor Econômico",
-      "publicado": "2026-12-09T08:00:00+00:00"
+      "titulo": "'A gente vai continuar investindo na educação', diz Lula ao participar da Corrida e Caminhada MEC 2026",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRkRfbFpEVFllSXhxNmRRaFVGU05Dd3o0djYxdTNadnNTdkd0ZlFsNmp4NnE0a19qU2lIWndCMlZ0OExVUS1fUmViclMwM2FFMmMxVTAzTjBGNUpaa0VCNEJIeXppOFFKaEFiYVUySWZxaUhmZnF0eDZuLU5JOHVIZlllNTFVZWRIU0Y5ZVFxazlINHh1UVNHOTVRRF81Uk1NU04ySzRSNjJwV0IzaWtKQVRkYTI5Sk00dVpuQXJ5SVVOOVhnaXY2Qi1adnZKSExzTDJ3NTAxYzBNRXJuQVE?oc=5",
+      "fonte": "Agência Gov",
+      "publicado": "2026-11-29T08:00:00+00:00"
      },
      {
-      "titulo": "Algumas partes do Brasil cresceram, mas em que contexto?",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOWRDRUlQVldEWmtaRkhLQUFkSVhCWWszcF9XXzViV1RzaVJqbTlCTjYtZHVMMENtUEpKLXlaVnhjeHhsRG1EUS1temNJVUZ2VmYtQm1faFhlU3M4amI2dzVSYjR3eHdXTDJQdWVESlUzVEU0cXdWRVJJSDBzU3lkMjNKRU0xN1p3ZEttNklfWQ?oc=5",
-      "fonte": "Fundação Getulio Vargas",
-      "publicado": "2026-11-24T08:00:00+00:00"
+      "titulo": "No Senado, presidente do CFC defende qualidade do gasto público e protagonismo da contabilidade nas decisões do país - ::Conselho Federal de Contabilidade::",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNjFxdE5JQWNub1llbk5hOWg4OFpHUWJ0Z2UtYTlSZUlPbmVlVXpwQ2pKRzVLUkVKMHhoZmwwNXNvTy1HSW0xSTAxTWdIZzFKWEhoUmtJV1ZZT2dlZzdvNmVOVmhDYVVrN0o4VmNtTTBaZzVTalNmN2FHSnNOMlUwX0RHZ0tQa3FZU3hKUkV1bm52RGNoTnZrdjY4dUkzRnR5U2hUdDhXOTRzQTdBSmNhcHI1OVU3SGFwMlNaNDMyX2tqVzlJSHZJdWxicmhSRTR3VXVoUklsVzZSaGwx?oc=5",
+      "fonte": "::Conselho Federal de Contabilidade:: |",
+      "publicado": "2026-12-10T21:58:21+00:00"
      },
      {
-      "titulo": "Galípolo defende rever regras fiscais sem cortar programas sociais",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS21XU0EycEFSMElaaW1zbEhVd3o1V0t4MWM3WVNqajluMWZoQjI1Z0R4YjYzUG94THFfSkxuNHRiN3owUVBCSGRQQmxjOHBhcTFkbTBObUw4RHdZSFNKMmxuNXlFQjZFLTRYNWY5bzZzYU5wOFZXbnB6ZzVwTUJScnVReFJIZlpyU09MWjk4eGVqWFR1V1I3WGR2WkFoM2FSaFpEOV9QQUotbUx5djJQYjhURnExRUU?oc=5",
-      "fonte": "Congresso em Foco",
-      "publicado": "2026-11-23T08:00:00+00:00"
-     },
-     {
-      "titulo": "Salário mínimo será de R$ 1.743 em 2027, com alta de 7,5% e ganho real de 2,5%",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSXNhTWRQSS1nR21UdTQ5THl0MEhEX1FhYzlzWHJmVm1QV24zc0FNdmZxNjItZUhHQ0EyTXd4QWJLbWVrRXJMdklPb29KdkVGUjZidm02cnpyRTRfQzk4bnZDeVhucmRWNTBLWlc4T1Y5UktJOFVxN1cwYmdfenU2YWstOGtQeGFibk1XekFWalo0X0txNEQwX2dRUmQ3Z1ItOHd5TQ?oc=5",
+      "titulo": "Lula diz que não haverá retrocesso em quarto mandato e que investirá em educação",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXhaNFNBUWdWRHhJYjFVcXVIYXV2QWpFeFVDaU53S0JhSTJtMjY3dGk4ZlFhZ0xwUEk4VVV0Vk1JSjhTMHdDSVNaUGtmREZOVXVIOVUwTTlkR3VlVTRKamRtaUV4MjU3UEhEYnNLekJKOEtzM01vMDBBS2tHWmpvSkJYaERlODN1Z3MybVhicmJxdU1qdnN6VExGVlREeU0zRHNJODh4V0ZGQ21FY1NES2tyc29SZDZRdGo0dkNVVzZTZw?oc=5",
       "fonte": "Brasil de Fato",
-      "publicado": "2026-12-18T14:13:00+00:00"
+      "publicado": "2026-11-29T08:00:00+00:00"
      },
      {
-      "titulo": "Salário mínimo 2027 deve subir para R$ 1.743, com reajuste de 7,5%",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KZXpfZ2toT194T1FFTXBDY0hPeDNxUTA1RTJyNHpuNTJSeXdTZEdJQU5mRmRCUzg0Y1BCN0w3enBQVDktaFhOdUJ1YUl3UEZ2ZkJFYl8wT1NCN0FJVUhEOUZESC1BTjdVNXBGa3RQNA?oc=5",
-      "fonte": "TVT News",
-      "publicado": "2026-12-18T18:18:55+00:00"
+      "titulo": "Inscrições abertas para a 5ª Caravana do FNDC pelo Direito à Comunicação - Sinpro-DF",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd2lSblVjRy1xTHJKLW9Qb0RuTjJQTE1MaTlVdk5PejhQdE1GREVPU1ExQnMtcEpxV1N6UFFQSzNUYmY4dEtlMjN6TlRzR1hMZlpOVGpkanBhbTZFUjBXZUFxU1dTWUZMazdBbkhFY1dFdUhsdnB1dTE0S0xzb0Jya2lTREF6bUg2UWs1TWp4cFlvSUkwLXZSR0NJUU5FUm56MWI0?oc=5",
+      "fonte": "Sinpro-DF",
+      "publicado": "2026-12-08T22:28:45+00:00"
+     },
+     {
+      "titulo": "Lula participa de corrida do MEC e diz que vai continuar investindo em educação no quarto mandato: 'Será o mandato da minha vida'",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSnlYaGRKOU1KTHhNaXFaelRJb2xGamN3VzcxNEcyQTRFRFM5UnZ1M2c3bVNZZFpIV09tdUN6VGdpYUdXYWh3TU1rUy1PWURiOWdNcTYxM3NoRzQybERhSzZyVE5fTjJjVmlPc0dPUlB6T2Q1NVVrRzNrQkNDdkhFUmtMSEpFUnFzREdwSFVaQVJaQjktMi0yQWFJZm9UMGFGQUUzSG5BZFZYejlpUXNEaDdqVVNhNWZGY19pMXR2d2x3ZVI2U3NaN0ZiYjNOU0Z0Q2pHb1g0Q09zWEJ5MmZ5SzBFMlVINFFuSUFxczl0aXpORWw0N2t2Sm5FTVZCbWZPRXJhamFuSTd0ZGJkVnfSAZwCQVVfeXFMTUExY3RET0wtZHV2N2tTcVl3d1plRFZaYl82RzhKblppVl94MGR3ZVpkdzZOVUpxMUxKSlllN1ZrRUt5bmthZmozZFdFcFhpSTlqYl82YV9IZTF0aFVZZDlscVlSaEtubnlLWlBmams4U2tKUjRBRjZnRHhPdk1QLVl0OE83elg0TGEtSnkwTGVFQWx4VlUwZUswdWJiU1JjNl9tVTcyWU5lR01hSjUwQVotWmQ3NkVYMk51NkVCbjhOVHBNYlJBRmJMLXhuQ3hYNjlNUXdDVWxsYkFEQ1czelZPR0U4R3VZYi1TRWt1a3JYRzUxSVZSR1pCR3hnUERmM2lVb0NMX2k1cmRrQXMtQWc2Z1VLVUpRMk5DUTY?oc=5",
+      "fonte": "G1",
+      "publicado": "2026-11-29T08:00:00+00:00"
      }
     ],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "crescimento participar trabalhadores",
-      "link": "https://www.tiktok.com/search?q=crescimento+participar+trabalhadores"
+      "termo": "continuar pais participar",
+      "link": "https://www.tiktok.com/search?q=continuar+pais+participar"
      },
      {
       "rede": "Instagram",
-      "termo": "#crescimentoparticipartrabalhadores",
-      "link": "https://www.instagram.com/explore/tags/crescimentoparticipartrabalhadores/"
+      "termo": "#continuarpaisparticipar",
+      "link": "https://www.instagram.com/explore/tags/continuarpaisparticipar/"
      },
      {
       "rede": "YouTube",
-      "termo": "crescimento participar trabalhadores",
-      "link": "https://www.youtube.com/results?search_query=crescimento+participar+trabalhadores"
+      "termo": "continuar pais participar",
+      "link": "https://www.youtube.com/results?search_query=continuar+pais+participar"
      },
      {
       "rede": "X",
-      "termo": "crescimento participar trabalhadores",
-      "link": "https://x.com/search?f=live&q=crescimento+participar+trabalhadores"
+      "termo": "continuar pais participar",
+      "link": "https://x.com/search?f=live&q=continuar+pais+participar"
      }
     ]
    },
@@ -360,8 +223,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "lula manter reajustes inflacao acima",
-    "busca_social": "lula manter reajustes",
+    "busca_contexto": "reajustes manter lula inflacao acima",
+    "busca_social": "reajustes manter lula",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -383,10 +246,10 @@
     ],
     "contexto": [
      {
-      "titulo": "Lula: aumentar salário mínimo não empobrece o Brasil, mas melhora a vida do povo brasileiro",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcFdIWEtiOGNEVTF1Z29BbDl5S1I3Wi1KVDZZRXI2OVlxX2lQWk94MVRURU1lWGR2cHM3REJfNldELXhHWG1CY1liSmVHcUs3TldlcHc0enh6a3h0TUNFZXozclBnM1FRVU5xSk5Wdjg2dXpucDl0eGlTTWQyOU9reEFjQ1hCc3lscUtyUEJSTnpPY2lDWm1oc3BFQ0NtbDVfVlZEWVN1QUJhMjYtTnlqUGVvbHg2eENKUHI1OWVRU0NmQTcwQzdBVkpSYWFVUThpbm9lbHdFN3NRQm1CUFprd1ZNaTFBbzNnNnE4cFFOSQ?oc=5",
-      "fonte": "UOL Economia",
-      "publicado": "2026-12-20T15:33:00+00:00"
+      "titulo": "INPC: inflação que corrige salários acumula 4,89% em 12 meses",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRkJ4NGFIVWZ2cmFzVnhQY0pZLVRISFVvc2RRX3NHSnNISGJpbGU2MFBLclBnbXIwckU1bXdSb043S3NhTXctWl9Bb3VVLTZiY3ZmZU9SM3Fvck9YNGdZbFgxeVF4YmdWSDJtSVg4UDYyUkZLWkE5Z0RQVHhyZFZDZ2Y1RVN0bjhCcWptTkdtUEFuQzd6UHpuTmx0bWJHSnNnaWh1bDRJQXI2cHVtRllvOXFIQUphWnc?oc=5",
+      "fonte": "Agência Brasil",
+      "publicado": "2026-12-11T08:00:00+00:00"
      },
      {
       "titulo": "Pacote de ajuste fiscal de Lula: produtores rurais ricos, bancos e Big Techs vão pagar mais impostos; entenda as medidas",
@@ -401,39 +264,39 @@
       "publicado": "2026-11-23T08:00:00+00:00"
      },
      {
+      "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOGdGbTlVcFdtMnVHS0dCZWRLdVRNam94a3Y0MXp2VmtFR0NxOGhKSUlLcm5LNkdxZ24yZmxfVHoxcXpGZEwtOXpZVDFXZ1FKWXJYVHRJVXpVVlNFOE13TExMUGdTTF9OMWM5SFl5T2N4dzVXLXdWX3ZEbmRzOWhqdURXS2JuRlJ6R1QzNHdVbVBZcmx0bk1EczFJNHFhR1RWOXdqVV9jdWt6aTV4WDMyeGFqS2c3YkdVR0Zfc2xRa2c0U0Q2UWtrNzhrMnI0X1MtdUI2aUhCUWVnRl9ZZlpfbEI3b9IB8gFBVV95cUxQbzdCWk5BZVJpenk2MERsa1RhUWt5TU45N0VFNGx3TG4tY0lpZVBmUnA3NWdWSVZJLWh5TlRUbWp4UGZfbGFaRnMxVXdyVndFWHllN25zYzhOUENNX01oc1cybTRIWDZjWHlLck5od1hMZHdtMTJGU0xoV0FTR2RYdGhsTHBNbHM0VnQ2Slkzb1JZMHJud2N2REZNSjc5bU42Tl9XLVhhTlp4S2tJUnVrUkNQNHM4VjB1TmdUN1psYmpncmJodUxOaUlldTktWl9JZTVwZ25RSkc4ZXN6ZVJuSVVMQmhJaGg5cjBTRDR5Yjk0dw?oc=5",
+      "fonte": "G1",
+      "publicado": "2026-12-18T11:29:35+00:00"
+     },
+     {
       "titulo": "\"Vou continuar aumentando o salário mínimo acima da inflação\", promete Lula",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ3Y0WHpFdXJWTlFLTVZqcFJNVlU0SnpWTVZWR192X3BvbE12dWQ5TFFwOWd3VDBwOWtkQnB6a3JQTHpxR1lmUnNDUjBpYkdzZ29SbkdlM0ZhZWM4VmpGZmhlNVYwUWwzZnZ1SHJyajlYT0lXQ0s5dkhEcWV5SDF2RFRlNy12MlVJdVplMHZnTW1SSXd6YnpiN0h0aUhLMzJVQ3NQeWJMeTZZdw?oc=5",
       "fonte": "Metrópoles",
       "publicado": "2026-12-20T16:48:00+00:00"
-     },
-     {
-      "titulo": "Em meio ao ajuste fiscal, Lula diz que enviará ao Congresso projeto contra supersalários",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fQUVySmk0c1JmU1lKS2M4RWVuYklJQTlkUG93SF9YNVBncGhKZ08xZ2hteHdnc0VIOGltUDFwSlNaLTg3ZkNGcS15aFRybWRYdU05R05wdmFIVnJnZ3F2M29oNzlkZ1MyZm1ndVdxWTdXTnFDQXFtcdIBfkFVX3lxTE51OXVGWXBrdmpoY2dkQXRWOThmQi13RGo2RFU4V2UxNENPWFZqZEdnX0JwS2NPUnhmNGFVRkNpOG1oTlVGSWllbFFhdzVYZzlmdW1DeVlRLTRPNzAyREdnXzI2eEc1eFd0WE5tZmVfeXV6OWIxRUVKQ3p6dEpXUQ?oc=5",
-      "fonte": "InvestNews",
-      "publicado": "2026-12-12T16:40:06+00:00"
      }
     ],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "lula manter reajustes",
-      "link": "https://www.tiktok.com/search?q=lula+manter+reajustes"
+      "termo": "reajustes manter lula",
+      "link": "https://www.tiktok.com/search?q=reajustes+manter+lula"
      },
      {
       "rede": "Instagram",
-      "termo": "#lulamanterreajustes",
-      "link": "https://www.instagram.com/explore/tags/lulamanterreajustes/"
+      "termo": "#reajustesmanterlula",
+      "link": "https://www.instagram.com/explore/tags/reajustesmanterlula/"
      },
      {
       "rede": "YouTube",
-      "termo": "lula manter reajustes",
-      "link": "https://www.youtube.com/results?search_query=lula+manter+reajustes"
+      "termo": "reajustes manter lula",
+      "link": "https://www.youtube.com/results?search_query=reajustes+manter+lula"
      },
      {
       "rede": "X",
-      "termo": "lula manter reajustes",
-      "link": "https://x.com/search?f=live&q=lula+manter+reajustes"
+      "termo": "reajustes manter lula",
+      "link": "https://x.com/search?f=live&q=reajustes+manter+lula"
      }
     ]
    },
@@ -448,8 +311,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "crescimento 2027 meta brasil inflacao",
-    "busca_social": "crescimento 2027 meta",
+    "busca_contexto": "brasil juros elevados 2027 limitar",
+    "busca_social": "brasil juros elevados",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -471,121 +334,57 @@
     ],
     "contexto": [
      {
-      "titulo": "BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDVXQnN1NzlJRzFraUJ4eXBReHEyUVdDZVBzUi0wc1FDb3Nuc0pNNm1zYTZmUDA4bGhLOGdpOHEyeVVsamVlYlJwaG8tSDhORlFlUk9JUjhKaG01VlVfcGF2YkJRZmVPUjZ2LU81Q2VWdEl2SHoyVExwUWdvUmZfSUkzaDMweHAzZzlDc256RWEzRmZuVXo4LUVicjlSUXhoNm1jT2NkMllUNjdOVE9yS1NpY21aNnRVblhR?oc=5",
-      "fonte": "Agência Brasil",
-      "publicado": "2026-12-17T13:44:00+00:00"
+      "titulo": "Juros Altos Esfriam a Economia e Colocam Crescimento de 2027 em Xeque",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbkFSTVBPdFpOd1U5RGs2dWs0bjZ4TW14MXJ6TG9UT0hWRUVZNTVMZS1fVzlaOVBnQkdOMGFERk15RjJBZmFZRGpBWmdfMXM4bm9Ya1p0Y1NNMEloX2hnYWtaeDFCSzFNWnBySUVyUXItNmdfVFRSMFNieEJEODVaWXllYzFFNzFrVnFhenpoai0?oc=5",
+      "fonte": "Forbes Brasil",
+      "publicado": "2026-12-02T08:00:00+00:00"
      },
      {
-      "titulo": "Governo prevê inflação no teto da meta em 2027 e reduz projeção de PIB para este e próximo ano",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNVk4VzlBd3FyTGM1Z21acURNdlkzT2lPRDN0TkNyVUl4SXNUU0ctNHhhQnEta2RPXzVUdUZWbzJLZmJycG05T1QwZVJBdVNPV1BLX2RGZ0NlQVgzUEVYeDczY25xd2VTX2NneVVKYlNoZVhlTG91TUFKSmgwQzlxWGQ5Zm1sX2I1MzFPaEZHY1Azd2hCajNNVmY2TFVKakNOQWxMM2xHRkFQZ1loY0pGWTM4U0p5aUpNc2gzVnYtU2c1VjZ1OC0wLTRpeDNRVWU1SUwzbjZqRWNrU2xRdzRCVVE1TklsMFhI0gH3AUFVX3lxTE12MUtnQks1T25UR092aFpvaUdUczgxQ0N5QTlxMkJhSW5VczZIWW5HZm9zUGt5SUxDUE9kNUNPRGtSVzF3SzlfUGFvZVFfV0NRM01TYTlTeVpnajdhbEY2UVRpTGo5WTB4M0M5cXNyaEh2UHljcjhQZk1WT1RRdTNzYS1EMVJ3M3Z3bTJWZWl6V3l6cUEtRzJibEEtVnVLMTVHRVktRWlYTGhHTlJPZ3RXSU8wU1NfLURpTERfM0luazNyZU5ySTE3eW9CTUhXeGU1TUoyOTliUi05cHB2ZXdoeW9CcWtGeU1xN0x3ZFlIdGZLaFNhMWc?oc=5",
-      "fonte": "O GLOBO",
-      "publicado": "2026-11-23T08:00:00+00:00"
+      "titulo": "Setor de Serviços deve crescer 7,7%, mas desaceleração preocupa para 2027",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWR5a0RMRllnblVKTloySHNvQ3puaEtLdVU5b1I1T0ZpTnZXam0weExZUTlIOE1PNmVmSkNhYktRTzNKTTQzM3ZIUFcwRXNGSjZJaXIzeXFDR2FkY1BFYThKd0F2ck1xdzVBREtxVmFjYUJJU3h3d2o2cHZiMGt1UTc1UnFjV3pqcDJBMmVNeFRkeFk1NVB5SUh2bGxES0tqa0ExWFFBeGZrdw?oc=5",
+      "fonte": "FecomercioSP",
+      "publicado": "2026-12-14T12:47:10+00:00"
      },
      {
-      "titulo": "BC reduz pela metade projeção para o PIB de 2027 e prevê inflação acima da meta",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRENpOWFtcGZ2dUI3VWpKMmtIVUQyaGU1U1RZdFBUTDlnckx4cTM5OHBKWU1QWFFoTWxrNlZJdEZqa054aWwtWnV2NzZ1cXdYTmt5VDlXNHROU0EtMjNnemRvS2dNV2RJVnhDRWlXNS1ERlNmaG1vQWNRdElRVlhuU3ZiOXNVYTZsenJ5MkVXLVp0LTYwNHlvb2s3NThFOFI2SHBqTjlHcGI5NHNBT2t4Z01KVVpTMUY3V2wxbm530gHSAUFVX3lxTFBCNlVVdm1GckpYTU83R1ZGRXJRZjVOdmNvbjF3WmNQWjZJcy0zNUhLR05uSkNRc2g3a3VlRHRUUlA4dHpFQjRTbV9QaVZGOGlEd01FdFdkVEF0YXdZN0YyNHU4Q3NpVW9PZ0hqVWZRUXRoek5ySkRLQkZtRUdMYWxOZ0xsMjZOWHllbGc2RGlpMmloclhFeUxMMXA4OFBDVERLMmJGU1hHTkZrQzA1SWVHTVVuVWFfRG1sU3plUXpVcFNJblVHUjdYOGR3X2hnanhHdw?oc=5",
-      "fonte": "Bloomberg Línea Brasil",
-      "publicado": "2026-12-17T13:33:08+00:00"
+      "titulo": "PIB 2027: BC corta projeção para 0,7% e o que esperar",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa1U2QmI1aGZ2OVhxdUxwZzkwM1RjTVRXaF9KSWRyWkdZYnpxWmJpeUhuelpxUTR0MUQzSUFlTnQyOTBxTTE2MnlPTFpsNkxSa1V2cTN1Z2d0S1paMVFJbWdxajVTUGlkb3RSbHdNS3U5cEYybU5lTTFoaHQtTkJ3c0NWUGdaXy1FUmc?oc=5",
+      "fonte": "Safra",
+      "publicado": "2026-12-17T15:57:09+00:00"
      },
      {
-      "titulo": "Banco Central corta pela metade projeção do PIB de 2027 e vê inflação de 5,1%",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHVDYk9hVi1oaVZWdjlBZ056R1hyM01nbVRBb3l6bmNRcFBlQTFNQm9tSlVaRk12bmxWdmxHcUJuZktJdkladm1QNE9nODhMOURQZW5uU2EwYS1QZk1BQ3NNWHU3ZWxQMGJsMmhfV3JNNG5QUTRqNm42TG16c2xDYkVHNmNfMjhuOUJPRzRyaTVRNzltN1lXdzdlVlI1QUJjTHZfbjBLS1ZZdlM5cGVTUw?oc=5",
-      "fonte": "VEJA",
-      "publicado": "2026-12-17T13:17:46+00:00"
-     },
-     {
-      "titulo": "Banco Central prevê que inflação deve se distanciar \"ainda mais\" da meta",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSF9yWTVBOXVoVTlpT1N2Q0ZmVTlHTDA3R0w2aTlYMU5yNzJta0NqRDR6MkgzbUQtSy1jWlhRT25ROUlGaVlrWHBSLUNyUUJ2bm1oMEdFZ254Mk53VVI5N1Mwckg5N1E3Z3E4eGQ3UFZEUXdPdTBJSUx5RllSLVczSHhMSmNIVDFwaGN5NXMtRWdlRFBKdTNMbHBCd05EQXBLbWQxZXExRmdvRVN1NnRBSFUxcXFYaFZuQVFuaGhQa3NVNmNzMXUtYg?oc=5",
+      "titulo": "XP projeta Ibovespa a 205 mil pontos em 2027 e juro real de 7% em 2028",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlNoZFIzNTFkOGs2OW40QkRDX3BaSUgyZWJrWXc1YkdGa0F1ejFMM0ZZOXZybV9keXB2alAyMFBQUDhJZW5TMGxZbTlqZHpaT1g2eTQ0SDFYQU9JY0s1TUhvNlN0RUpiWFBScE91ZFhua2g5bmhTbW9kTkZZU0FxY1U3WHR0MXlGSy1KanJvVHI0bkxoeXl6OFNqeXlpcmh4WmhaeW96Qkc3UC10Y0ViMW80RkNhTThuZzZNa3ZJTQ?oc=5",
       "fonte": "CNN Brasil",
-      "publicado": "2026-12-17T11:15:32+00:00"
+      "publicado": "2026-12-08T08:00:00+00:00"
+     },
+     {
+      "titulo": "Fazenda reduz projeção do PIB de 2027 para 1,8% e eleva previsão do IPCA a 4,5%",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTUFjeFBUSHpROWdCNy1aX3NkdlVzeEI0aXFTZ1Z3eGs5OHF5bDB5R21DcEdSM2xoSDdyTWpBbFF4TWxnLUFlbVJEakhoZjVfa2VsMUVhanNYRk95MG51Z0dRb0lVRXRpQWhKa0RSdVFRUFFjNlFpb3B4LUgtVzU0NlBZM2JVYlVNODVubEo4THlVYkJtTUZBcjFVbzNHT0d5U1U0NUdFbXAzMDcwa1dfN2h0TV9nckg1WjRodkdyMFJmWWkzckViYWxOYzZ3N21NanpsbEZJS28?oc=5",
+      "fonte": "Portal do Agronegócio",
+      "publicado": "2026-11-25T08:00:00+00:00"
      }
     ],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "crescimento 2027 meta",
-      "link": "https://www.tiktok.com/search?q=crescimento+2027+meta"
+      "termo": "brasil juros elevados",
+      "link": "https://www.tiktok.com/search?q=brasil+juros+elevados"
      },
      {
       "rede": "Instagram",
-      "termo": "#crescimento2027meta",
-      "link": "https://www.instagram.com/explore/tags/crescimento2027meta/"
+      "termo": "#brasiljuroselevados",
+      "link": "https://www.instagram.com/explore/tags/brasiljuroselevados/"
      },
      {
       "rede": "YouTube",
-      "termo": "crescimento 2027 meta",
-      "link": "https://www.youtube.com/results?search_query=crescimento+2027+meta"
+      "termo": "brasil juros elevados",
+      "link": "https://www.youtube.com/results?search_query=brasil+juros+elevados"
      },
      {
       "rede": "X",
-      "termo": "crescimento 2027 meta",
-      "link": "https://x.com/search?f=live&q=crescimento+2027+meta"
-     }
-    ]
-   },
-   {
-    "id": "d3fb36d976",
-    "frente": "ECONOMIA",
-    "titulo": "IPCA-15 e PCE movem semana curta de Natal",
-    "resumo": "",
-    "por_que_importa": "",
-    "nota": 5,
-    "angulos": [],
-    "ganchos": [],
-    "perguntas": [],
-    "hashtags": [],
-    "busca_contexto": "ipca natal semana movem curta",
-    "busca_social": "ipca natal semana",
-    "empresa": "",
-    "raio_x": {},
-    "estrutura_video": [],
-    "primeira_publicacao": "2026-12-19T12:00:00+00:00",
-    "ultima_publicacao": "2026-12-20T14:47:51+00:00",
-    "materias": [
-     {
-      "titulo": "IPCA-15 e PCE se espremem em semana curta às vésperas do Natal e B3 fecha na quinta; veja calendário",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcHFPZkNaR3M1bnBhNnRFdXRnYWNndDI2S215NkQ1RHhwdHl1SHgyaVB0aDlZLVo4cTlOT2hJZ08ybGI1N2FQdUpsZGw5VXU2RWVkUWY0THBVNXh0MWV5WUF3NGxwZmM4UW1ENWV0T1Z0M3c0UGxtczN2RmRETHdCWjhlR1cweWE0bW1fa0I1NmhLS29vRFMwUV9lR1owTTRFUWpveHVuN0sxQzV0c3J3YWt2QTByMjE3aERFTTMyYXRNNTZXd1dfb1NCZ1V2ZHNvNWxJXzc5NzhYMVNUX3A0RzREbzFjdHRTWTQwTFFFc9IB9AFBVV95cUxQVkRNelVtVmdKUGtqYjRlNEQwOEhGUXVUMjN1b05fa0ZlR0tiNHlNaW5WMEFxSnQ0WDU1cDduazdwNk1YWVFmWTdkX3JRdXY4OGRjWnlVY3AyRmljU0NYeW1PeC1aWXV6UnBQSHdsaVUyTXpzS2NqT2lmaDhJQ0U5Ti1UM2xpRUxhTV9KRmlHOVhwU1hhVWRSUzctZWxvREN5eGJCdUJmQ2s3SkxLYjQ0TmM1STF2TUdhbGVkbFgzVG1rSDEtTjhvNXI4M29XajRMNEZaVnliQzItVm5od0VzQzdCQ1FDSVNkNTdrTUFFV0pNVHVZ?oc=5",
-      "fonte": "Estadão",
-      "publicado": "2026-12-19T12:00:00+00:00"
-     },
-     {
-      "titulo": "IPCA-15 e PCE movem semana curta de Natal",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdmVUQjNxRURFcG83NTdqTXhqcS0zM3ZXYS1faXBxQkUxSGtLcldlUWNkcy0wcEJUZXpIUnpmQzF0aUVMeEw2VmtXellST1ZaaGFQSkZvX1BYY1ZCaE1RbkNmZllGc2RzazZUM2VVMEpSU0J5d2ROZzA0NV9iM191aTFEVWZYaW5zSXlLU0t6T3VkQQ?oc=5",
-      "fonte": "ativovirtual.com.br",
-      "publicado": "2026-12-20T14:47:51+00:00"
-     }
-    ],
-    "contexto": [
-     {
-      "titulo": "Inflação no Brasil e nos EUA pauta a semana de Natal",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd0dGc3RweVlMMWJNSFdGS1huS290UW5PdUh6TkFXX3NzS1RmbmxMTzloaURjdFFSYWxHbjBwSTlJSVN2bElFUnlxMEVrRzFfMHprRGNWaWl6UnU0Nk1DLVN2MEk3QXlfM1RvNHJjeTZJVUhlUGFFYmI0TUtyVW5HREhNQXVaNExqanpaVDBPb1lOVm02X3dOWjd0MWVFVVJuU3JTRFI5Qlg?oc=5",
-      "fonte": "VEJA",
-      "publicado": "2026-12-18T19:00:18+00:00"
-     }
-    ],
-    "videos": [],
-    "buscas_sociais": [
-     {
-      "rede": "TikTok",
-      "termo": "ipca natal semana",
-      "link": "https://www.tiktok.com/search?q=ipca+natal+semana"
-     },
-     {
-      "rede": "Instagram",
-      "termo": "#ipcanatalsemana",
-      "link": "https://www.instagram.com/explore/tags/ipcanatalsemana/"
-     },
-     {
-      "rede": "YouTube",
-      "termo": "ipca natal semana",
-      "link": "https://www.youtube.com/results?search_query=ipca+natal+semana"
-     },
-     {
-      "rede": "X",
-      "termo": "ipca natal semana",
-      "link": "https://x.com/search?f=live&q=ipca+natal+semana"
+      "termo": "brasil juros elevados",
+      "link": "https://x.com/search?f=live&q=brasil+juros+elevados"
      }
     ]
    },
@@ -600,8 +399,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "empresas etapa adiar atende propoe",
-    "busca_social": "empresas etapa adiar",
+    "busca_contexto": "reforma pedido adiar governo atende",
+    "busca_social": "reforma pedido adiar",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -623,57 +422,57 @@
     ],
     "contexto": [
      {
-      "titulo": "Governo acolhe pleito empresarial e propõe adiar nova etapa da reforma tributária para março - Portal IN",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSmY3TTU3aXFQd3NReXFVS3RPN2NOV2llS2gxZGprNWEtQkJtVi1hOWctTVdMWThydm1jeU1uazdwVWVEWW1iWmhOaWdnTEJnSnY0QzBKVlNUQ0Nmd1NOTDFpbVhIOGJDOHdhQmgzSk9hRUFvbFJsUHFKN2F4WHJoVnFSUXBWaGVNWFVKYWFUS2pnX1dPb3AwcElqMjJCOWFCMUFWbWRfdzBRSjd2eDYxZUlCUFB5QjlON29jTjZBQ1JZMklSbGQ1OFh3?oc=5",
-      "fonte": "Portal IN - Pompeu Vasconcelos",
-      "publicado": "2026-12-19T19:31:00+00:00"
+      "titulo": "Governo federal propõe adiar início da reforma tributária após pressão de setores econômicos",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVGZTU09aSUdvdUZvbmlmWmxDdnpZQXlLMmVNRDRjdGtlOWZvYWpVZjVLMWNzeXlHcjB5TjdMaWEyRnVUT3VLamxvS3cya2lrOE5uT2pYYUVaa3JzaXZSSmg2bWx1QllZcEhFemw0Y044T2x3WUx4RzQzeGFZYkUzQzI1ZUFpRnowdURTMnlybnN6SHNBTWdwcHpYb0NHemxMTElmLWtIQi1qNkZkVk91eDJ0a0huRkF2Q2pZRFNaWlRuSWc2eFRSTktlaWtORThWWlE?oc=5",
+      "fonte": "Brasil de Fato",
+      "publicado": "2026-12-20T14:22:00+00:00"
      },
      {
-      "titulo": "Governo propõe adiar para março novos impostos da Reforma Tributária",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdldrakExY0NjLTZTaUUwOWFJYlo2RnluNlFCRXZDX1BxQmVCMl9XNkd5OEJranJ6RHRXbVNWX1dXZzFaRnAzUU04TUJoWTYzRWJ3ZzY3MjFOY1hJcWpSYm9BbVd3dGJLNC11UDdqZV9uMUZoUWMtaDRNaXhKeTd5X2hGa1hEVmtjWmlVUkNnZVduWHZmU0Q2UjFxalo1cnZxTl9lblVCY21EWXRDMUZF?oc=5",
-      "fonte": "CartaCapital",
-      "publicado": "2026-12-19T21:17:00+00:00"
+      "titulo": "Governo fecha proposta que adia para março nova fase da reforma tributária",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUF84dDBBNHJ4dEF5Y1dnSm9fNnEtWGlWenpvbEwxcHRnbmxkRDdYRlUwWHhiR2pqM1BkbmVseng3MDZWMFlDeWI0MkFsQ2FfRE5CbUR3d0RPYmZEREQxbG9aXzhHZEJSZmR5X1pManZ6VTY5NkJuNkdLbUw4LWNnUVEtWkswSGp2WFZZeG9nenJkMDRjSndtM2dyT2VqTTkwVVVaN3NXMHVmVjlpRVlwWUtscXBweVlVbFpUTUhXTQ?oc=5",
+      "fonte": "UOL Economia",
+      "publicado": "2026-12-19T19:03:06+00:00"
      },
      {
-      "titulo": "Governo propõe acordo para adiar novos impostos da reforma tributária para março",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlJiUkVqRGNReGEzRXdzR0xNQncxeU9XcDhFRVRpZ0JpcXl0NFp4MHdEU255OWtzSGRvNXlEQ3gxM25UY3BLdTJTbGN0RlBUU2xQVlhPT1FYczFXS0t2Zm1qV0dsNDBueDBKSzNHNF9laFlxdHh0d1NTTUlmcXB4anpfbTJUd19PM3Utdks2TWdjZzA1VF8zSjFTQ1BSMjhha0xOYXJpNlhtTzdjM3BmcHkxcE9zbUcxWWZscNIBwgFBVV95cUxQOFV6dkVYRkw0REh1LThkcXFMTkk3SEp0dzBOalEzNHVZSnp6Z2lTVlZYS21qTVI4ejJwQ1h6OWFnYzFvcHVCak9ibURTdmw2eV9BeEFCT0NEMjQ4MzFtSkR3VUtBdW1jUmt6UXFFeU93eG01Y05TU19YUk1ReHh5LVRNSDlYblZNY2haU0g0UDBicFdWcjhTa1RfRmM2ZFQ2UXdWdWdLbUgxdXNMMDExcTZCUVBuZlU1Um4zRUtSN05ldw?oc=5",
-      "fonte": "InfoMoney",
-      "publicado": "2026-12-19T19:07:43+00:00"
+      "titulo": "Governo vai propor ao STF adiamento do início da reforma tributária",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNFhaNFZwaEZmSjZlc1FiNFF6bU1WcTRlVldsdFE3Ti1lV0JpWERYLVRUMkJXLV8wSmlUNTQzMjhPT0hjM3NNaVREWTBjeXlwNlcyNS14QjdoTmVzOXNnUFdOUzltaXB6TzlXaFpEa1dydTNkcmJhQW82NHNyZ294WDV0N1dHczBDdGtuX0ZYQjlXREZYV1llLUxDWVdtMDJQYjhlZEVn0gGrAUFVX3lxTE5zM3dsS2pncGs2dXNKUTh2NEhtRzA1ZVIxRm1oNl96SFNIRFZFYlBCT1N0NGpCb3JHNVZMQzNqa2FNdnBZVTJrZW5UZDZDa2Y4UGVCajk3TE5mNUtkWVNlS09qTTItajRvYi1ac3F0TXBEUmRYaFUwM29PdzRPRGdsWURqdVNieVhuZjlHOFRodk93dno3STU2WGdacmRzUVpvTXV5RFhYMFRsdw?oc=5",
+      "fonte": "InvestNews",
+      "publicado": "2026-12-20T12:11:46+00:00"
      },
      {
-      "titulo": "Governo fecha acordo para adiar por 2 meses começo da reforma tributária",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX3NnWmhocWZCM3dpaE1tejVvTzBpVm1CZV9kVnNUUWwzQmhXN3BMS0o1VllFRFZETHpHNnVacHozbkUyUW11Q3ZMZ2xOb0hrdTltUXd2NkZjS1NZaE0ybElhVTlQbWpnd0Y5QWladGI5VS1GLUJVOGN4X2pHNG52SlU4bFhZdnlLYjNiaXJzOG1VVlVPaUlOX1NBbl9VdWc4dkNNdkNSbXBOeGdQcmFYMzhYRlB6NVZYTklieWJZSGppVTZqdTVMZlZ2ajJ1Mzg?oc=5",
-      "fonte": "Folha de S.Paulo",
-      "publicado": "2026-12-19T18:38:00+00:00"
+      "titulo": "Governo recua e aceita adiar Reforma Tributária para março, após acordo com confederações",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR3FVVUpxMnY0R2JROHpWXy1fX25xeU9KM2RGWmgzVGQzZmRxa3ZhYkFfdFY4Y3VzNk9NUGlwdG10ZWFfYWMwM2tGRTJEMHpMOEtzTi1oNlFoWHdxMG5qdURlSDBpcC1FaEFfQkkwdnY5dzBmcmtxLXpLY1E1SzVIZFVGd3pScE9MaHQ4dzg5aHNTT2l4ZnZsb2tuVnZac3cwc25ibGs0ZGJSSFM4dWR5RXlkU1dvY21BWTNyR3FTZXMwRktvMHfSAdQBQVVfeXFMUE1qS2VPLVM5MldIbXc0YUVQYjktRXNJUVVoWGR3SnM0LXN3bVZnZURjOUUzNDktc3BlMG1Qd3NNUXVHNjlZMW1taERCVmYwb3Q0QldnQnlwMVJ5NDZkN2g3dG44VFVtZENUY294UUVWMXFHRXBMUm1Da3gtWm4yRzVCcXMtTGw4cU5xWXNXSGJIU0xabzdfUlBScEFnTUJBWEd3MlNyV2w5ZXVMaDh4ZFpWcU1fUkRWcGdDU2VMcEFVZTFjLVBTZzdNTzh4cnJ1TC1relU?oc=5",
+      "fonte": "O GLOBO",
+      "publicado": "2026-12-19T18:35:44+00:00"
      },
      {
-      "titulo": "Após pressão do setor produtivo, governo quer adiar para março nova etapa da reforma tributária",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRXZDWmdoUUxkVG1uZFA5NDRpSUtwVmNHNVVTcXVPWmlDekVXOFNBckduY0EyVWplbVkwTVllQzY5Yzk0OG9KcEJPRU9hYTVjQlVRUFBJenN3TzZTdWRLei01STAzOE5ZVXl6enQ3NV9XdkIwRHJFZWlITzEwREZldjJ3VFBYUjVJLW9yVlFjZnNQV25Hd2k2Y2tVZGEweEtpSlZ1dFF2YUxFS1pvaTBF?oc=5",
-      "fonte": "Transmissão Política",
-      "publicado": "2026-12-19T19:47:37+00:00"
+      "titulo": "Governo propõe adiar cobrança de novos tributos para março de 2027",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcDdYeFlZbzFyU0s3djlnMy1nRWs4c0VOanAwMlQxc2EtbUVIZDRFeFNMMk5ENkNkaG1yTkhVYm1yNlFsZndWN1FjR3J5SjlVVzdBMHVuY1EwdW1lSUVUMEE0YURxcDE5Yklfc2lfRTl6OWpqZ1VkZGpuSVVpZmRrR01FbUpZWS1LcXphdVJwOVlqaEU1S0NJbzJINmNOT1lmMUJDSkIwXzBxdEYzQnc?oc=5",
+      "fonte": "Migalhas",
+      "publicado": "2026-12-19T21:40:55+00:00"
      }
     ],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "empresas etapa adiar",
-      "link": "https://www.tiktok.com/search?q=empresas+etapa+adiar"
+      "termo": "reforma pedido adiar",
+      "link": "https://www.tiktok.com/search?q=reforma+pedido+adiar"
      },
      {
       "rede": "Instagram",
-      "termo": "#empresasetapaadiar",
-      "link": "https://www.instagram.com/explore/tags/empresasetapaadiar/"
+      "termo": "#reformapedidoadiar",
+      "link": "https://www.instagram.com/explore/tags/reformapedidoadiar/"
      },
      {
       "rede": "YouTube",
-      "termo": "empresas etapa adiar",
-      "link": "https://www.youtube.com/results?search_query=empresas+etapa+adiar"
+      "termo": "reforma pedido adiar",
+      "link": "https://www.youtube.com/results?search_query=reforma+pedido+adiar"
      },
      {
       "rede": "X",
-      "termo": "empresas etapa adiar",
-      "link": "https://x.com/search?f=live&q=empresas+etapa+adiar"
+      "termo": "reforma pedido adiar",
+      "link": "https://x.com/search?f=live&q=reforma+pedido+adiar"
      }
     ]
    },
@@ -688,8 +487,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "fecham bolsa ibovespa queda semana",
-    "busca_social": "fecham bolsa ibovespa",
+    "busca_contexto": "semana ibovespa fecham bolsa dolar",
+    "busca_social": "semana ibovespa fecham",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -717,10 +516,10 @@
       "publicado": "2026-11-27T08:00:00+00:00"
      },
      {
-      "titulo": "Fechamento (04/12) | Bancos pressionam Bolsa, na quarta baixa seguida; dólar avança a R$ 5,7084",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxakFBalRNX2JsMTNQRFU4UmNFWl9mVWFvNy10SzJhaFlVbF9WQVhxZUpQZm5TOFhCVjEzRjRXY3JXM1pEemVLM2YyaklTbmFScURGQlZXQzZhQ1hmdmgzeUw2anp6Z2RhSENnV1gyUnJRYjdLMnc?oc=5",
-      "fonte": "InvesTalk",
-      "publicado": "2026-12-04T21:36:00+00:00"
+      "titulo": "Dólar cai 1,59% na semana e fecha cotado a R$ 5,66; Bolsa oscila",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNai13bXNkSjMtc0hnX3RMZWZIcHpSc0xGNlFVX3hfM1lVSWRneERpbW5ydHlFOFBGV2d4SDVzODFPRzhRT0hJMXJ2Mzd5aENCTTI5Y3FBenllOW03SmRzdWRpMl9kbzFhUTEwVzVHVkhtUG1qcDlfZ2lWR01Uc0lyaFFWUHVQQkVBY0RFNkRlbTVWWjFUTFBGQm1ickMxQy1md01NUFY2UnpLZnN6WS1qOU1NQThpenBOR0E?oc=5",
+      "fonte": "UOL Economia",
+      "publicado": "2026-12-19T01:13:18+00:00"
      },
      {
       "titulo": "Ibovespa anda de lado, mas tem melhor semana desde o primeiro turno; dólar recua 4%",
@@ -729,10 +528,10 @@
       "publicado": "2026-11-27T08:00:00+00:00"
      },
      {
-      "titulo": "Dólar cai 1,59% na semana e fecha cotado a R$ 5,66; Bolsa oscila",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNai13bXNkSjMtc0hnX3RMZWZIcHpSc0xGNlFVX3hfM1lVSWRneERpbW5ydHlFOFBGV2d4SDVzODFPRzhRT0hJMXJ2Mzd5aENCTTI5Y3FBenllOW03SmRzdWRpMl9kbzFhUTEwVzVHVkhtUG1qcDlfZ2lWR01Uc0lyaFFWUHVQQkVBY0RFNkRlbTVWWjFUTFBGQm1ickMxQy1md01NUFY2UnpLZnN6WS1qOU1NQThpenBOR0E?oc=5",
-      "fonte": "UOL Economia",
-      "publicado": "2026-12-19T01:13:18+00:00"
+      "titulo": "Ibovespa B3 cai, segue exterior e fecha semana com -3%; dólar cai a R$ 5,75",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeDBPb1BCVFRwSWh2VUhHTklSMUZxcWczeENTNFhxLTdsWVk1Umh1R0FjWlJ6aXptbUdqQ0RldmVuVkI1TGFIdUw3bWp4LUY5TFdlT1phdjQ5M1lQX19qTy00RVpTVTZLbXk2QmVSSnNMbFFwbzhRQVZENThZX2dnb1gtdmR0eFVjMGJCS0dRTUUybjhvcGRzQkhIZVpLTFY2ekN6XzNod2YwVERNT0p6dG1TM2h0MDhzbVE?oc=5",
+      "fonte": "Bora Investir",
+      "publicado": "2026-12-11T08:00:00+00:00"
      },
      {
       "titulo": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
@@ -745,30 +544,30 @@
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "fecham bolsa ibovespa",
-      "link": "https://www.tiktok.com/search?q=fecham+bolsa+ibovespa"
+      "termo": "semana ibovespa fecham",
+      "link": "https://www.tiktok.com/search?q=semana+ibovespa+fecham"
      },
      {
       "rede": "Instagram",
-      "termo": "#fechambolsaibovespa",
-      "link": "https://www.instagram.com/explore/tags/fechambolsaibovespa/"
+      "termo": "#semanaibovespafecham",
+      "link": "https://www.instagram.com/explore/tags/semanaibovespafecham/"
      },
      {
       "rede": "YouTube",
-      "termo": "fecham bolsa ibovespa",
-      "link": "https://www.youtube.com/results?search_query=fecham+bolsa+ibovespa"
+      "termo": "semana ibovespa fecham",
+      "link": "https://www.youtube.com/results?search_query=semana+ibovespa+fecham"
      },
      {
       "rede": "X",
-      "termo": "fecham bolsa ibovespa",
-      "link": "https://x.com/search?f=live&q=fecham+bolsa+ibovespa"
+      "termo": "semana ibovespa fecham",
+      "link": "https://x.com/search?f=live&q=semana+ibovespa+fecham"
      }
     ]
    },
    {
-    "id": "2be26d4999",
+    "id": "d2b2c7e302",
     "frente": "ECONOMIA",
-    "titulo": "Tesouro mira reduzir o peso da Selic na dívida em 2027",
+    "titulo": "STF aprova proposta que barra ‘pautas-bomba’ do Congresso",
     "resumo": "",
     "por_que_importa": "",
     "nota": 5,
@@ -776,80 +575,80 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "reduzir 2027 mira divida peso",
-    "busca_social": "reduzir 2027 mira",
+    "busca_contexto": "stf barra congresso proposta aprova",
+    "busca_social": "stf barra congresso",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
-    "primeira_publicacao": "2026-12-18T19:05:31+00:00",
-    "ultima_publicacao": "2026-12-19T11:01:00+00:00",
+    "primeira_publicacao": "2026-12-18T23:54:31+00:00",
+    "ultima_publicacao": "2026-12-19T14:50:00+00:00",
     "materias": [
      {
-      "titulo": "Tesouro quer reduzir fatia da dívida atrelada à Selic em 2027",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEJYX00wTHNnLVkzdzZtN1ljeWZ6UzREaUIySTY3WmZTSkZXNUtFNVVCSnBTaDFvdG9HUVcxRDgtNnFZa00xWG1ZZUpIQkthakxHNzZBZHhscENOZjJpcWx0SENLQmRPRDB3MC12VzFqRE8zWk9Fc2I2QXJ2S2FRdF9wd0wxNUFBRmNhR29sbWdlcERKSWYxbUtUUFpmWnNZM0JWSEJvZV8?oc=5",
-      "fonte": "Poder360",
-      "publicado": "2026-12-18T19:05:31+00:00"
+      "titulo": "STF aprova, por unanimidade, proposta para conter pautas-bomba",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUEctMElSMkRZZzJpVDNyWmsxN0ViYUFYbE1TbVpDdS1vcE1NNklqTmFNcTdTVU5lNWxiMTFYaFRzWjBDWFBXckJ4TFN1eF9jWThkNXJhU2d4U05ndWw2Vkp0RTBJT2RLdG5MZUl4aDVaOVc4X3dONEd3Rk9HZF9CX18zOF9xRkRDWWRFWENfZmZuc08tWV9HSEZKMkh1bjJkTkJzbEd0LU9abmd4U255RVhJbkhZUTFPWGfSAcgBQVVfeXFMTlU4bVlSRGJkWkxYVzFrOFg4MkpsTDZmcUhxV1VQb0twVzNGbGNhb25KbVI1LXZXWmFFQlliMkc4Z25wTlVHNmJDdGtDVWZUMklLdFRFb0FhZjdjdzlkLVpteU82dnpLNUZQdmhqbjk0NGFsczBYc0Jicl9GVmxEMXp6Z1dSZkRGTDlXTkZSMXltNzR3dm9CNDV0WGFvUGhuc1pzemgwd2NQWkMzcUJ6TGljbjRxWm5qMkloREZTMnp6T0tHMHROOWM?oc=5",
+      "fonte": "Valor Econômico",
+      "publicado": "2026-12-18T23:54:31+00:00"
      },
      {
-      "titulo": "Tesouro mira reduzir o peso da Selic na dívida em 2027",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaDNwVWVlS1ZtdHQ3b1ZLeXF0QWZvYU85SWxFNGM2SUNIcVNoSE5Pb19LOGhHN1ZicDFjOGxiQVJJMDRVZHlMN0I0V2t6dHVoQ2JncGNzMWkyQUFwTXhNRmhqOUh3Smh3eTV4OVpRdS12OVA5VG5TMGo0djRoU2hTdlluVEJDdFVBd09RVkhDMDBCc1NyOUdtQ3V0YVhuSFdLczQ3dTRnbVRUOFN1a1RtOVdOVHZRZ9IBxAFBVV95cUxQTmV3OHJTY0tueDhYMV9VN0Rfckp2US1JV3JpUUN0V3R6Nm4xdGNGcnlrQ2ZtSkxKNU9vN1FSYVg4UE9SMEhkUVRYdjJYMlp2Y3R2TERjWFAxNG52cGhEdF9mOGpGNlY4cW5wU0pCQUxzVTV3ZG1PRzVPaTN3bmpYQW9uWEEydzBzSzg3Q0ZQVDF4dkdrSW9CLVA4OEFmWHlOalFUa0QxUGVSXzRkbDMtVjJ0N0FvRWdYb2c2aXROb2duVVZv?oc=5",
-      "fonte": "Valor Econômico",
-      "publicado": "2026-12-19T11:01:00+00:00"
+      "titulo": "STF aprova proposta que barra ‘pautas-bomba’ do Congresso",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMTFfdkEzQk0zM2FpQ0FYUlhENHdRNWM1dTJsN3NlLVVvNlhCTF83cGJxM3lHYjhkYVdNT1lwOUxlZHB6SVBVWWxJcngtRWFJN3hmemNjWlNXczNXOV9taUNZX0dzMkJjNFRhM2twdFVZRldqN1NCVWZsZkJjQVpJWTZ5eTNZOUhoTnV1aUx6cFFpSlVyY0NOdUstZnDSAaIBQVVfeXFMT3d2ZjN4THh2azlCUncyRUZsTXpxWExaU0xlNkVxYzhmZ1dWVHY0Ykd5Zkc0T3A0RDd0OE9zWWxSeXFaVXA5TU1ZWUpSbUhSUm5neUswMDJnOE54QV9GaUp3QkhwbmVwbXNxMGw4R0FoUDZtSldnZ2VWZGE0WjVIeEd0MUoyaWg0dDRuWEtTazRSbG9oaWRIakh6V3FSMUtYNW5R?oc=5",
+      "fonte": "Estadão",
+      "publicado": "2026-12-19T14:50:00+00:00"
      }
     ],
     "contexto": [
      {
-      "titulo": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdVZzcHk0bHNwOHVDSUNGNFFfRFBOcHBBV2dONEJqZGZHT2lIN1loWlBHNlJPOGZqQmRNQXBzOWZKc3V4d3BUNEI5TjZyOWdWTk9hYkRpV3N1amI4bXY0UFFwTklIS1VOaVdodGhvekJMT0J4ZUkxb0E2VkVZUWtqTFBldzVzYTA2TjA3aXJlbnZFYU5oUjNyRVpWUnNCWUR1NWZiNHZSaWlENXdfeG5xQmQ5ZlRSSFk?oc=5",
-      "fonte": "O Repórter Regional",
-      "publicado": "2026-12-19T02:07:08+00:00"
+      "titulo": "STF tem 6 votos para aprovar proposta que barra votação de 'pautas-bomba' pelo Congresso",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcUNvOHRqUkxRdnlXV3dhXy14WnZvNW1vVFV1aHhTNmlVY0t0YWZqako0WlVwN29yN3diREtEMm5abmZ6LVRqdmNXaEZTeGxqY3hkRERVVVpuWDd4QXNPcDBlZmY0VFptTFVQa1RxeEJZX1huRVYwQnJQSERnNnczVTRtVHZDUjhDbmJHeW1iZm02ZGx6ZDNwQXIyWTFjdm1pYWZHWk1FbXdzY1JxV2lEYVNPZ0JIUnRybmp0R2s4cmRNVkplZ2ZucnpfcEc2TExjMWhPRlpOV1LSAecBQVVfeXFMUDdlY1VDaHYxcGhjU1FQMDhHcktWQXNGNHdaU0ZiRlVRVTQ2N0xWS3dLelczOV9oMkhvOXZ3eDRGNTV0SXRydG5HemhyQW5pejlxd3Nkb0xydDFZS0ZXekxBQWhWUnVXelpVLUdKYmR4cnBvOGdzdEhlUGlVSzRFVkZON21WWGpZaElwY0dFeC1UR2dDME56eTZpQVYtYkRIMEVjWUcwYmEzSWN1MjBWSk51MnBPdWVnRXJpbGhOaHVKeFBfd3lMQUN1Nl9uUVVqazhORE42R2pxVkE3aUVkeWdoMk1MRnhB?oc=5",
+      "fonte": "G1",
+      "publicado": "2026-12-17T15:27:49+00:00"
      },
      {
-      "titulo": "PRIO3 e BPAC11: o que PRIO e BTG planejam para 2027?",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIbnYzOU5HUW9reDNEdGRBTlF5T0dqV3hLWXZjenN1VkUwNG1weDA1Y3hLRVJDZ0I4cVdSYThqaGo1NnZGMXZ2djlzUjlkUFIwa0pHR1Z4QVhSRUhwYklqX3lEOVhUV0NSLWZOWlh3V2ExdUl6WHA5TmE1blFNMW_SAYQBQVVfeXFMTkFhQXhBM3NLVTIybXFNZ05jeVNkOG5QLWF1ZW15NHlvbUxTclJtN0dBSjBaTU90YnJzay1meHp5VzdOV0tPVDNicHdFV2daZG9JQjN6dWRQOEVuZEtKWXFGenVycjRyMVBuMXp5cVhEZHhnUl9na2NZWDlBWURKX2YtbUFD?oc=5",
-      "fonte": "Nord Investimentos",
-      "publicado": "2026-12-12T11:00:00+00:00"
+      "titulo": "STF tem maioria para aprovar proposta de Gilmar Mendes que barra pautas-bomba",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYnUwTklmY0FZRUJsRkszenlOWU9OTFV3UTNzLVRvT3NWakVPWHZkTllUNHk3clp0UVR0MG90VXdVVVRlMUFLeVVuREozOG0tcHRtazV2OWw0RVRYcU50QXNsQUMzMUhyTHNWNEhOTjRIUXZBeUVrZ01QUlQ2a2ZiTjh2VmUtV3pqd25hVlpZcG51cVRLcXZ2UnQ4eVFiY2ZfZ0pkTzlsR3RKejVHakRjNW1zR2VhU3JnMlZKUmwyOW9JbVRmYmhOX3dQQ0c?oc=5",
+      "fonte": "Folha de S.Paulo",
+      "publicado": "2026-12-18T21:34:00+00:00"
      },
      {
-      "titulo": "Globo, Record e SBT planejam enxugar R$ 800 milhões em despesas em 2027, segundo Folha",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaFRxR09BZTl5dWgwbGhSdDhPWGdMRjhqSENIRVVhTjg2eGVhdDl2TlF3RUt3MHZhbHNTbmJlWmhEdG01RElqWUZXMzMxazF2SzNfX0F6X1J4Yjhza3FjM3B4VkduZk9PUGFobF9zX25ZUG9JcE0yMFVibkh2VWdNbXpSUW45RW1TdVFuWWZzd25Jdw?oc=5",
-      "fonte": "BPMoney",
-      "publicado": "2026-12-11T15:12:36+00:00"
+      "titulo": "STF tem maioria para aprovar proposta de Gilmar que barra pautas-bomba",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR2gxWkxmckNuVFZ6V2dzN0lJTExLRzdZZlZlR3hEdzJsOXR1RW1GT0dibmdkOHU4cV93ZXhUMkt3VmJTM3g0eUFkdDNXVWN6YWVLLWlKWUtsOEZzOXBUOVlQcVlVeTQ1aXBEMHdSZFFsVkt2emdBQkdiX3NCRVpWQ291SC1qUy1iV3F2ZUZoQW9BLVI4cW95Ym52Z0dGaDlaQzdscFVVZXc1emV4R01ScEZXaw?oc=5",
+      "fonte": "Poder360",
+      "publicado": "2026-12-19T12:11:49+00:00"
      },
      {
-      "titulo": "Relator incorpora ao Orçamento de 2027 pedidos do governo para atender promessas de campanha de Lula",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMHJudWR6TGxhVFl3OVF0b19pMFc5eUh2UnlJTUE2Mm1PZ3lpc052TFA1SG9uQ3Y2cnFYYnpFemVVOGhBb1R0VV8yb3FIazBENkdzRnA3NVBfSjlGODZvRW83TnBWWDZzaGsweC1ucExXU3lnYXpDUThheWk2R1VKRm9JeDVKMEtVbjA0Y21OWDlocDZNTXNuMkdjVUNSa1NZVWZTZHR6NEpuTENYM2FaRmV3Z2NuTDB4Ykg1RnRwVE1GMm9zTTlyOEVUbmk1Q3ZJUzF2QmN4NXJick9COU1wb2lDcW9ZM3BfZjdPeC1NZ9IB_gFBVV95cUxNb3RZbE55OF8xQmNNOFNCSS00Q0dBbTRrVElWUHVQRFZOdnJrc3VOT3QzZlcxNlZlbjBEcm5fZndDR3VCbnJyUnc0ZU02WFFCWmNUS0lUYjhGT1Q4SWJxSkFyQ2hCNFJhVUNhbHhPUU5TN0JJZGFxQzFzNnVSUDlDQkw1akVKeGZpU3BFbUFlaDZERUdaYU1YdWotRE1rbkdwVjRCNDJYVFp1cWt4SWxzSWpOdFl0VnhpTERfQTdibHB5QWowUFZrRG1MZzJIUF9aSWdoTVpUdUZqZlNpTTR5RGVEaDJiVWtqUXB3VWZac2JNXzg3VTJVc0RfeHNQZw?oc=5",
-      "fonte": "Valor Econômico",
-      "publicado": "2026-12-17T14:17:58+00:00"
+      "titulo": "O STF (Supremo Tribunal Federal) reúne oito votos favoráveis à edição de uma súmula para impedir que o Congresso Nacional aprove pautas-bomba. A proposta foi apresentada pelo ministro Gilmar Mendes e busca barrar projetos que criem despesas sem",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DVU5kOHZqZTZsY1BJckRJeUZGeldYOTh0VlE2NjhubUF1ZFdGWTBDR0F0N19TUW1nRGY4QkhsdTJMQlYxaXFBWEFNMnhRU2ZwVUE?oc=5",
+      "fonte": "Instagram",
+      "publicado": "2026-12-20T01:05:34+00:00"
      },
      {
-      "titulo": "Banco Central mira rotativo do cartão em amplo pacote para combater endividamento",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT1pWMUk5N2FRMmIwZmFwR2wzeER5ZVJZaEItUXpRYU1NU3RHUXo0aFBJTHRBeGw3VG1MbkNTNkxMT25CdnhnSjRUeHgyc2JIeVFjM1NncEtIVHgyeldGc3JPOG4wSklEQmtsSHFYQURuQUZsOFp2a1U1ZHFoTTlEQV9kblpVeVFsVWVGV2c2U25nYk1tN3pRdjk1NEJTQnZJYWltcExwcno0Y0tvTHBwZTRxQVpueHZqR0JMWjVqZ0lENEdFbmNTT0ZiZUY4TFRiWFNz0gHiAUFVX3lxTE44N3VpTGZoVUtjOVFzd2hoUFFwYXowOHd2RjdndllJX3ZPLUx2TzVjV3RueXlLVlItX0dzTFBBcGMwUVNiSnRYY0xueUwtSjVrRllhNC1yTGozNnlnanFmeFBjZDN2NTNCR3J1YUZPV3R1TWZwck53Wjd4Zk83VExEcEhPSk52ay1ORUU4cU5DNFhlLTFlN2IzMlo2MGxaRWpORnFCelBoNVJDMEdia0VKbHNTcFFNQjl0eGpFb0NQMWx1eHpFV0RsUTJmejlKSHFCOFNsRFk1QTdveTJNSnBybnc?oc=5",
-      "fonte": "Valor Econômico",
-      "publicado": "2026-11-25T08:00:00+00:00"
+      "titulo": "Em meio a debate sobre salário, Fachin defende responsabilidade fiscal",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcE9FNy1pTzZLZjJOVDZTUnVaeFczSExRNGN0aG8wT1d4SVhZZFFlVmVfWkN0TUs3ZEtxaGM0OHJsamNRWGQ0SHFzVTRGbWtzeHZLYW1QTkZnTFl2V3pEUE4wcUF5eWZMTVBWUHl5VVRZdDZyYmh4ZUs0T09jb0RfXzlhOGNfa05PWjk2TjA3NGJNWi0tcGEteVluTURBLTdUQ2xxX3JJSXFJVzg2Rmt5OHBUVUFtSEFKanloczhjb3F5Zw?oc=5",
+      "fonte": "Agência Brasil",
+      "publicado": "2026-12-15T14:34:00+00:00"
      }
     ],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "reduzir 2027 mira",
-      "link": "https://www.tiktok.com/search?q=reduzir+2027+mira"
+      "termo": "stf barra congresso",
+      "link": "https://www.tiktok.com/search?q=stf+barra+congresso"
      },
      {
       "rede": "Instagram",
-      "termo": "#reduzir2027mira",
-      "link": "https://www.instagram.com/explore/tags/reduzir2027mira/"
+      "termo": "#stfbarracongresso",
+      "link": "https://www.instagram.com/explore/tags/stfbarracongresso/"
      },
      {
       "rede": "YouTube",
-      "termo": "reduzir 2027 mira",
-      "link": "https://www.youtube.com/results?search_query=reduzir+2027+mira"
+      "termo": "stf barra congresso",
+      "link": "https://www.youtube.com/results?search_query=stf+barra+congresso"
      },
      {
       "rede": "X",
-      "termo": "reduzir 2027 mira",
-      "link": "https://x.com/search?f=live&q=reduzir+2027+mira"
+      "termo": "stf barra congresso",
+      "link": "https://x.com/search?f=live&q=stf+barra+congresso"
      }
     ]
    },
@@ -864,8 +663,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "ceo prisao ideologico matar mangione",
-    "busca_social": "ceo prisao ideologico",
+    "busca_contexto": "ideologico eua condenado matar anos",
+    "busca_social": "ideologico eua condenado",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -887,22 +686,10 @@
     ],
     "contexto": [
      {
-      "titulo": "Luigi Mangione é condenado a 35 anos de prisão pela Justiça dos EUA",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTndueVgyNHlpT3llNFo1WWtvZ3FvcXRPM2wtRVRLMjRZZW03S0p2TW5rbW5nbUxTb0ZDMzlkSkJaVGkyVFVyUHoyLUFFMzBmRmRhV0dGODNnazlHM0NQZ1pSN1gwX3BEZzdwMG5MTHd2T1JQQkxCcG1GUmlJRllRZkltRllDM2pKQUNYamNGUXdlZ21ocUszTHhrR1YtYVJSeXZIZDZhOURPR05QVFVNcjVQN0ZGa1luLWdBZVd4NE5QdGlpLWJ4YzV3YjZVbHM5M2lmQVlDNXlob3FGVGFTWV9RRE9KQQ?oc=5",
-      "fonte": "Folha de S.Paulo",
-      "publicado": "2026-12-18T12:51:00+00:00"
-     },
-     {
       "titulo": "Herdeiro de império bilionário acusado de matar CEO, Luigi Mangione é condenado a 35 anos de prisão em tribunal federal nos EUA",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVFdsNGo3ZTh0SDYtWG5oYmRxUFNLY2VYNXpyS1E0Zjk0UDRNZjlaUTdaUHZWcEVwd1g3UEhnOVc4YjJURFRmUExaa1BOUUpJZGVfUk43RGlKbktUbEl0MDExVHhuTURxT2YxTkN5X1dqNHp0QzdxMmprcmNYX2RfZWRTYXhzcUpncE04b3JEQ0F1cmxORHN1dHRRV2NMMjdNSmNkV1AxUDNuWVhsZEt2Y3VSVkxkTGpOaW13ZGxjYnJvQU9MdVEzdUVlR2wwRURNRm40cXRZMVJNcXd4dGZZUUpHR1A2Z2h6cDN3RmhjRXpPS2hr0gGDAkFVX3lxTFB0TnpWeGgzektyamk3ZVpORzJSWEFpdFhwbGxGQk5OUWNYbkpPRUlNYnBwTHd0eFR1dXo5YWhBRE0taGFHU3VuaEQwME9GRUVqWndNVl9zZDBWOFN6bGtVV2FFR2ZjbWtwRVNUTl9zdV9ORVBVcGQ4NXBveUtWNFBHWktZY3AyWGRjdmNnZWlVMGh1SUlOaDRfOUpaSDNVTVhSNUxwTXZubWlxaGJPdi1EZnp4bWxRMmN6UlA0OVAyMFRBRE01MEl3cEg1dFl6QlVxUHM4dHp0TVdJYXBpMzFlZ2t0Z19WTnZUaTJPVHJMWkppU2xTTkZTUEN0cTdOajdWSjg?oc=5",
       "fonte": "O GLOBO",
       "publicado": "2026-12-18T21:25:52+00:00"
-     },
-     {
-      "titulo": "Luigi Mangione é condenado a 35 anos de prisão por matar CEO de seguradora de saúde",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZDkzVmpIdGxZbUppSlhyUi1veXNPYUJoQTlZLXVreEdZdlB6R1FGVUprVkg3ZElLVkFGUWludnN4WXVFeFdqQS0wNHZ6OWx2SmdReEpmSm9aVldEMmFTZldpVnhnaGVTYzJnajJQdDZHeU1DWGNXTnBpZUN2OGJJdnYyTzFXaGtHQ0dCdkZwdVJHb3F6RVI2WTBrRQ?oc=5",
-      "fonte": "Gazeta do Povo",
-      "publicado": "2026-12-18T21:34:00+00:00"
      },
      {
       "titulo": "Luigi Mangione é condenado a 35 anos de prisão por matar CEO de plano de saúde em NY",
@@ -911,33 +698,45 @@
       "publicado": "2026-12-18T21:57:08+00:00"
      },
      {
-      "titulo": "Luigi Mangione é condenado a 35 anos de prisão por matar CEO de plano de saúde",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUi1uanV1d2g3bGVOZTg0UElQbkJnYzNfNHFZUGI5U2NHTVlPbVpxLUc4OGlBS0Y2RVkwMUhUSGFxVVc2dGVDUklubWlFVHZoMDdsb09IYTVfdWtfRWQ3Zld1bi1kT0U0Z2pielNBbkhtR29XTWR5SklRaDBHR1BkNmtNVEtPYnhYbmZQWENVV2JheTZVLTg5SVI1aW00RUtQT2xCNk1GaFpIR2Z6R3VCRQ?oc=5",
-      "fonte": "VEJA",
-      "publicado": "2026-12-18T21:48:08+00:00"
+      "titulo": "Luigi Mangione é condenado a 35 anos de prisão por matar CEO de seguradora de saúde",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZDkzVmpIdGxZbUppSlhyUi1veXNPYUJoQTlZLXVreEdZdlB6R1FGVUprVkg3ZElLVkFGUWludnN4WXVFeFdqQS0wNHZ6OWx2SmdReEpmSm9aVldEMmFTZldpVnhnaGVTYzJnajJQdDZHeU1DWGNXTnBpZUN2OGJJdnYyTzFXaGtHQ0dCdkZwdVJHb3F6RVI2WTBrRQ?oc=5",
+      "fonte": "Gazeta do Povo",
+      "publicado": "2026-12-18T21:34:00+00:00"
+     },
+     {
+      "titulo": "Condenado por matar CEO de plano de saúde nos EUA pega mais de 35 anos de prisão",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWk4Y3lRNFR3dnY2Y1dTRmpLNmFmdkxkQmZSbmFGVXExQkptcWlIWEVCRDFkME5YWE1uUFk2aUljcElsZVB6Z3JRa2hLdEluUWZEQ3VzNGR5Z3lmYlV3akc1aUJuV0tYdGV2RnJQTlJJR1FnaDczTTR2b3Z6NW5vS09tbGhHallJb1JTeW5Nd1otdGRaaDNUNTdyM1k2WkhDR1phR01lMWFxcVdNY2UxZngzZnpxZWQ00gGzAUFVX3lxTE1uMTBOeVc4c0xFRDFHTGVERi12S0d1WjBHZk9sTk5LcnJvQjVLMWszZTJOWmY4amlsUFhnUEtlaVp2MHpUS2F6Y2w1aFpVNGFSQ0UwQUJFQW1aUUNiQVJkNzZtNHgyUy0zaVRPcTFVR0FXX0lqMmw0UHNVb0JqX0pJZ3c5OFc1UWJKODU1UXJPbnBfZ3k2THRvYUxJRk00bTNoLTFqcE42M2g1TDVOYmM4NU5N?oc=5",
+      "fonte": "TNH1",
+      "publicado": "2026-12-18T22:12:17+00:00"
+     },
+     {
+      "titulo": "Luigi Mangione é condenado a 35 anos de prisão por matar CEO",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS2xtdXBVSm94V0pZWXVLUFJyVjZqcmhianJZYk9xNUlrSkt5dVhhOU1nX2oxckJzN0FIUDVyM3ByNEdWLVA2ZWF5VDdrTE56WWR5RmtQSnlVa3dkUUdUc2c4RHJVb19yWHQwRWxsNFNzQXByMUNiS0NMZGpIVkFjWHRnUldFbnNkV05rNWVfRHJsdnpX?oc=5",
+      "fonte": "Pleno.News",
+      "publicado": "2026-12-19T10:45:00+00:00"
      }
     ],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "ceo prisao ideologico",
-      "link": "https://www.tiktok.com/search?q=ceo+prisao+ideologico"
+      "termo": "ideologico eua condenado",
+      "link": "https://www.tiktok.com/search?q=ideologico+eua+condenado"
      },
      {
       "rede": "Instagram",
-      "termo": "#ceoprisaoideologico",
-      "link": "https://www.instagram.com/explore/tags/ceoprisaoideologico/"
+      "termo": "#ideologicoeuacondenado",
+      "link": "https://www.instagram.com/explore/tags/ideologicoeuacondenado/"
      },
      {
       "rede": "YouTube",
-      "termo": "ceo prisao ideologico",
-      "link": "https://www.youtube.com/results?search_query=ceo+prisao+ideologico"
+      "termo": "ideologico eua condenado",
+      "link": "https://www.youtube.com/results?search_query=ideologico+eua+condenado"
      },
      {
       "rede": "X",
-      "termo": "ceo prisao ideologico",
-      "link": "https://x.com/search?f=live&q=ceo+prisao+ideologico"
+      "termo": "ideologico eua condenado",
+      "link": "https://x.com/search?f=live&q=ideologico+eua+condenado"
      }
     ]
    },
@@ -952,8 +751,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "descola cai ibovespa euforia periodo",
-    "busca_social": "descola cai ibovespa",
+    "busca_contexto": "descola fica estavel semana dolar",
+    "busca_social": "descola fica estavel",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -973,116 +772,59 @@
       "publicado": "2026-12-18T23:16:59+00:00"
      }
     ],
-    "contexto": [],
-    "videos": [],
-    "buscas_sociais": [
-     {
-      "rede": "TikTok",
-      "termo": "descola cai ibovespa",
-      "link": "https://www.tiktok.com/search?q=descola+cai+ibovespa"
-     },
-     {
-      "rede": "Instagram",
-      "termo": "#descolacaiibovespa",
-      "link": "https://www.instagram.com/explore/tags/descolacaiibovespa/"
-     },
-     {
-      "rede": "YouTube",
-      "termo": "descola cai ibovespa",
-      "link": "https://www.youtube.com/results?search_query=descola+cai+ibovespa"
-     },
-     {
-      "rede": "X",
-      "termo": "descola cai ibovespa",
-      "link": "https://x.com/search?f=live&q=descola+cai+ibovespa"
-     }
-    ]
-   },
-   {
-    "id": "7e941b719c",
-    "frente": "ECONOMIA",
-    "titulo": "Ibovespa fecha em leve alta de 0,02% apoiado por Petrobras",
-    "resumo": "",
-    "por_que_importa": "",
-    "nota": 5,
-    "angulos": [],
-    "ganchos": [],
-    "perguntas": [],
-    "hashtags": [],
-    "busca_contexto": "apoiado fecha ibovespa petrobras alta",
-    "busca_social": "apoiado fecha ibovespa",
-    "empresa": "",
-    "raio_x": {},
-    "estrutura_video": [],
-    "primeira_publicacao": "2026-12-18T21:39:00+00:00",
-    "ultima_publicacao": "2026-12-18T23:00:24+00:00",
-    "materias": [
-     {
-      "titulo": "Fechamento (18/12) | Ibovespa fecha em alta leve de 0,02%, aos 165.061 pontos; dólar cai 0,31%",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZTUJFY21EX19ZNjd0RHYta0JPZGlmak9OczZNaERHVFZxbGJYdlRGcWNmRlVWUlJ5dmxhQ2pqMlNlZ0UwZFJINXY0ZWJ5RjhfTzFTeGgwa0pWQjFuRFZQWFp4a3IzcmNLWVhGSmxJcFhzQ2dzLVE?oc=5",
-      "fonte": "InvesTalk",
-      "publicado": "2026-12-18T21:39:00+00:00"
-     },
-     {
-      "titulo": "Ibovespa fecha em leve alta de 0,02% apoiado por Petrobras",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR1FLYTlOX0dNMUcwdkJuaEYySGRja3VWc3JRYVJhNXN1Z2RxTGZnQWpXbGo2MmNHMW9HckNLZjR3UnpucGJZcU53VFZ6Vzk5LUNmaFJzZUVVNHByMm9ZUzk1a3dtLTZ4dWpkOFJXRXJNVlVUYU51b2pxWjhVWEZKOFlwS1hwcHJsLWpoUTdqYW1RT2wweG5nTHc1RG5jOS1BLWFr?oc=5",
-      "fonte": "SBT News",
-      "publicado": "2026-12-18T23:00:24+00:00"
-     }
-    ],
     "contexto": [
      {
-      "titulo": "Ibovespa tem 1ª alta de dezembro com Petrobras em dia de Fed, Copom e tramitação de medidas fiscais",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR19qMUl0TW5aa0NtUWJVYzBOYlJhQlpiM0xlQWxlUGU3b0M1NkZwVndZRGY5Sy1abE5uWUFxWnhvUlR6VzdvZEMtREZkME5xNTI3TGZsbDZLZG5QeGpsQkFobWhLWUNSQlgwS3FBWFFfNWlzU3IzNEh2TW1hQnRXbloxZU1iczdTaGVoXzcwQ081eWg2SDlDTTdPUUlrMjRyMHF0WEZ6R2I2UkNveU5NOG91elRVOEpLcGNCTVRDWWUwbmtLWkczYtIBzgFBVV95cUxQbTZzdE5YY2FFUG9DVDFpZkVPR2liVUQ2RHlMLVd4RXg4QlQ4Um9pSTRtYTkwQjVnbjlDN0pfRF9wZXBpVzdKdk1XQ3ROc3hQTUwwYVdDWldETTVPUVdqVHQ0YjFac0oyS2xIMmVPVHBvTFpqWExKbmIyVTJmb2Nhb2E1ZFhsbWUzMWJaT2IwQ2lZeVhmUVByN3N2LW9EMFVHOC04RHVaQTNicVBJekJ4ZllneUtfM19DRlN6QWVzb2RRQW5LMzRsbGJVS2J0QQ?oc=5",
-      "fonte": "Notícias Agrícolas",
-      "publicado": "2026-12-09T08:00:00+00:00"
-     },
-     {
-      "titulo": "Ibovespa B3 sobe 0,70%, com apoio do exterior e Petrobras; dólar fica em R$ 5,77 novamente",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcF9qdkR2VFlIR1F1NmpFMi1MSjVreW92OEE0UjZUSXcxM3V3VHBMU3RjSUttYVluQUd2ZXVsblEtS3d0Tnc0VXlISkwxN20xTnEwNmZSSGhGbXA1ejRxckdaSEhTN2xJMkV1UmI5ZEpTcHBDb0JsQlI1X3VxOWZwcEhJZWVlSjZPeEwxQXJ0eFlNY3JNR0FzSUFBUlhrbG5BRjVpTXFLaWlLWjJYSlVxOFZRQktVbXd2d1JXRE1RV1JLZnJJdWNScTZaZ1hxdw?oc=5",
-      "fonte": "Bora Investir",
-      "publicado": "2026-12-16T21:53:00+00:00"
-     },
-     {
       "titulo": "Informações Financeiras - Enfoque",
-      "link": "https://news.google.com/rss/articles/CBMisARBVV95cUxQUDRJS0RUQk9PTjNDRElETWk3aVM2RXU1TnlONzhMOFJPNnoyTGxLQjd1bHFuZXNrNFdRdmJCOXdqQXlvNFhzT1AxR2R1eXFXV1NVcmxTTk5LZjd6blhIcUhhTEJpQzJLT09Cbzg2MWZVWEpiNmRXUW5TSU9fUHUzT1BQMmdvTVJrY2xBRVc2amhNYVpRaHFENTctekQ0M2I4TWpXb1psY20wTnNGZy1ETFNKTEZ6MHotdGxudkFvWXhKYktzM2NkQlQzYXRIREF3NXB2WHBIZmJzSEpPcC03LVBOM1RpQ2JYemM4VjVXeGtfOUdnd2hPcF9lekdISWNKNThKWW1CelcxZlpwZEV6YkJGNldKSDc3V1JSb2M4QTU4LVlrQ3VOZklzUEs5VzdZV2ZIRk0yWGY5cE5DZmxIMHNPaUxqSmN3YUxURWNyb3N1VmVBRlk2cmIxN0RzSGtZVlBjOGQ0QmJZLUZxTzFzVC1ESVNiRTFnUXFFUnByUlNKOHdfTGFDZEtPY1JlcmxQelppTlFLVWFCalpYUmlILWJRWTJiRkUxSi1CUnJZMW1VRVdnQXJGdW15ZmFfaVByN1BUMkhpbzRPRk1FNVE3bERiWEo2Ymg0OVFWNFJvQjdWX3UyU0l3eHloVVV3ZnFxOGF0cG1jQklwLUNJSWdqdmhSaTlGbFVLaXpya25aclhQejVEeDV4c2thVW1jSE5jblgxbVZDZHZnVHlLV1ExTQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxPRjMzTG1RTUdEclNNV0szajdsR3o1M0NGMWtPOUI2el90dHRaaVR4RG5mWmlVSjdybmpuSFM0NUtqeXczaVNONXNMTi11WTBxREtVcHBtNWtBamdqUGlhTFhlNjlQZFYwVWRjQjVKMlBXVDY1czVJbThqVEdncFdPZFRlUlNiaUJuN1o4emxBaDlkMllIa1hVLXVkbnBWMnhzUVlZM1owREtWZU9aQlV1VzhfMkFacHU5ZGNtQ1lEclJHd0NqR0dxZV9yV3N3X193WTMxLS0wLTZEVjdyanZJbzhmWWVoSmRuVkpWSWtoQl9SaWhUb2ZsZF8wWTNuV3VTWTZIR2NiVE9sS1hSaXBURmx1NnNNeDd4M3hVekY3T1hLckl1OUlRUDE0cS1DbjUyd2VnMnZTc0dVZHV1QmNXeHROaDVFazlja2htM3FwYXE2cEh0Smh1QjFndEJibVYyYWhXQUh2eHBIRHR4UjZQVEFsMFBTSW5RaloyV0ZhdHNsMGlmeGNfZ3lILVJIXzFGZ0lkQ2JPTG1walNFaFVocjdUajZEQ2NHaHczVmVVUzh5ZDB6ck44VVZWVkFuSHhIQkJLV1JFWlBxNUE5bllxa3dsb1pVWWpqaW1odTQzbktfRnNxVUlITUxqQW1GZ3ZwX0pTOTQ3alo?oc=5",
       "fonte": "Enfoque - Informações Financeiras",
-      "publicado": "2026-11-24T08:00:00+00:00"
+      "publicado": "2026-12-04T08:00:00+00:00"
      },
      {
-      "titulo": "Ibovespa busca recuperação, com apoio de Petrobras e Vale",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN3YzdHV0bDFJRHRLWE1BRDJkTWtpLTd2UXR3bjIzRTBDeDlHZWVvWk9LZFpRQXc0c01jSzNvNWpadE5TcDhIS2RmV1ctelpiRjBMZmVJbTRhZzNaMmlCZ1pjbUFsTHRmR1lQSVkyQTZ2anZzT1U0eVNOTmRhQUs2N21JNnNORWhvbU41a0JtMjhqUVBnVXFqRF93dmszVlZrNVpR0gGoAUFVX3lxTE9acFVPSHFSUVk1ajJFNXd0OXVQQlRHMENoUDBBOTVpX0J2eGxGZFh0ZUJMelJqS0swelJNMWp6UEJGa3JKeDBSNGRzWXpxRTZKajFmbVBLMWZTcGVKcGJWem8xTDl6YjBkbmVDcnJhcWpJNkktbmJ2UkhHQy1hdEhDLXdBYlk5S3BXQjExTUR0T3RDZFFzamJCRVgzOG81Z181emctTHdDdg?oc=5",
-      "fonte": "Investidor10",
-      "publicado": "2026-12-17T14:50:06+00:00"
+      "titulo": "Ibovespa anda de lado, mas tem 3ª semana negativa seguida; dólar recua novamente",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYXFXYzBNLVhRZmlYaXBTX1h1ajItOExwWDc5X2lNU3lzeTFRQXVsRVo0WDBrRGQ3Sk5uUFlTQ0g5U2RQSWU0NmlZNnlrLWktMWQ4azAxeVhUdTZ5NG1TUFBLemptcjBVeG8tcGdrQTRtUHRyTDJQV0FQMU5NM3UyZHVoMmRfcHhVMkZJSkFNVQ?oc=5",
+      "fonte": "InfoMoney",
+      "publicado": "2026-12-18T21:25:19+00:00"
      },
      {
-      "titulo": "Bolsa sobe após quatro quedas, com apoio de bancos; dólar fecha a R$ 5,77",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVFduSzd5U09nZVY1V3V4NWppa0xKdzZGeVBYdElsYlMyU0RQVXBneEZMUTBPb2hfRGY1NUF5QXRoUW5qN2pKMkR6WHYydDh6ZmtyMGFQUF9hSXZzNlBpZWEyTFpoYUlob1R0QlVwZUcxUVhYYld1WXFRckEwMkJicTR3SlAyMEh1aFVwOG03SGRmN0FwX2ZRWnA2ZE1la2dPSFY3UXRR?oc=5",
-      "fonte": "CNN Brasil",
-      "publicado": "2026-12-16T12:25:06+00:00"
+      "titulo": "Dólar fecha a R$ 5,516 com queda de 7,07% na semana, a maior desde a crise de 2008",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTTlyWGlrUW1lbXJ4b21QbEEyLXZoRU9YUjd3UWotendOOURoTnVUSDN6bUVJbWdBajRBQnA4ZlgxVjEwOVhVTmRYQ2dMZzIzTWxIZVlTRkJHdGdiWm41WGFrV0w0UnR2SDlxZWk5eUVYbFVCcDRnczNxVmZIZTltcUQ0cEtfTVk2eFFiSE5wZkltVWcwNEMtY3VmLVJveXJEZE1Z?oc=5",
+      "fonte": "A Crítica de Campo Grande",
+      "publicado": "2026-11-28T08:00:00+00:00"
+     },
+     {
+      "titulo": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pSHVoekhFQ0x1NloyTWlBdE85c0drQXRHNG9OTVNNcUVyOS1IRDRpdG9jUk43Xy1vdXpfRmFEOEhkclVTRlM0OElrLXRZcFNaS3k1T0dtckpXTm1zX2VhZmF5TEZGbEN2NTcwNUE4LVNyZXM?oc=5",
+      "fonte": "drd.com.br",
+      "publicado": "2026-12-18T23:08:23+00:00"
+     },
+     {
+      "titulo": "Paraná poderá ampliar o Teste do Pezinho para rastrear 51 doenças; veja a semana da Alep",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PY0ZmTXBodlRHWlZFeDlsWEVpX3RESDlfQnJuTldkeGdUdVA1SWFUMjlPZGM1Nk5yeVJqa2pRSW1obUR1bl9zbm15c0haYWRiSjlTNlVNX2VQaTNZOV94YXo0NU1TZFhxZGtwWEp2QzZpN0dyRXU2M2Z4UEtYd9IBgwFBVV95cUxQdWFpa1Vkb3lRZi01NnRDZ1M1Tmt1WkFjOWhlOEU1NWJIYWpJZnVINzN0VXdKQTdVb3M5WTdWLXhmZWg1eF9VMEt4WktaSjk2T0dKaUhUN3UzMUJiWEhhT0ZBNTlXY0ZOS2xZeW9fSEYtZ282Ni1FaE1qN05EdnBtWTBhSQ?oc=5",
+      "fonte": "Bem Paraná",
+      "publicado": "2026-11-28T08:00:00+00:00"
      }
     ],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "apoiado fecha ibovespa",
-      "link": "https://www.tiktok.com/search?q=apoiado+fecha+ibovespa"
+      "termo": "descola fica estavel",
+      "link": "https://www.tiktok.com/search?q=descola+fica+estavel"
      },
      {
       "rede": "Instagram",
-      "termo": "#apoiadofechaibovespa",
-      "link": "https://www.instagram.com/explore/tags/apoiadofechaibovespa/"
+      "termo": "#descolaficaestavel",
+      "link": "https://www.instagram.com/explore/tags/descolaficaestavel/"
      },
      {
       "rede": "YouTube",
-      "termo": "apoiado fecha ibovespa",
-      "link": "https://www.youtube.com/results?search_query=apoiado+fecha+ibovespa"
+      "termo": "descola fica estavel",
+      "link": "https://www.youtube.com/results?search_query=descola+fica+estavel"
      },
      {
       "rede": "X",
-      "termo": "apoiado fecha ibovespa",
-      "link": "https://x.com/search?f=live&q=apoiado+fecha+ibovespa"
+      "termo": "descola fica estavel",
+      "link": "https://x.com/search?f=live&q=descola+fica+estavel"
      }
     ]
    },
@@ -1097,8 +839,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "bradesco deixa bradespar fazenda board",
-    "busca_social": "bradesco deixa bradespar",
+    "busca_contexto": "trabuco assumir board deixa gluher",
+    "busca_social": "trabuco assumir board",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -1118,53 +860,28 @@
       "publicado": "2026-12-18T22:10:51+00:00"
      }
     ],
-    "contexto": [
-     {
-      "titulo": "BTG e Itaú lideram o desempenho dos grandes bancos em 2026",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQRTZ5SnVJbk5SUXkwU1YyYkxtZWlxYkg4dXVrQjQ3QVdkTGJyTXFVMmFFNE5EMDVsNVotSW5tU1VXdTJyVVhmWGNzNDVNRmpJNGFrRnloX0s?oc=5",
-      "fonte": "TradeMap",
-      "publicado": "2026-11-27T08:00:00+00:00"
-     },
-     {
-      "titulo": "Trabuco terá de vender ações do Bradesco ao assumir o Ministério da Fazenda?",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX0hxTnlibmdDQzBxNGlHXzNxXy1DQjFOQktobTlXWl9zZi12WUYzdGM1R0V0UmhiUFlxMi1kLWdQZFY0ajF4X2RnZ2dmbDVHWS10X2lWLWlOZWJrQkM2V2ZQdUJYUzhXMkYwRFNVLTZIWmFqSm5tUm5qMkVvU2FEdThIVnFvVDRfb3dsQU1TX3FJUUhoWGJZdDZmdnpVRHdDdm81UUZmZl82RWNySFlQSFlvNnBoSHPSAbwBQVVfeXFMTjZrSDY0OV94RFA5RzROWDNVOHlzU0dxTXlzZnh0SkJnNVhZc2MtLWFaY0ZYMW14eG1FMTF0NXVTQjRydDlQa0ZhUDd1V05UQW5YbGtaMGI4NnQxZEU3S1oybHJzQWFUYVFkeEJjYXBCeHdaRVl0QkpEUDNhZlkzSC10SGJQZGZzSmUybU1WRjdPSUd3dUw3eFd1ZlN1OGNKb0lJZFMzX0o1OUdPMzg5S3RPTzlFa3lRZ0JDa3I?oc=5",
-      "fonte": "InvestNews",
-      "publicado": "2026-11-27T08:00:00+00:00"
-     },
-     {
-      "titulo": "UE - Percepção Econômica ZEW (15/12/2026, 07:00:00)",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxS2E0NnU2VU5qZ0JnQVd6WTJhdU5rbWttSEZtc2ZDdFl6VVREa1JFUWNKd0cxc0ZxdTJGdEVsQUEtZHFzdEpXNW5ibkczRWJkU0lxTjRtTU0?oc=5",
-      "fonte": "TradeMap",
-      "publicado": "2026-12-15T10:00:00+00:00"
-     },
-     {
-      "titulo": "Bradesco e Bradespar trocam comando dos conselhos após renúncia de Trabuco",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2VYTW55VTlDakxlV2Y5Y1NGMC1vTi1yaTZjMWNiSldpMm4xZGxiQzNJa1JzVFBYOWdQSThOS2x1RVRrdkZzZWtGSXFQWHV1NElORU9DX0lkRDZTZkd6Y2tPb0lxOVZoY2hMcGpoRnh1VzVnNEotVU01eWpOdkw1YlRCSW9FSlA0V1Rnd2VrYXB2OERZLVZETG9ZSWpyVjRtcWk4WmdWNTJYODZf?oc=5",
-      "fonte": "Traders Union",
-      "publicado": "2026-12-18T22:11:40+00:00"
-     }
-    ],
+    "contexto": [],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "bradesco deixa bradespar",
-      "link": "https://www.tiktok.com/search?q=bradesco+deixa+bradespar"
+      "termo": "trabuco assumir board",
+      "link": "https://www.tiktok.com/search?q=trabuco+assumir+board"
      },
      {
       "rede": "Instagram",
-      "termo": "#bradescodeixabradespar",
-      "link": "https://www.instagram.com/explore/tags/bradescodeixabradespar/"
+      "termo": "#trabucoassumirboard",
+      "link": "https://www.instagram.com/explore/tags/trabucoassumirboard/"
      },
      {
       "rede": "YouTube",
-      "termo": "bradesco deixa bradespar",
-      "link": "https://www.youtube.com/results?search_query=bradesco+deixa+bradespar"
+      "termo": "trabuco assumir board",
+      "link": "https://www.youtube.com/results?search_query=trabuco+assumir+board"
      },
      {
       "rede": "X",
-      "termo": "bradesco deixa bradespar",
-      "link": "https://x.com/search?f=live&q=bradesco+deixa+bradespar"
+      "termo": "trabuco assumir board",
+      "link": "https://x.com/search?f=live&q=trabuco+assumir+board"
      }
     ]
    },
@@ -1179,8 +896,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "bradesco oficializa cargo conselho administracao",
-    "busca_social": "bradesco oficializa cargo",
+    "busca_contexto": "oficializa trabuco saida cargo gluher",
+    "busca_social": "oficializa trabuco saida",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -1200,64 +917,256 @@
       "publicado": "2026-12-18T21:55:00+00:00"
      }
     ],
+    "contexto": [],
+    "videos": [],
+    "buscas_sociais": [
+     {
+      "rede": "TikTok",
+      "termo": "oficializa trabuco saida",
+      "link": "https://www.tiktok.com/search?q=oficializa+trabuco+saida"
+     },
+     {
+      "rede": "Instagram",
+      "termo": "#oficializatrabucosaida",
+      "link": "https://www.instagram.com/explore/tags/oficializatrabucosaida/"
+     },
+     {
+      "rede": "YouTube",
+      "termo": "oficializa trabuco saida",
+      "link": "https://www.youtube.com/results?search_query=oficializa+trabuco+saida"
+     },
+     {
+      "rede": "X",
+      "termo": "oficializa trabuco saida",
+      "link": "https://x.com/search?f=live&q=oficializa+trabuco+saida"
+     }
+    ]
+   },
+   {
+    "id": "5942541504",
+    "frente": "ECONOMIA",
+    "titulo": "Nomad aponta alívio no Ibovespa com suporte de bancos e alta do petróleo Brent no fechamento",
+    "resumo": "",
+    "por_que_importa": "",
+    "nota": 4,
+    "angulos": [],
+    "ganchos": [],
+    "perguntas": [],
+    "hashtags": [],
+    "busca_contexto": "fechamento alta alivio suporte ibovespa",
+    "busca_social": "fechamento alta alivio",
+    "empresa": "",
+    "raio_x": {},
+    "estrutura_video": [],
+    "primeira_publicacao": "2026-12-20T23:25:08+00:00",
+    "ultima_publicacao": "2026-12-20T23:25:08+00:00",
+    "materias": [
+     {
+      "titulo": "Nomad aponta alívio no Ibovespa com suporte de bancos e alta do petróleo Brent no fechamento",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbG1tY0Z6d3c5czVkWjh5TlROYlZUdWhORlRaTkVyRVVmSmhJR2ZqQ0hYeWk3QzRXNWJtT1RYN3VpSTFpMXB5cEVXY1QwYThMVkZFN2NJU2lpaUhQTUNDcVlOVGVlZG5pbTVjMDAxR0RVSExFOFVWLWljM0FUWTA1bWZpU3FiZ1JGQlhCeEhUeXVaSTc0RXdIbnZtRzBHcGhkbk15eGY3UkxobFlvcFFwV0xLNk85QUUxcUpVeVNHR0Q?oc=5",
+      "fonte": "Brasil Inovador",
+      "publicado": "2026-12-20T23:25:08+00:00"
+     }
+    ],
+    "contexto": [],
+    "videos": [],
+    "buscas_sociais": [
+     {
+      "rede": "TikTok",
+      "termo": "fechamento alta alivio",
+      "link": "https://www.tiktok.com/search?q=fechamento+alta+alivio"
+     },
+     {
+      "rede": "Instagram",
+      "termo": "#fechamentoaltaalivio",
+      "link": "https://www.instagram.com/explore/tags/fechamentoaltaalivio/"
+     },
+     {
+      "rede": "YouTube",
+      "termo": "fechamento alta alivio",
+      "link": "https://www.youtube.com/results?search_query=fechamento+alta+alivio"
+     },
+     {
+      "rede": "X",
+      "termo": "fechamento alta alivio",
+      "link": "https://x.com/search?f=live&q=fechamento+alta+alivio"
+     }
+    ]
+   },
+   {
+    "id": "1633fb6c6c",
+    "frente": "ECONOMIA",
+    "titulo": "Preço Atual do Dodge Journey: Impacto da Inflação em 2026",
+    "resumo": "",
+    "por_que_importa": "",
+    "nota": 4,
+    "angulos": [],
+    "ganchos": [],
+    "perguntas": [],
+    "hashtags": [],
+    "busca_contexto": "2026 dodge preco inflacao impacto",
+    "busca_social": "2026 dodge preco",
+    "empresa": "",
+    "raio_x": {},
+    "estrutura_video": [],
+    "primeira_publicacao": "2026-12-20T23:12:00+00:00",
+    "ultima_publicacao": "2026-12-20T23:12:00+00:00",
+    "materias": [
+     {
+      "titulo": "Preço Atual do Dodge Journey: Impacto da Inflação em 2026",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa2dLQzNsM29BWS1vZUFKVkhWbk5tY0ExUWViN1V6Q1UyUU9hNmhyQUtvTUJQU1pfcmw5eVFGWE5PX2RsQjdtNzJjQVV3dW5wVTFxZGEySmx4eEI5a2o2WTFUVm4tLW8xR1NPZlU4cnVqaVlMdmZtakJUWEtGMHVkQWhJdkhEYzlHbVNj?oc=5",
+      "fonte": "Jornal Brasília Capital",
+      "publicado": "2026-12-20T23:12:00+00:00"
+     }
+    ],
+    "contexto": [],
+    "videos": [],
+    "buscas_sociais": [
+     {
+      "rede": "TikTok",
+      "termo": "2026 dodge preco",
+      "link": "https://www.tiktok.com/search?q=2026+dodge+preco"
+     },
+     {
+      "rede": "Instagram",
+      "termo": "#2026dodgepreco",
+      "link": "https://www.instagram.com/explore/tags/2026dodgepreco/"
+     },
+     {
+      "rede": "YouTube",
+      "termo": "2026 dodge preco",
+      "link": "https://www.youtube.com/results?search_query=2026+dodge+preco"
+     },
+     {
+      "rede": "X",
+      "termo": "2026 dodge preco",
+      "link": "https://x.com/search?f=live&q=2026+dodge+preco"
+     }
+    ]
+   },
+   {
+    "id": "84d89485b8",
+    "frente": "ECONOMIA",
+    "titulo": "Mesmo com ajuste fiscal, dívida pública pode superar 100% do PIB em 2033",
+    "resumo": "",
+    "por_que_importa": "",
+    "nota": 4,
+    "angulos": [],
+    "ganchos": [],
+    "perguntas": [],
+    "hashtags": [],
+    "busca_contexto": "pode publica 2033 superar mesmo",
+    "busca_social": "pode publica 2033",
+    "empresa": "",
+    "raio_x": {},
+    "estrutura_video": [],
+    "primeira_publicacao": "2026-12-20T23:00:00+00:00",
+    "ultima_publicacao": "2026-12-20T23:00:00+00:00",
+    "materias": [
+     {
+      "titulo": "Mesmo com ajuste fiscal, dívida pública pode superar 100% do PIB em 2033",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWk93VEpBQmZKOWhrUE5Zc3BwWnVlZ2ZFQW1rVjJIVEpveEtqR1VBeWtOckc0VEFubDBwYnlEdkpNY0RyYVNEQlhMVFB6cnFiX29UaU85MjVocF91aTIxR3piV25wYldtNHVLUmZDa2thbFNwcHQwWEpTZ1E5UnBEbVJqazhQZktXYko4djVQMGhOYWpSVm9lcl9TT3lTQkhNQnc4d0t3UEY?oc=5",
+      "fonte": "Times Brasil | CNBC",
+      "publicado": "2026-12-20T23:00:00+00:00"
+     }
+    ],
+    "contexto": [],
+    "videos": [],
+    "buscas_sociais": [
+     {
+      "rede": "TikTok",
+      "termo": "pode publica 2033",
+      "link": "https://www.tiktok.com/search?q=pode+publica+2033"
+     },
+     {
+      "rede": "Instagram",
+      "termo": "#podepublica2033",
+      "link": "https://www.instagram.com/explore/tags/podepublica2033/"
+     },
+     {
+      "rede": "YouTube",
+      "termo": "pode publica 2033",
+      "link": "https://www.youtube.com/results?search_query=pode+publica+2033"
+     },
+     {
+      "rede": "X",
+      "termo": "pode publica 2033",
+      "link": "https://x.com/search?f=live&q=pode+publica+2033"
+     }
+    ]
+   }
+  ],
+  "STARTUPS": [
+   {
+    "id": "b8ecf6bcfc",
+    "frente": "STARTUPS",
+    "titulo": "Pais Natal descem pela fachada do IPO do Porto e surpreendem crianças internadas",
+    "resumo": "",
+    "por_que_importa": "",
+    "nota": 5,
+    "angulos": [],
+    "ganchos": [],
+    "perguntas": [],
+    "hashtags": [],
+    "busca_contexto": "pais fachada porto natal surpreendem",
+    "busca_social": "pais fachada porto",
+    "empresa": "",
+    "raio_x": {},
+    "estrutura_video": [],
+    "primeira_publicacao": "2026-12-19T21:58:17+00:00",
+    "ultima_publicacao": "2026-12-20T22:31:00+00:00",
+    "materias": [
+     {
+      "titulo": "Pai Natal desce fachada do IPO do Porto e surpreende crianças internadas",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZENfaUU5ek5kRjJqNUN0dzdKZFJRQS1zeG9VYWJfSGJfU1lCUXdUNXhXekhxaTFYVEsybGc3QzlBMDFtMUkyS3N0T3MzNUQxZFV3X0pIYmdRdklGdTE1ei1aaWpzVVJua1JTY1VGdGFWXzA5RjN0bmlLeGJ6RDRKWDdCRWJWWDFBd0ZMQUhJRmtJaUdSNDBUTzNoT2tEOThsVkVGTmdBWnVxZw?oc=5",
+      "fonte": "Notícias de Coimbra",
+      "publicado": "2026-12-19T21:58:17+00:00"
+     },
+     {
+      "titulo": "Pais Natal descem pela fachada do IPO do Porto e surpreendem crianças internadas",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTkNjVENvZEZZX09UbkZidnVsRHpEU3JacHdrLWM1OXp6Qmp1OFdEU1RSaGVUREoxaUFpZHRnYko4OERteG4tczBkRmZnR3JJRnVETVgzakF0UWRHZEtjYThBUktBMlh3UmhGYzFGbzZJMk9xNFhkTnVLblFrcHkzaUo2RzFlMUFIVUN0eHZHN3BPaFBteUQwUzJUV0UxcUtKak80YnpCeWhtekU?oc=5",
+      "fonte": "O Vilaverdense",
+      "publicado": "2026-12-20T22:31:00+00:00"
+     }
+    ],
     "contexto": [
      {
-      "titulo": "NOVO MINISTRO | O presidente do Conselho de Administração do Bradesco, Luiz Carlos Trabuco Cappi, aceitou o convite do presidente Luiz Inácio Lula da Silva para assumir o Ministério da Fazenda em seu quarto mandato. A partir de agora, Trabuco terá",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RV3NXV3dnMWtPcmQ5M0ItQmZSbVlYTlZDN0dMQVpWemNERGFsSWFWTFY3OWRsRktSRHZDaWtKcnBMZDAtc0xQZnpUVVlUOW9lSUE?oc=5",
-      "fonte": "Instagram",
-      "publicado": "2026-11-26T08:00:00+00:00"
+      "titulo": "Pais Natais sobem às janelas e surpreendem as crianças no IPO do Porto",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVDduN0dicTVfcDhTbVpJbTNWVzc1T2FpMGpOMjEtZldxcjdrcmdHQU9Sei1SZWY5ZUdhQ01NaUs2VkRVUUVONmV4c1UwMXJQQ25CNFN4SXVwLXExalBvMU45OEZ6b2s5S1lOZFA1X1RJcEdvUEdfLTFfNjRBMFI5Q1ZsNG1rNF85OE9PWUFUZ3RHLVktTUc5Y2lQV1BzNlVvTDYyZURyQ29aQ29QX1HSAaMBQVVfeXFMUGIyeWJGVDJ6QUpMTUNHT2d4ZWJFenlxcXlTTXNMWGVWQWR3N1NheGFka25DVi16TXpjY0RDNmZwOU9JaXFVTXdZVVVVaGJoZ1l5NEdvZnNQVTc4R0JSeHAxSDNpalZEMWFaNlFlSmdxSUtJekRIWlZoc1FSLVh4a3FXOVNueTVZUzhMWUZsUndjZEtrM1NyNHZvMU5OMUdZcXZaTQ?oc=5",
+      "fonte": "Jornal de Notícias",
+      "publicado": "2026-12-19T19:07:00+00:00"
      },
      {
-      "titulo": "Após indicação para Fazenda, Trabuco oficializa saída do conselho do Bradesco",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOVpYWlo1aGlIMkRoU2l1UEM4aTJ0bjN4ZDk0RktMS1VrelotVE9RWEdnY25rUDQxUEpZVkR3V3dWZ0JjZ2pYblNFX294NU8xZVd5dWFhVkxjZ2UySXhzN213MERCejJRbXNxQ202Y0FuRWtPZWRfb0pBaVJfU2J2dVdpZ3RhaUFBa250THVOS2x6TDNoS2MyVEUyeUNic01nQlNKTUlRNVowVk5ZY0R0aGpINXRibzBtWHc?oc=5",
-      "fonte": "CartaCapital",
-      "publicado": "2026-12-18T23:55:00+00:00"
-     },
-     {
-      "titulo": "Trabuco oficializa saída do Bradesco para assumir o Ministério da Fazenda",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNjB1TVJhaHA1Vkc1UGU0dkg1eDFsRjRmelVzS0YwQWEydFJBWkFtVE1BVXRjRWFlRTZ1aWlLdU05TlRleWhLUUVDTEhQbE1FN3Q5d0Y1UEhldDdxdFRaMDRORFlscVdDQUZmZXlyTklzVHVsZHA2Vmx5Smo2UnJzcHZZNUdwYXM4a1hQYUl1SWktNGZDcWszX2MtcVZBdkFYYzdqRnJFYXdzSm1DN3c?oc=5",
-      "fonte": "VEJA",
-      "publicado": "2026-12-18T23:39:21+00:00"
-     },
-     {
-      "titulo": "Governo Lula anuncia Luiz Trabuco para Ministério da Fazenda",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd1VXN1Awc0c1bTNZZkhRSDNFZG10d1VTYXc5eVgtQ1loaDhfaFZRTnVDR1REVEFMSnFIYTcyVjhYR3luVGlWRXdZbGd2SXlNZVNSc1pfMDFfRWw2NVNSVEV4NkxOYjRUZk9iaVJEc19mUjQ2WkR0bWVhd3lxQzVkZUdxaHJuMjAwRFBaSEdOX19Vd0VmNkxkc24za2NSQlZCczgxWUFSV2kwYXJuNEJfemh3UHBnZ9IBxAFBVV95cUxNUVJKLWY1a2xLMHlxUjl4VGVZaml5cFhoNVpFSjRhWjEtWVRWbFh4RHNFbnp0NGJSeThHNXBQMzlWU3lORlBSUFZJNjY5ZnlfVVFTb1NPUFhoMjdhQ3luUmhFQ1pEVjZHcFpBRENoUnlTZklMbk5ZclVfbkgyeHEtb1lybVRLVE13VExYSk1aMEtCZ2pXdU5WT05ZdlBBWDFKc29adjQ0a1cxNjR5QVc4S09mX095TU00dzZjX2dzV3hXRkow?oc=5",
-      "fonte": "G1",
-      "publicado": "2026-11-26T08:00:00+00:00"
-     },
-     {
-      "titulo": "Trabuco inicia processo de saída do Bradesco para assumir Ministério da Fazenda",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR0dMbnJNMkZrcVR0Y1VSakd4TXFqUXMybzNnM3F1T3ZialVzcXFVcDRJTVlVajIxa3p1U25MUEM2a2pQSzdmbTBoRXM1Vjd4NFgxRmlNc1V4NlZ3cTNmQW96Zk1zblJZMWYtN1I1aFRjTnJIYmotWnhOc2dvQkhwbWdjWVI1NC1HemhpYjkzZTlwMUEwcG5nTkM2QzhkTWgzOTZOMW9wQVhJa0NqYUtCR1lmY2RSdms?oc=5",
-      "fonte": "Canal MyNews",
-      "publicado": "2026-12-02T08:00:00+00:00"
+      "titulo": "Pais Natais fazem rapel e surpreendem crianças no IPO do Porto",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOVVJeFFnSUNsSm9CZWdyazBSbXgxdnNOSi04Rmw1YjNEay1Nb0NvUHoxZlA0cHRmNTN1WVhpR0h2bDZuZG4xWll6c1lMc0dHdWdrX0pPdGJ3R2taWkN5NVk1TVp4Um9FTUZsZ1hwemVZVF9fWGNTZWtVQzRwQzVicDVrcXFyVGFWV3V5aWJGMFg1cDVydUVTQWliN05Sc2tFeXFPYTZ6QdIBogFBVV95cUxQaDhBOS1PVzNNV1A1MmlLazc2OWlFSkpGM2hUMUJ6aVZvSmdMaXMxZnN5SUMzbXZ5V2hMSjBDSzVodzhIS2tiRm4za1M3ZzRnMmdwNktKY0NfaHRfaFZYV3lPcGNRZ0NWOWZ4dmNvR1JIUnJwNTVCclpHY0NfUV82RjJOWjZjazdfUFgyVkw2c3NpdGJHYW80N0N6eGJWc0FrYnc?oc=5",
+      "fonte": "Correio da Manhã",
+      "publicado": "2026-12-19T14:56:00+00:00"
      }
     ],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "bradesco oficializa cargo",
-      "link": "https://www.tiktok.com/search?q=bradesco+oficializa+cargo"
+      "termo": "pais fachada porto",
+      "link": "https://www.tiktok.com/search?q=pais+fachada+porto"
      },
      {
       "rede": "Instagram",
-      "termo": "#bradescooficializacargo",
-      "link": "https://www.instagram.com/explore/tags/bradescooficializacargo/"
+      "termo": "#paisfachadaporto",
+      "link": "https://www.instagram.com/explore/tags/paisfachadaporto/"
      },
      {
       "rede": "YouTube",
-      "termo": "bradesco oficializa cargo",
-      "link": "https://www.youtube.com/results?search_query=bradesco+oficializa+cargo"
+      "termo": "pais fachada porto",
+      "link": "https://www.youtube.com/results?search_query=pais+fachada+porto"
      },
      {
       "rede": "X",
-      "termo": "bradesco oficializa cargo",
-      "link": "https://x.com/search?f=live&q=bradesco+oficializa+cargo"
+      "termo": "pais fachada porto",
+      "link": "https://x.com/search?f=live&q=pais+fachada+porto"
      }
     ]
-   }
-  ],
-  "STARTUPS": [
+   },
    {
     "id": "945ccf1c9c",
     "frente": "STARTUPS",
@@ -1269,8 +1178,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "capital capta via milhoes allugg",
-    "busca_social": "capital capta via",
+    "busca_contexto": "via fidc polo capta capital",
+    "busca_social": "via fidc polo",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -1298,12 +1207,6 @@
       "publicado": "2026-12-18T13:30:40+00:00"
      },
      {
-      "titulo": "Fintech que paga fornecedor em dólar via Pix capta R$ 11 milhões",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTllxR3F0ZFhFSXlTQ3VweWNac1RGMTNTM3gzNzJUblIwa0F0NzVGczZOMUxkWk1yR21ETDNzb2FNemtoRXdFYUlRU2pDVGZTWEJoV1RZM3lSMzUxdGgxbmxQOWhBcF9SX1dJenB2UWM0b3pDR0NodnFpVnI2TlpqMGRoX09RVW9xa3dqbzFLRDFhYm9aT2diNzJTckFSajVvTmdCTUlGT2RteDZpeno2Z2x3?oc=5",
-      "fonte": "TV Sim Brasil",
-      "publicado": "2026-11-21T08:00:00+00:00"
-     },
-     {
       "titulo": "Mottu vira unicórnio avaliada em US$ 1,2 bi com aporte do Uber",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNemJVZzlfLWNnVjBIYVcwSEptWGNMUm0zNlctam9ZLUFfV1VNSThXTl82RnFZN2dRREpFdl83MGR5THB6eThrMzhGS0NZWXFBZVJjUlMxVGJiV1VuVlRBa3Zud2JXZkdveDg3TnBUNVlmY2NsaDh2ZHdvZUdtdlJvNUlFS3RCQzhkRnM5VmFhMjZ6Rk5ZMVNMRjRn?oc=5",
       "fonte": "TV Sim Brasil",
@@ -1314,36 +1217,42 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUUxsWl9xMXRSUlBZTEtnWlZIMVk3NWh1MTEya2g5OTBXWXlEb3ZRalhZVWc5R2s4bmczRE95NVlqdnE3M2hXVFA3Q1pqVkc3R3R6TlVhdHRtLU0tU2xfNmJGblJNdFZmU1FkOTYwSTVDb1NSZ05MeEVVckNlM2F1TjJOWW44Y19qZFNRSnhkajZ3MWE1OHBUblpfNkRzVlRNZXJyQ0JSZ2g?oc=5",
       "fonte": "TV Sim Brasil",
       "publicado": "2026-11-28T08:00:00+00:00"
+     },
+     {
+      "titulo": "Fintech que paga fornecedor em dólar via Pix capta R$ 11 milhões",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTllxR3F0ZFhFSXlTQ3VweWNac1RGMTNTM3gzNzJUblIwa0F0NzVGczZOMUxkWk1yR21ETDNzb2FNemtoRXdFYUlRU2pDVGZTWEJoV1RZM3lSMzUxdGgxbmxQOWhBcF9SX1dJenB2UWM0b3pDR0NodnFpVnI2TlpqMGRoX09RVW9xa3dqbzFLRDFhYm9aT2diNzJTckFSajVvTmdCTUlGT2RteDZpeno2Z2x3?oc=5",
+      "fonte": "TV Sim Brasil",
+      "publicado": "2026-11-21T08:00:00+00:00"
      }
     ],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "capital capta via",
-      "link": "https://www.tiktok.com/search?q=capital+capta+via"
+      "termo": "via fidc polo",
+      "link": "https://www.tiktok.com/search?q=via+fidc+polo"
      },
      {
       "rede": "Instagram",
-      "termo": "#capitalcaptavia",
-      "link": "https://www.instagram.com/explore/tags/capitalcaptavia/"
+      "termo": "#viafidcpolo",
+      "link": "https://www.instagram.com/explore/tags/viafidcpolo/"
      },
      {
       "rede": "YouTube",
-      "termo": "capital capta via",
-      "link": "https://www.youtube.com/results?search_query=capital+capta+via"
+      "termo": "via fidc polo",
+      "link": "https://www.youtube.com/results?search_query=via+fidc+polo"
      },
      {
       "rede": "X",
-      "termo": "capital capta via",
-      "link": "https://x.com/search?f=live&q=capital+capta+via"
+      "termo": "via fidc polo",
+      "link": "https://x.com/search?f=live&q=via+fidc+polo"
      }
     ]
    },
    {
-    "id": "6e7b2f1d7c",
+    "id": "bb70ae40ee",
     "frente": "STARTUPS",
-    "titulo": "Marco da IA: Helena Levorato defende equilíbrio na regulação",
+    "titulo": "Alemanha assume posição igual à da França no capital da empresa de defesa KNDS",
     "resumo": "",
     "por_que_importa": "",
     "nota": 4,
@@ -1351,43 +1260,74 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "defende levorato regulacao helena marco",
-    "busca_social": "defende levorato regulacao",
+    "busca_contexto": "empresa igual defesa franca knds",
+    "busca_social": "empresa igual defesa",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
-    "primeira_publicacao": "2026-12-20T19:00:00+00:00",
-    "ultima_publicacao": "2026-12-20T19:00:00+00:00",
+    "primeira_publicacao": "2026-12-20T21:52:29+00:00",
+    "ultima_publicacao": "2026-12-20T21:52:29+00:00",
     "materias": [
      {
-      "titulo": "Marco da IA: Helena Levorato defende equilíbrio na regulação",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQmhiVUl6RzJac1dMVzBQVk04T1hOeWNyU1VsRkdVejNVMEN0RXU5MkhfZ041aE1meDRKMlh0U1JYZHNDZDc2aF9HSWxXRUJnejVkZTJPOEZWa0hUcTNuWUppWUtmMGxCMmp2RHpYOC1yejhUT3J3OFZKOXJpbU56SDRLc3poTHZvd3kyWjhJZHd1UVp0WmZ4Zms4YTdQWnRzaE5LbzFsZXlnazhHM250YXRfZXA3MUxTa0dERjU3OTN3QUU1aUVhMTNQS2M?oc=5",
-      "fonte": "Canal MyNews",
-      "publicado": "2026-12-20T19:00:00+00:00"
+      "titulo": "Alemanha assume posição igual à da França no capital da empresa de defesa KNDS",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZDlCTnUwWldOMU9jNi14MWhxR3U1TEhVTGE1alBVOUlkdGNSS2RHYU1Lb2trMFM3T0o1SGRZWmJQTWlpLUV2SWVmMDhBeER1YjNVUWZyem9RSUNxc0xyZm9raFlIUmNtRDJVTkhaLUd1dUJjVlQ3NmZsNmhoamJxckpvbXFTNjZqeUtqR2dEclZGbi1RWHljRG5hbGk4TzRhckM1Q3ljbTVaUko0Q0hyOUJ6dlUtUjVTZEZkTg?oc=5",
+      "fonte": "Jornal Económico",
+      "publicado": "2026-12-20T21:52:29+00:00"
      }
     ],
-    "contexto": [],
+    "contexto": [
+     {
+      "titulo": "Alemanha compra 50% da KNDS e divide controle da fabricante de tanques com a França",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbmxCOVBIN25NSEZVdHpwVVFCYkVxT3hsNkx0TnB2S013OS1VTWcxTzFEU2ZXNDRSRGdyT2llNGxlNWNOZ3hBOVZpZTNqelMzNTkwd19zdW1WY2ZmOWNQT25IMXdYbkQwbTRNMXdiVTBwbnVJelRzdXl5cktNS3NtUlZFZFBjVFhPcG03bDhNcXRWdjZwdkxCN3pxdTdDcktTQ2dYRnhhb3UxanpmOGZxc0NNTXRtT1htZ0HSAb8BQVVfeXFMTzl5bjZ6a1ZPZGkzamxUWk4tSEVaYXpuVnpONzhDYm1aRU9mT2N2U3FkajRVenpiY09qNkduMTkyVGNqRzNaaVdOdUJFbWRyYlNVSmEtYWVYTW8tTFRldFA5a1hvdFFPUHZjYkdpN0JSOUc4REFZcHlGdVJmRmZWeDliMV9jRnlzUEZaTHJENVZGSGJTSDBmQlpfTWI4ZHhsXzI5UEl6M2JrM1VIN2pJejMwSklyVjllVDl4TDlVOFE?oc=5",
+      "fonte": "InfoMoney",
+      "publicado": "2026-12-19T14:06:20+00:00"
+     },
+     {
+      "titulo": "Fabricante europeia de tanques atrai número recorde de candidatos a emprego",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMnZuYTlIRlpodmdVVXdCbjhIS3hCYVFzUEE5QlIwNDJmekRiT19qZkZSaXhWTTZUQ1BQV0tfTHJDeHhjODNfQUpWaDVBQnRCalh0LVZzOUplSm1aQ01VaXJ5SnhuQm5MN0NtQ3FWdTFqRVp6S1c2WEZTNUNWTkhCd3JSb1A3RFpMNl83NC1VZDVDSkNWa1pFZXNlMElxX2llelF3N0hBdTNnZ0Q5Rk9oVmM4UldiVUXSAbcBQVVfeXFMTXdkYUZOeEJtOXo4WTlZU3RLcnpfYUJGSTBPUG51ejVzMlJ1S010R3FaVVVJOTl1Zk5NQzh6aEpiS3FZb2Z0Sjg1ZWVzUURDc2ZjaUJXRExjSU1pSHNxVEFEZ3lWQVNaZDI5RVZlRndmcHJHeDZabE5ZVW8yZm5Gb2ZEdWVJYWxvY20zdlhZS0RUQ3NzY3hYNE1MQjBVSzVZR2VnOFIyMVB1bEVRVFRzYi15WWJHUTlr?oc=5",
+      "fonte": "DW.com",
+      "publicado": "2026-11-28T08:00:00+00:00"
+     },
+     {
+      "titulo": "Meio a meio: França e Alemanha empatam na KNDS e miram bolsa; Nasdaq sobe 1,92% em Nova York",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc0dsV1Q2Vk9EOXJZdTFLT2dKVWdWR1MzTFZscG5HZzFlaDNITHRjX2k4aHY5RjV5TS1KNF9odHZkQk1oX1NGeVBWdzZZMC15a21Rb1dOMmJjNUhRNTZxemhielNRTURNUWp2OFdWdUZnWjlFNE9MZE9NTl9OcEk3U1RKZUl5OHViS1BGdTRuNG55Y1RXVEJRRmxXZG5OckRwV3AwMHdyRGI4QTNBUVQzMTdiVllFREJsRERiTWRLQUlQdjVLOUV4QVRR?oc=5",
+      "fonte": "Gazeta do Povo",
+      "publicado": "2026-12-18T21:56:00+00:00"
+     },
+     {
+      "titulo": "França e Alemanha assumem controle igualitário da KNDS, especialista em defesa terrestre",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOblY3WW5PajNIMVRGTmRlRHlPR2g3X0JCdXBVZURVbjFvUHZrSDB1VUdjRjA2OHVndFdPajZkdFlOcHcwRl9GUTZHdVdwTTJMejBhby1PU0RWRjZzVWdIcy1RNE5SLWp1WHVJZS1CVVJpakVLa3NZNWFWUXUtUUJ3UW5FNmFiWk1XdDRTSkVRWmhjNFdCOEU0REVPVVpJLUNYRXk4d3hCZVBuRTBnbmdULTJucUY5S0VsZTQ4UjFZTUItTnZkZVpFdzJoTndkVFVkWXBZQ1dGb1JRd1VvS3JoVw?oc=5",
+      "fonte": "Tribuna do Sertão",
+      "publicado": "2026-12-19T12:38:00+00:00"
+     },
+     {
+      "titulo": "Bulgária aprova aquisição de 57 sistemas de artilharia CAESAR da KNDS por €696 milhões de euros",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU1F0VlpiZE92c015MFVuSC1ia3JadWFDeGQtLXhWMW1kQkZwQnA4XzdtX1lqajhZTXAybjJfaUVaN3lRMGo0ZUFOSDhRY1V6Nl9xQzhSc2ZmWUtKS3JEaC1WVzluYmQyaTE2MklaakhURnlZRG5NQmhEWUZSV3lFY1hrdWlVMC1Ndk15UU0xN3VEVkpiMjJOelg3R2x3TGJBQ2gxbUd6LUJaZFFvdU91RF9KRTdrYmNjZmxKNWxDQUZXUnowb0p0X1N2Q05KRmJzWTZYUdIB2gFBVV95cUxQalNpbF9UT2pKTTdHQ3dWOHhERHg0R3EzSWYtY1dTSGVHX0VyLV8wTk5UZ1JUN3RUMS1ZOEQzd0ZkSDZHNFFONGVEV3BqT1JDTkRxMjJkc3BrSzRMai1vUjJKN1I2RjE4aUkzb29HckRJOE1KU0NCblZSNV82UUVWbjJLVEtYcm5VMGNxS1JfeFZjS2dyQ3VXNlVNbmpvc1hybTlJNE5oTGJmU285NGJydTJDNEFSZlFON0ZlQU1pSTRNbFFyV0xfTUZ5MHJGSkxxbVUxVF81VGlYdw?oc=5",
+      "fonte": "Defesa Aérea & Naval",
+      "publicado": "2026-12-16T18:59:00+00:00"
+     }
+    ],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "defende levorato regulacao",
-      "link": "https://www.tiktok.com/search?q=defende+levorato+regulacao"
+      "termo": "empresa igual defesa",
+      "link": "https://www.tiktok.com/search?q=empresa+igual+defesa"
      },
      {
       "rede": "Instagram",
-      "termo": "#defendelevoratoregulacao",
-      "link": "https://www.instagram.com/explore/tags/defendelevoratoregulacao/"
+      "termo": "#empresaigualdefesa",
+      "link": "https://www.instagram.com/explore/tags/empresaigualdefesa/"
      },
      {
       "rede": "YouTube",
-      "termo": "defende levorato regulacao",
-      "link": "https://www.youtube.com/results?search_query=defende+levorato+regulacao"
+      "termo": "empresa igual defesa",
+      "link": "https://www.youtube.com/results?search_query=empresa+igual+defesa"
      },
      {
       "rede": "X",
-      "termo": "defende levorato regulacao",
-      "link": "https://x.com/search?f=live&q=defende+levorato+regulacao"
+      "termo": "empresa igual defesa",
+      "link": "https://x.com/search?f=live&q=empresa+igual+defesa"
      }
     ]
    },
@@ -1402,8 +1342,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "bezos bilionarios eua co2 estado",
-    "busca_social": "bezos bilionarios eua",
+    "busca_contexto": "pertencente estado co2 eua fundos",
+    "busca_social": "pertencente estado co2",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -1417,28 +1357,59 @@
       "publicado": "2026-12-20T17:41:03+00:00"
      }
     ],
-    "contexto": [],
+    "contexto": [
+     {
+      "titulo": "Os preços mundiais do ouro voltam a subir, enquanto as barras de ouro SJC permanecem inalteradas.",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMFp6UGtESDZHWVR1MVJPTWlxODhPR0ZzUWFNUzhhdGVURkFtcFpXWk9Gb2hHQjdwV2hXTDRrYjZyamJnbmxVbVk0eGhsbGU0NnNtSEhHdUVGTkVieVpoWmhrelFLVjdIQkhtZmgxeFZZd2RLblhPSk8wNGRpSjVwT2ZmSG9BdGc?oc=5",
+      "fonte": "Vietnam.vn",
+      "publicado": "2026-12-16T02:47:38+00:00"
+     },
+     {
+      "titulo": "Preço da prata hoje, 21 de dezembro de 2026: A prata enfrenta uma pressão significativa.",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSFlSZk1aRzRMa1RRTWRQYlZ1MXJNVTJGQ2dmNjFub2dxdFlFanJWbDlMNDNTRGFMR011RzhBSlpTc1k3NHQyTW9HOHpNckJxZTZfamNzdTM1eW1wUFk2cXpfcUVEX1VpdU1tSE1uam9GUDJpa2J1WHF4bmRSNGNkR1dkZw?oc=5",
+      "fonte": "Vietnam.vn",
+      "publicado": "2026-12-20T22:11:49+00:00"
+     },
+     {
+      "titulo": "Existem muitas maneiras criativas de dar vida à lei.",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaUx1NlIyRXU1OWRVdmV6aTk0VzZTd1d1Y25KMXV3SE4tN081ZkhnSjlhVzg0SFdmSHpUQzd4SDQ0Z2Rpc083OExPR3VDRExYa2NkRlR3QzVEWGFFdEhBWnQ5SVRUYWY1MWFXVHRhU1djcFVzSC15Nk1GZ20tNE1wNHFB?oc=5",
+      "fonte": "Vietnam.vn",
+      "publicado": "2026-12-15T21:44:18+00:00"
+     },
+     {
+      "titulo": "O LPBank (LPB) emitiu mais 50 bilhões de VND em títulos de 7 anos e recomprou antecipadamente 173,1 bilhões de VND.",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU3M3Q2Y5bDVxQXo0c0lsRVZMMlA4YXB6aVdwMW95NEFDYlI4VUJfRVZWd2htdzFLSEhWTkdlMnlSUlJscnRZeXNvZ0FCaWNsd3ljdGt6QVRndTNzRVlvR0ZRT3NLT2JFYjNzNWF3Q3ZSTl9lbkwzTzdnVlNEbFpSVVQxb2d0Wi1wcHJEVDhSemJNbEZ0M19RUkFEb1AxeGJ5UWRENW91SmVvQ0NqSFlsSE5Jdm1WMHNYbzdvcTZn?oc=5",
+      "fonte": "Vietnam.vn",
+      "publicado": "2026-12-15T19:16:08+00:00"
+     },
+     {
+      "titulo": "A VAM colabora com a SSIAM para expandir as oportunidades de investimento em certificados de fundos na TOPI.",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTEV3eEJ5Sm51UFpHcXpaUlB4YlRNbWJEbFdlUlMybHFkS1IydHN0bGJUOWZaamRYOHItbTJWTFdXZl9NZmt2UTVlUU9RbXp6Y2Jxd0NNNTFvLUFIYlprQ0FxT3NoR1FSUDdwOE5nRXZHU2w0MTNKVGxvbHlrN0Vhbi1CQmlCOWVUNUQzZGFHQjNpUFE?oc=5",
+      "fonte": "Vietnam.vn",
+      "publicado": "2026-12-17T10:08:37+00:00"
+     }
+    ],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "bezos bilionarios eua",
-      "link": "https://www.tiktok.com/search?q=bezos+bilionarios+eua"
+      "termo": "pertencente estado co2",
+      "link": "https://www.tiktok.com/search?q=pertencente+estado+co2"
      },
      {
       "rede": "Instagram",
-      "termo": "#bezosbilionarioseua",
-      "link": "https://www.instagram.com/explore/tags/bezosbilionarioseua/"
+      "termo": "#pertencenteestadoco2",
+      "link": "https://www.instagram.com/explore/tags/pertencenteestadoco2/"
      },
      {
       "rede": "YouTube",
-      "termo": "bezos bilionarios eua",
-      "link": "https://www.youtube.com/results?search_query=bezos+bilionarios+eua"
+      "termo": "pertencente estado co2",
+      "link": "https://www.youtube.com/results?search_query=pertencente+estado+co2"
      },
      {
       "rede": "X",
-      "termo": "bezos bilionarios eua",
-      "link": "https://x.com/search?f=live&q=bezos+bilionarios+eua"
+      "termo": "pertencente estado co2",
+      "link": "https://x.com/search?f=live&q=pertencente+estado+co2"
      }
     ]
    },
@@ -1453,8 +1424,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "bitcoin oportunidades apresenta maiores nova",
-    "busca_social": "bitcoin oportunidades apresenta",
+    "busca_contexto": "sinalizando stratety bitcoin apresenta diz",
+    "busca_social": "sinalizando stratety bitcoin",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -1470,39 +1441,39 @@
     ],
     "contexto": [
      {
-      "titulo": "CXSE3, PSSA3, ITUB4 ou FESA4: qual ação oferece a melhor oportunidade em dezembro?",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT3BaSkVMUzllUE42TGRuckxoTzBaRF9JbVd6S0l5YnVqYW1ZdkRhRFluWmlmNC02Y1F1QWpYeWo2MlowelJDVF9tR2E2V2tIOFJ0c0wxcTNKcG51Y3BTYy1CaXFmdlRWdGJqc0tPNkx1UmlRUDFRLTV0bUFpRi1IT3hueHduU1FCN1JOcHdpenFOalUyb3JrTE1aeExVR1FPMzNCMzlvVQ?oc=5",
-      "fonte": "O Petróleo",
-      "publicado": "2026-12-03T08:00:00+00:00"
+      "titulo": "Strategy enfrenta saída da MSCI enquanto Saylor sinaliza nova compra de Bitcoin",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORV9mNlBvWG1pamFOeGZ6VXoyOUFHY01FT1dwMFZETXNoZnphZERMTHBvOFNzRE92ZDJUOGhaei1zS21NR19GOVRFUEhWalFrQldCQ09JOE0tcS1ISW8xNk5xNk1hWHU1MWx3RnZFNEdqQzlHWGZOS1JnWFRUS0VDTDhfY05tdzdEdzQ5SkZhQ1JFb0U?oc=5",
+      "fonte": "CoinMarketCap",
+      "publicado": "2026-11-29T08:00:00+00:00"
      },
      {
-      "titulo": "O Progresso Regulatório do XRP Reduziu um Grande Risco de Cauda",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQejY0a3dhTGVWa1E3aEZKQmd3dWdnM1hwRTlVcFk5eWZQOC1fdzJxb2ZZNHB3SDl3R3BlVkdOdWdMclp1T2hwX2FEWlJ5cnZWaWFFY3UybFlQUEVlRGxyXzNlQnBZNTRsV3RDbnQ5ekVNQ0U2UTFXN1RzRHAxYko1Skd3?oc=5",
-      "fonte": "OneBullEx",
-      "publicado": "2026-11-30T08:00:00+00:00"
+      "titulo": "Strategy sinaliza nova compra de Bitcoin mesmo com perdas de US$ 23,5 bilhões",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRXoyN0toczd2bTNqdE50cDJUQ0tqdXZqQlY2dXhBeFpBUXFHclltRk42cEwzTFJzOHlRUDdBLU5jVG45TkZhdTlzMm5ySVEyb1QzVy1kMWFmRXQ3S2lLdmRyd2lfQVc1T0FWbDgwa3VIbzlkOVd6eGNaaE5saTVRT2VRRG5QMUVpN1dqRA?oc=5",
+      "fonte": "BitNotícias",
+      "publicado": "2026-12-13T18:00:10+00:00"
      }
     ],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "bitcoin oportunidades apresenta",
-      "link": "https://www.tiktok.com/search?q=bitcoin+oportunidades+apresenta"
+      "termo": "sinalizando stratety bitcoin",
+      "link": "https://www.tiktok.com/search?q=sinalizando+stratety+bitcoin"
      },
      {
       "rede": "Instagram",
-      "termo": "#bitcoinoportunidadesapresenta",
-      "link": "https://www.instagram.com/explore/tags/bitcoinoportunidadesapresenta/"
+      "termo": "#sinalizandostratetybitcoin",
+      "link": "https://www.instagram.com/explore/tags/sinalizandostratetybitcoin/"
      },
      {
       "rede": "YouTube",
-      "termo": "bitcoin oportunidades apresenta",
-      "link": "https://www.youtube.com/results?search_query=bitcoin+oportunidades+apresenta"
+      "termo": "sinalizando stratety bitcoin",
+      "link": "https://www.youtube.com/results?search_query=sinalizando+stratety+bitcoin"
      },
      {
       "rede": "X",
-      "termo": "bitcoin oportunidades apresenta",
-      "link": "https://x.com/search?f=live&q=bitcoin+oportunidades+apresenta"
+      "termo": "sinalizando stratety bitcoin",
+      "link": "https://x.com/search?f=live&q=sinalizando+stratety+bitcoin"
      }
     ]
    },
@@ -1517,8 +1488,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "tras negocios grandes caixa lanca",
-    "busca_social": "tras negocios grandes",
+    "busca_contexto": "empresa transacoes tras negocios grandes",
+    "busca_social": "empresa transacoes tras",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -1534,57 +1505,57 @@
     ],
     "contexto": [
      {
-      "titulo": "Destaques econômicos – 24 de novembro",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83OXNkUlRaTndGaHZyUldiMkRCTU92cEg1U1M0SkxJeDRBQzB2S0dTRHZKOThPelhFUlZETVJzNHZnbHdhWFNoOXBiYjZxSFRYaFRMZEpWVlg?oc=5",
-      "fonte": "TradeMap",
-      "publicado": "2026-11-23T08:00:00+00:00"
+      "titulo": "Empresômetro: o segredo por trás da empresa com valuation de mais de 250 milhões vendendo informação de preço para indústrias brasileiras",
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPRFM2aHc3eDlxeVU4MXRnbzZRSnpmbVd2Q2NtLVZYSHJqeGZXbUVMV2dxSWlhS2owZmc5OXRMT3ZZcW9LZjZDQWN6NWg2aXpqOVh3cDRwVXVoZjdvcWlFTUFQUHc2akZrcUFfaWxUeXBlM0hONnVxWWZBZEdmS2M3UG5yV19OWFZYVVNDQ1h2QjNuY1JheDM4RzBkS2hBUi1PU2M0eW80ajFjUkJiVzdVSnBXMzN1SHI5aVVEbmhyNlZLM05UVGhkenNkRFNrbV9oaFpBWl9FXzlfeGo1SHRfWFRBdnBJU09USlJjNDRSWGZ5Wm1CSTVyUHFHaUlCTTBiWUlIcVF0OWV6R280OVFqQ054dG54T3hUeFpySEtTdU9pakV3UW1wUWdWQUpDN3ZJOUJjWGdtX2xUZ0c4cS1QetIBzwJBVV95cUxPa3JUZTd1cUR0U19HZ2drQmhZaTQ5UVY4T0FSUjR6WEYwa0c4WW82aEpfelR4bDQzRUVPaGZyaXBxWkNRYkFBaFgwZnVaNFpkS0J0SFAteUtBRUkzMEw3QnRuOG91YkhGSTQzVzhBcGVSNmRTamxzRDhEZ09HVWZWNmpkYVBjV3F6ajZPc1NOaHlRYjFYcU5rQVlDSXVldENOYzktNHgySV9KV1pVZFNudmNtQ09SV3NibUQ3NlREQmJCc21qWUh2b3dTeVp2RWRWak1JazlIMUtmb2hhQXJnSGZqd0JCNFdHMUtrZVBLOXBFdXlHZW9GQmRvLUdfR05rTERjUjRiVW1oUmRBUjRRYldzc3lIdnhrMkp0cGZwZ2xUMlZWUU5aMVhPZWJTbmJDNFAyelZ5Tk5zbU1OTnlqeUNPTmMybWJ6UHBZdlh2SQ?oc=5",
+      "fonte": "Pequenas Empresas & Grandes Negócios",
+      "publicado": "2026-11-30T08:00:00+00:00"
      },
      {
-      "titulo": "Mulheres empreendem como nunca: learnings de quem transforma demanda em lucro no varejo de joias",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTTNGb2xqS0dFVlQ0YzNKOWlYak9JYzR3TEhuamFTblg4ck9NTTcxaFZJOGE3ejYxT2dMQXBvMno1VjE5LTJDQzhfNGhWcGhZQktObEU0M2hOcEptR2ZHUVUxXzBVWTQyaFh0YmJCTjU4TjBUc3ptOGcyQ3VxOWwzTllNMWVRWFIwYVl0MjgwazVaUm1DenNCd0s0OHJfdEw1UEdPbzVXVmFtMWg0RFZ0MzA1U3pkY2RZUmNTUzhmY21vcnRsM3FHeUh6OFI2cHgwbXNxMA?oc=5",
-      "fonte": "bra1.com.br",
-      "publicado": "2026-12-15T17:32:47+00:00"
+      "titulo": "Plataforma gratuita reúne mudanças nas regras para pequenos negócios | Radioagência Nacional",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTjZGVGpnN04wZnFZNGpQWDVyMFdPSWlsV0gtYnBJQlpfQnp0eWJ3LUV4aG9ZVERWNFdEM1QyTTJ1cmV2TXh2dEpSNFVGejVUVXVfeXE5Y1oxbzUyRHd1OHFLcDNsREdPU3VuSi1zY05VSkY3Vkc2MmZ4a1l6UkRuZkxMSExUTE1tX0pfenRSTHVObnFLajZkSjU3Yl80V0xwd2JCWDNuNTBPR2NNakFsOE40cnhRN3lISlN4Sk0zMTdpUzYwNjBuM3ZJUDVJZDBOa3RBWmp2enhPaTVVQkZv?oc=5",
+      "fonte": "Agência Brasil",
+      "publicado": "2026-11-28T08:00:00+00:00"
      },
      {
-      "titulo": "Melissa Blind Box Icons: clássicos viram miniaturas",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUHVzVl8yc29XNkp3Unp1VURjNWxlTlhCWkh3SXRQQm9qRU9NSHh4Wno2bUsteVBxa1FWVUw2SWp4OWliZG91YWhfTnNkU2k2MnBnekVGeDlmbnkzY2ZEbkhYWHMyQ3ZFbGJrQmpWUlgzS2JDUGxCdjlxX2tldjMtLUdydw?oc=5",
-      "fonte": "Live MKT News",
-      "publicado": "2026-12-14T04:20:00+00:00"
+      "titulo": "Bons negócios por trás do sorriso",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KS3loT2Q2OGszREtXd2RWbDlJeFM5NERsRzctSno0N0t5TmYzbTd5bFVmSlIyQnl4ZVdvNWhWSjhvTlVwS0tRVEk5a1BPMlNIenJCZ1RidElRYl93T2hYZ2hldjFVS1d4ZDNFTkt1M1N3SnVrRHFncg?oc=5",
+      "fonte": "FIESC",
+      "publicado": "2026-11-26T00:03:36+00:00"
      },
      {
-      "titulo": "Onde está o verdadeiro valor nas transações de M&A em serviços financeiros",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMEU3N3dYc1dJV3M1b2FmcHN6MWFXYXNkd0d6ZWdxbTZRRHdwLXhoRnEyUmcwNjJLNDJtUnB4cmg2UGpFRFBhVmJIZjJMUTFKRU9SQkdINFZ1R2kzaVkwdy01UmJ2RjY2TUU0ODRlY0RrbGstV2VqOUtWWWk3clllYXlJODFwUTN4XzVrY0llaFBWelFhRnZtamZwWjdvN25Gb0JNZg?oc=5",
-      "fonte": "Exame",
-      "publicado": "2026-12-20T10:09:51+00:00"
+      "titulo": "Por trás de milhões de entregas: como a tecnologia organiza a logística do iFood para pequenos negócios",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQWJhQmtyLVB3cTVEd3pjYVRRcEFKOGNHWUhtaG9pQ2ZKR0VUNXA4TFkzczZqYmZSV3VfejdtZHdjNG5GSVRlcDJlUE9EaEtQdkZlR1RkNWtKUnBlMm1jUjlza1BDb3RTS2ZMWU1FbTFBOHBSVFJBV1RXbWRIR3lGM2FNemNDdE5QR1dhVFZkUF8tVTNqUHpKZHlMLU42ZlRFcktsQUxvUDZyRzhmbHNyY1ZsYy1EbEs4X3IzaG5TdzhXV3JuWXI5ZkZuMk5jZ1plblNaOGI3YXlTUDdUOXRqcW0xaXNUNDF1?oc=5",
+      "fonte": "Seu Dinheiro",
+      "publicado": "2026-12-08T08:00:00+00:00"
      },
      {
-      "titulo": "Como a pressão dos credores levou a Petrobras a pôr US$ 1,3 bilhão na Braskem",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc1dYRXptQTJHU25VVGtTT0pKcDlyTFNETzduVDhSQWpEbE5JM2pBVXdzd3AtaXNIZE5JRXlqd1NNLVJHWm5lV3NBMlNFd192b2IxUUU5YXZDUEZhZHhYX0JfeE9wQVp3Snp3N2liX3BReno1RVcyMWNNSWdxMXc4anZrMjFEUklGeTZoekd5eG9vakNXT1lIRzVPTHNVX3VSY1JPS1VkMA?oc=5",
-      "fonte": "Exame",
-      "publicado": "2026-11-23T08:00:00+00:00"
+      "titulo": "O que sustenta grandes operações de pagamento por trás das telas: automação, dados e eficiência - E-Commerce Brasil",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPekhLZlJpTGJ5SVNQNGxHQldSclEwSzh0TEh1YkdEeTRCSjZxOUxyQzhrenhxakdfd25uY01DOGZXY0o5eHNTVEdNNXZLZTVpckVRYUc4ampSLVVBemJhcWF0dDlJOXhDbHJCSnJoOThBeXBMMklaLUdIRE5nZkJnNWMxSl84Njk2VXVmSlpJemlFZU43SG5UWHI4SWhvNHQxS3gwcUFqaDJ2dUhzdm95M3NsRWlva1F0OHNxN2l5Y1phdlVLdkUta3FGY0pLNV9vdlE?oc=5",
+      "fonte": "E-Commerce Brasil",
+      "publicado": "2026-12-17T13:00:00+00:00"
      }
     ],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "tras negocios grandes",
-      "link": "https://www.tiktok.com/search?q=tras+negocios+grandes"
+      "termo": "empresa transacoes tras",
+      "link": "https://www.tiktok.com/search?q=empresa+transacoes+tras"
      },
      {
       "rede": "Instagram",
-      "termo": "#trasnegociosgrandes",
-      "link": "https://www.instagram.com/explore/tags/trasnegociosgrandes/"
+      "termo": "#empresatransacoestras",
+      "link": "https://www.instagram.com/explore/tags/empresatransacoestras/"
      },
      {
       "rede": "YouTube",
-      "termo": "tras negocios grandes",
-      "link": "https://www.youtube.com/results?search_query=tras+negocios+grandes"
+      "termo": "empresa transacoes tras",
+      "link": "https://www.youtube.com/results?search_query=empresa+transacoes+tras"
      },
      {
       "rede": "X",
-      "termo": "tras negocios grandes",
-      "link": "https://x.com/search?f=live&q=tras+negocios+grandes"
+      "termo": "empresa transacoes tras",
+      "link": "https://x.com/search?f=live&q=empresa+transacoes+tras"
      }
     ]
    },
@@ -1599,8 +1570,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "mil sobre biblioteca oculta ela",
-    "busca_social": "mil sobre biblioteca",
+    "busca_contexto": "biblioteca manteve mil ensina ela",
+    "busca_social": "biblioteca manteve mil",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -1616,33 +1587,57 @@
     ],
     "contexto": [
      {
-      "titulo": "No século XIX, era a casa de um marquês no Bairro Alto; hoje, os jesuítas abrem-na a quem quiser ler, ver arte ou beber um café",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4QzhRMXFhVUp4ZVJTRnBIbEx2UG1yelZVQ0swelVlYUQ0MzdwRFZ4VlFKQTJKOXBJTDlsc201THBDUVcwYjVoa3RVOFdkUm5YckhubmxXTm43OU9yOWotcDJ0LW1xZDd1WHRTUmJPakVhbU5INk5VdXFn?oc=5",
-      "fonte": "Lisboa Secreta",
-      "publicado": "2026-11-23T08:00:00+00:00"
+      "titulo": "Prefeitura de Cuiabá mantém biblioteca com mais de 25 mil obras e acesso gratuito ao conhecimento",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQkRub3llR3dFTHdDTEx5b3JqVWJEWDk4ODBSMGlvWkYwTWY1RkJadEZuTTRmYUNtMHFoSkk2bkhuVG4tUlBKWGxsVW05TGVhQWZ1SWw1d3A5RDRfeUtQZVFmQ0d5T3EzVmtMMkVMTE51bng0Z2tzamdmNDJSeFpBbUkwR1g3bi1iblZ3SDJjY0d6NklyNHg4V0kyMFlzSExXaUZrbHdOY1FRMW1LUDdzb2ZaTGVVUVN2dFRvNkstUDMwY2tKZkdKVm1maDRSUVZl?oc=5",
+      "fonte": "Prefeitura de Cuiabá",
+      "publicado": "2026-12-06T08:00:00+00:00"
+     },
+     {
+      "titulo": "Biblioteca Pública do Paraná amplia acervo em 2026",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbUNrZFV0TTFFdThxa3dMV1Z4MFlIWmdXQW05NS1CNXJuZkNuT0x6TVF4V0JaVklnN0p3b0wzUXNUYkhUT3VJM3lmRjdGYmpzY3haWkVqaTd0aFRWY1RtaVV2S3BzOXFpMnFONU12bXY0YnZqSGt2NnFKUlJXQXpnemQ5akJESGlneDBTVGR3QmU2anpuRlMxTnlHcGdIREx0S1BjdQ?oc=5",
+      "fonte": "Jornal Ponta Grossa",
+      "publicado": "2026-12-16T18:02:30+00:00"
+     },
+     {
+      "titulo": "Kepler Weber (KEPL3) atinge maior taxa média de aluguel em 14 anos",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04cWtOOElZTXJ1VUlmNHJuT1RnM2VTTkUwU0FjSG9qQ3V6c05mMEZDRGJmTTh5bTYtbGg1cTI0aWhweTN3Vl9mc3RLRUV1YzFpU0JUbEtweEE?oc=5",
+      "fonte": "TradeMap",
+      "publicado": "2026-12-16T15:01:00+00:00"
+     },
+     {
+      "titulo": "Biblioteca de Cuiabá reúne mais de 25 mil livros e oferece empréstimo gratuito à população",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbkhfUUdycW1WRjRGQXU5UEQ5eV9ha0dzMlYwNDRWZWVyRkxlRE5sYl9JbGQ2VmlYaEszTzVXWmdHVlBGZ25WVzAtQWNFa0hDRE1IR2JlUG1mdjFPNm9OX0JuN3A2eDJteVJnaExYdm9IaGVMSFpPQ2loS1pMZl9OWU1xYlFKQTEwTHVSaW1NVVJFazRsanZPXzJVSjVOZFZuR0dIWE9LZ2w4SnBXYkNZQW5qQnQzUFp4M2VOcVlmbGxqOUl3bTd6dzhR?oc=5",
+      "fonte": "Olhar Direto",
+      "publicado": "2026-12-06T19:14:00+00:00"
+     },
+     {
+      "titulo": "Os planos da dinastia Illy para garantir o futuro do café vão da lavoura à sucessão",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdzhlLTVhUFhJZ3ItQXpaamlvQlFza0hzTnNRb2llalhobUdvWkNXRGdudjE0bWlvXzhUSng1TWVHdVQxVnJTYl9FVkJHOVl1UGJUQ0hHZmdlRjQteXdOVzhTdi1HOWxoWkVMSUw0NHBITllUaWlNYlFObGcyaWdHN21rTnQtcjQ4QnpmNVdpc2libXJ1T3VxQ09GbXU5Rm4wSVFmczBvdWY2TE1teVBfZUJibw?oc=5",
+      "fonte": "NeoFeed",
+      "publicado": "2026-12-20T17:13:00+00:00"
      }
     ],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "mil sobre biblioteca",
-      "link": "https://www.tiktok.com/search?q=mil+sobre+biblioteca"
+      "termo": "biblioteca manteve mil",
+      "link": "https://www.tiktok.com/search?q=biblioteca+manteve+mil"
      },
      {
       "rede": "Instagram",
-      "termo": "#milsobrebiblioteca",
-      "link": "https://www.instagram.com/explore/tags/milsobrebiblioteca/"
+      "termo": "#bibliotecamantevemil",
+      "link": "https://www.instagram.com/explore/tags/bibliotecamantevemil/"
      },
      {
       "rede": "YouTube",
-      "termo": "mil sobre biblioteca",
-      "link": "https://www.youtube.com/results?search_query=mil+sobre+biblioteca"
+      "termo": "biblioteca manteve mil",
+      "link": "https://www.youtube.com/results?search_query=biblioteca+manteve+mil"
      },
      {
       "rede": "X",
-      "termo": "mil sobre biblioteca",
-      "link": "https://x.com/search?f=live&q=mil+sobre+biblioteca"
+      "termo": "biblioteca manteve mil",
+      "link": "https://x.com/search?f=live&q=biblioteca+manteve+mil"
      }
     ]
    },
@@ -1657,8 +1652,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "repertorio sasha xuxa show estrela",
-    "busca_social": "repertorio sasha xuxa",
+    "busca_contexto": "maracana estrela guia sasha xuxa",
+    "busca_social": "maracana estrela guia",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -1692,39 +1687,39 @@
       "publicado": "2026-12-17T12:37:00+00:00"
      },
      {
-      "titulo": "Grávida, Sasha terá momento especial com Xuxa em “O Último Voo da Nave”",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeTdpTDZTajJPZXU2eHIyVF9YazFVVno5YVZjWUNRanQ1d3pwSlIwM29MMGhBWjktVXNQa1Atb1Jxc1U4Vm0tNDlDWHU5N290bEE1Q3RuU1RXODg5WDRaT3lHb1pYaEgxTEdqUjdxdUtKcE52Zlhhd290UzYwQkZBVk42LVhWUlZiR0RONVhBQ0JKaUk3ZmpudU1ibw?oc=5",
-      "fonte": "Conexão POP",
-      "publicado": "2026-12-16T00:11:26+00:00"
+      "titulo": "Adriana Bombom volta a se apresentar com Xuxa em show no Maracanã",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcG00T19mb1FjekRnRXIzNUdLLWFrRHNDYndRTXFtTVB4VWhrTHNMUWN1OGl2XzRNZVdHLWVYS3pnM3BoZzZ2Y3FYUjFMYXF1SHd1M21rVHNDUUtIOFA4d2VoZ2FaMllRaGlqblVLRlR3c3dSVXlEZVM3TjNhOUgyaEdOdHd3T1RXbFBXT0c0N1lhcmREczZpR0dJRG14ZEd5cUpzMzNlcnp2ZzdLTWNZTllwcS1vUms?oc=5",
+      "fonte": "Diario de Cuiabá",
+      "publicado": "2026-12-20T19:00:00+00:00"
      },
      {
-      "titulo": "Vai passar na Globo hoje? Onde assistir ao show da Xuxa no Maracanã ao vivo",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWpTMzA1VkZuNDhTcDNnRUlHTUw5TFVZd2JwNnNnWmFMTHUwNnlYcDVSM2xkRUZ4Q3hWeFhBX3FueDZ6RnJkZWdTNmtZS0ZzbVk1bW04NkNRREgzYXhWczdFWkExSFBBbkRUTHBFODMyaHNPMlgzRlh3Rm4tZlJxODVRUlhDU2lfSENZWThjaTVtZmRsZ3c4ZjVxZ2hqVndjbGZNb1hfVVM4X2JaSlZYZQ?oc=5",
-      "fonte": "UOL",
-      "publicado": "2026-12-20T14:30:00+00:00"
+      "titulo": "Sasha, grávida, fará participação em show da Xuxa no Maracanã",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM2VNSnVtZ3p5WGxGQ0I0c0ZjWnBMbGFCVnJRMmZVckVLTUdhWXRmTzRqX3NKcEVSQk0xdXg1aTlLWnpGV3lmQjQ0ckdpblh6RkNEMjY0WGwwcHVHdDhhSUk0R0VVUkNmRWJMSHJiTGd0Y0pZdTVWa3VrNmpyOHN0cmdOYkRiZUk0ZHFaaHB6SW01WWxkSVlpaG16VmV4aWg3R1IxMGpCTTBsZmF2?oc=5",
+      "fonte": "Vagalume",
+      "publicado": "2026-12-15T13:37:34+00:00"
      }
     ],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "repertorio sasha xuxa",
-      "link": "https://www.tiktok.com/search?q=repertorio+sasha+xuxa"
+      "termo": "maracana estrela guia",
+      "link": "https://www.tiktok.com/search?q=maracana+estrela+guia"
      },
      {
       "rede": "Instagram",
-      "termo": "#repertoriosashaxuxa",
-      "link": "https://www.instagram.com/explore/tags/repertoriosashaxuxa/"
+      "termo": "#maracanaestrelaguia",
+      "link": "https://www.instagram.com/explore/tags/maracanaestrelaguia/"
      },
      {
       "rede": "YouTube",
-      "termo": "repertorio sasha xuxa",
-      "link": "https://www.youtube.com/results?search_query=repertorio+sasha+xuxa"
+      "termo": "maracana estrela guia",
+      "link": "https://www.youtube.com/results?search_query=maracana+estrela+guia"
      },
      {
       "rede": "X",
-      "termo": "repertorio sasha xuxa",
-      "link": "https://x.com/search?f=live&q=repertorio+sasha+xuxa"
+      "termo": "maracana estrela guia",
+      "link": "https://x.com/search?f=live&q=maracana+estrela+guia"
      }
     ]
    },
@@ -1739,8 +1734,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "pede vale fundadora anulacao startup",
-    "busca_social": "pede vale fundadora",
+    "busca_contexto": "vale holmes condenacao fraude silicio",
+    "busca_social": "vale holmes condenacao",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -1762,51 +1757,51 @@
       "publicado": "2026-12-18T09:51:59+00:00"
      },
      {
+      "titulo": "Erika Cheung: a jovem que cresceu na pobreza e expôs a fraude milionária de Elizabeth Holmes, dona da Theranos, de 'Tudo pode ser visto'",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fRVNaRkl2SEEyQS0xbTE4bU9GXy02OTZHd2tLOGpNM2Zab3NlaUdKVzZ5dVAwZWdVUDZ1OGZ1OENMWWM2RVVfY0xKX0l0Vl9WM09kSkRKb1JuQ3BuaFlpc05Xb9IBaEFVX3lxTE44dGhNeFJ2eEZsNTcxMFRfV0lxNU1LblVRTVR0Q3E0aHZUelBzZVJWM2FiRGFydFlPWE9CaEdheGdPZ0M1dGI1M0o4ZVV4ZHNxeUlkYkJuYU5jQWNxNmpYNFhMVGFxaFFX?oc=5",
+      "fonte": "BBC",
+      "publicado": "2026-11-28T08:00:00+00:00"
+     },
+     {
+      "titulo": "\"Tudo Pode Ser Visto\": Relembre a Trajetória de Elizabeth Holmes Antes de Assistir Ao Documentário",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdm94RFFoYTlsZThuTnE3WHhuOVluM2s3S256WVZNN1NPNEprYmZGaVdWNXdJSW50Vi04QkNsa0QySlBEMXJCX0VLSFNNWVFqQmlweHphNXZPRFNZUkdxUTVQVU5GZUZ5X0J4cmw3ZWd2TVE3T1dNc1VtZGxvYWFhUFhoczE5NjNGYlprdFgxUFhUREMyajZsZ1ROQzNWbV9IdjNDa2RtYUZYQS13cXJxMUlpOUFQeWtVbDdoVUhtMk9FZ014dE14SmlUaE9PLVczdUhqNmFTWQ?oc=5",
+      "fonte": "Forbes Brasil",
+      "publicado": "2026-11-26T08:00:00+00:00"
+     },
+     {
+      "titulo": "Elizabeth Holmes pede anulação de condenação nos EUA",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOelQtQUpBSk1nSW5HQW5kTXlYTWJENFptOTJlbnVYOU1sWGlBSl9RUjJ4VVRBSGFtekVoczVBUGFLR2ltWkMzbzV2NjJZRElkSm5lV1RUckxyeTNXOHlYTURMUWxQQ0tFRzFPTUNvNTM3NVcxa3VPXzY5dWQ4cXA0T1B6N3pJck5zRUNoMm0yU3pXWC1hb0VPTE9xWjk?oc=5",
+      "fonte": "CNN Brasil",
+      "publicado": "2026-12-18T10:35:56+00:00"
+     },
+     {
       "titulo": "Elizabeth Holmes pede anulação da condenação por fraude",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwVnBuanRGV1dNOWstLS1GSnFrek9rT004X2xwV2NLSDZ0R3JRYlNzVkF6cnRqaXBWLU54YXVMWUlDbThqZUlJbDJIc1d2WlNWeVZHdGhZM1h0allYN19rU25n?oc=5",
       "fonte": "TradingView",
       "publicado": "2026-12-18T09:12:59+00:00"
-     },
-     {
-      "titulo": "Elizabeth Holmes pede anulação de condenação por fraude contra investidores",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWG8zREgxT1R0aTdpVUhiSldELWg2cUgxcEJQeGJiWmtLRGJYUXF6NmZ3dXhlWGZId0ZXaDdERExLbkVaai1NQjhscmtrRFg0SDBRUnUyWHl5T1BZSUtqMl9nWFdBTnlOd3dwX2lFSXpELWVqMDNhNmQtcTlXa2ZjQWJQUmJTeVE0QjlHNThaaGtha3NMcjBzZWVka192cHVHaEI5ZWc0ajJFclF4Q2c?oc=5",
-      "fonte": "REDE BRASIL DE TELEVISÃO",
-      "publicado": "2026-12-18T19:54:51+00:00"
-     },
-     {
-      "titulo": "Elizabeth Holmes tenta anular condenação por fraude da Theranos; entenda o caso",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY2h3dHAyUEY5Q21JaEJ6MlRMMHJfQXJKaEl2U3hwc1lIVGxuTi1IMWdscEdpeTh2eFdKLWNINm5zNURRUW8wb09RTXQydTI2aWEzRm9Pamx4R0FLUjhwR2ZEcVhBVmJtUmJRa0ZkcUZCUS1NSDRCLTBNMTNQVmN4U0tXRzBwVUp1WXZNSE9VVGd6VWNGVFNiTklaRXRQenJncGo4UGhQUDlwRGhIbkZZSV9TZ3JNVU04LVg3ZFhiV1EzSnUxaDhBeEhB0gHYAUFVX3lxTE45Z3JmY1FNbjVUUU1YaHRaQ0lEdTVJTjZ2U2lsekx2RndsQ3NKb3pQaGR4OVlvcklZYjhrYkR1YXZHS0VseEdTVy1ERTlqUDNSem1qdEp0SmRSd3YyUWZpN29Ud3ZIdGtLN1MzRGdJM1ZERFpTZlNqRExVNXlHSVBxTmotaUR4cTkxX1FoT0pLeGNYcmJmYjE5ak9fU1dlLWVoU2l3NXNtTGJRZjJoN3FRTVVnTjZhdkZlRUxISjNkdkdmTTBvM2VubzliZE5yb29kU3JJX1BqMQ?oc=5",
-      "fonte": "G1",
-      "publicado": "2026-12-20T17:42:59+00:00"
-     },
-     {
-      "titulo": "Elizabeth Holmes faz pedido à Justiça dos EUA após suposta descoberta em caso de fraude",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PTmdKaFJvVXZ0RG15cXpUNkt4cFplVUY2S3pOS1VrZWgwVUh5MzdvdjhqM0E1TzFNbkxyTThWYlJpTTc2SmRmMWJsTHAwZFJTaUdVUHFxNXNLRjJHcWw1bGYxUFVCb2JiNkNOZk8tcENrdkE3bFgwYVhiMNIBgAFBVV95cUxQVlVSVmE0WE0weEdKT01QajJKUzhRUFprLTRsdDBVRmRiLWVsM1dpSzRGY3N1T3Z4VUFsMFJJRWJTYkdDTHVweTAyXy1kRll0cWE2bXlDM0FZcGtBZHlld3RrZWlvYXBvZGk2SXp0TDJEd1g0LTI1N0FWRXdHSEd4cg?oc=5",
-      "fonte": "Hugo Gloss",
-      "publicado": "2026-12-18T16:33:08+00:00"
      }
     ],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "pede vale fundadora",
-      "link": "https://www.tiktok.com/search?q=pede+vale+fundadora"
+      "termo": "vale holmes condenacao",
+      "link": "https://www.tiktok.com/search?q=vale+holmes+condenacao"
      },
      {
       "rede": "Instagram",
-      "termo": "#pedevalefundadora",
-      "link": "https://www.instagram.com/explore/tags/pedevalefundadora/"
+      "termo": "#valeholmescondenacao",
+      "link": "https://www.instagram.com/explore/tags/valeholmescondenacao/"
      },
      {
       "rede": "YouTube",
-      "termo": "pede vale fundadora",
-      "link": "https://www.youtube.com/results?search_query=pede+vale+fundadora"
+      "termo": "vale holmes condenacao",
+      "link": "https://www.youtube.com/results?search_query=vale+holmes+condenacao"
      },
      {
       "rede": "X",
-      "termo": "pede vale fundadora",
-      "link": "https://x.com/search?f=live&q=pede+vale+fundadora"
+      "termo": "vale holmes condenacao",
+      "link": "https://x.com/search?f=live&q=vale+holmes+condenacao"
      }
     ]
    },
@@ -1821,8 +1816,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "reduzir aposta numero vazios caminhoes",
-    "busca_social": "reduzir aposta numero",
+    "busca_contexto": "reduzir empresa inteligencia vazios caminhoes",
+    "busca_social": "reduzir empresa inteligencia",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -1850,45 +1845,45 @@
       "publicado": "2026-12-16T03:15:45+00:00"
      },
      {
+      "titulo": "Confira a farmácia de plantão hoje em Amambai",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMHppWk1mMElXOG8wNXdaZ3N1b0RYdHBBSmxkZWlheUEwS3VfeV91el9MTF9UdTNaUWVZOTdHMkdBMDVaQmluSDNTUmV5MnQ4cUJNNllNS2xfRjUyMGRwR1pBclVWc040UGlMNVFxNnhKLWxfRng3VkpISjVhQXEzOUFCcjlERDR2TVdiNllsaHhIbjlkSXFSag?oc=5",
+      "fonte": "A Gazeta News",
+      "publicado": "2026-12-20T10:06:00+00:00"
+     },
+     {
+      "titulo": "Lula comemora nova escala 5×2 e admite possíveis dificuldades pontuais",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMFk3SDY4LUF0UVpJYmt5c212YWhfNkZsdm9tdURwQnZCc3AxWlNfNXFZcEdldHdwT1lXckRpZVhNTzAtZF92OFRQVWVzYk1YSC1VSU1QM1lXWENUZlRJWXYyOUhDclhHcFJ2VVFtZnRwQ0t6SXFlZFE3WUhtY1hpWWJmUTFIRkRpS0tIQXFndlJZcnFDNWxoRVdSRmFpNnZLRWZQa0dXVWU1UFhuT2stc1ZVcw?oc=5",
+      "fonte": "A Gazeta News",
+      "publicado": "2026-12-20T16:01:15+00:00"
+     },
+     {
       "titulo": "Siena sem placas bate em árvore, capota e deixa 4 feridos na Av. Gury Marques",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0twcnRhX19Ka0JCNm94MW1DQkdjcFEwV0ZMWWpuS1pibGVYZ2FOVF9HUkV5YUI0TkZabmlfeTd1S2wteG5Ia19jeFJ6cHh0b25hdUJDV3NYZUZtNmpTeFBuVkIzbE11OE4xYzZzQWZTMG8wM3ltTVBzekloTHV2X0Z4Qzc3SjJjMU5wa1AwOXZkY2pITDkwU1Q3bEsyTS11Rl9CSTEzeUJHcGRHV2gxdzY0QlIzOURjbEE?oc=5",
       "fonte": "A Gazeta News",
       "publicado": "2026-12-20T13:00:27+00:00"
-     },
-     {
-      "titulo": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc1puSEU4RHA0Q3JxR0F5aUVwWERBRHNicDJtaWR0aG9oZUdJQlpIbTJUZ0hxTGo3aG5OeU9DZlE5ekZ1NWxMbWhnZXFIWW9vMHhqZnBuVXRVZFg1ZXRkVG5jSXVrdy05Y0Zkalp4X3d5dkVybmUzMC1oY0hlNlRfWmNnSjFQREdXclpIS2tzdGs4M3lWUWxqbmFEMHVybU9GS2I3THBoT0c1UnNoYXpBaEFB?oc=5",
-      "fonte": "A Gazeta News",
-      "publicado": "2026-12-20T20:00:28+00:00"
-     },
-     {
-      "titulo": "Acidente entre moto e carro bloqueia parcialmente trânsito na Ernesto Geisel",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORHpjcmFSelo3UERmekxISXRFdFUxWnYzSmljTm5tWEFfNUJZdWhKb0d2WGh0Mm9YRHNuNzZDM1F3VDc4M0NGc1VlY2ZxM3F4TFZDMHZPWFROMUxPNmY5VE16WHFLeWZRRUVMcEtaTmdXMjBoUTkxLUp0ZTJzVzB5NlVsSUdDMlQ1aTRzRm9Cd01kRF96ZTZXeE1maW5IdUNpRUdDbUVvcjBwUWlKekQwWVloTHczVHBWNUE0?oc=5",
-      "fonte": "A Gazeta News",
-      "publicado": "2026-12-20T12:30:34+00:00"
      }
     ],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "reduzir aposta numero",
-      "link": "https://www.tiktok.com/search?q=reduzir+aposta+numero"
+      "termo": "reduzir empresa inteligencia",
+      "link": "https://www.tiktok.com/search?q=reduzir+empresa+inteligencia"
      },
      {
       "rede": "Instagram",
-      "termo": "#reduzirapostanumero",
-      "link": "https://www.instagram.com/explore/tags/reduzirapostanumero/"
+      "termo": "#reduzirempresainteligencia",
+      "link": "https://www.instagram.com/explore/tags/reduzirempresainteligencia/"
      },
      {
       "rede": "YouTube",
-      "termo": "reduzir aposta numero",
-      "link": "https://www.youtube.com/results?search_query=reduzir+aposta+numero"
+      "termo": "reduzir empresa inteligencia",
+      "link": "https://www.youtube.com/results?search_query=reduzir+empresa+inteligencia"
      },
      {
       "rede": "X",
-      "termo": "reduzir aposta numero",
-      "link": "https://x.com/search?f=live&q=reduzir+aposta+numero"
+      "termo": "reduzir empresa inteligencia",
+      "link": "https://x.com/search?f=live&q=reduzir+empresa+inteligencia"
      }
     ]
    },
@@ -1903,8 +1898,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "aquisicao diorren 160 sonae conclui",
-    "busca_social": "aquisicao diorren 160",
+    "busca_contexto": "sonae 160 aquisicao conclui diorren",
+    "busca_social": "sonae 160 aquisicao",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -1923,23 +1918,23 @@
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "aquisicao diorren 160",
-      "link": "https://www.tiktok.com/search?q=aquisicao+diorren+160"
+      "termo": "sonae 160 aquisicao",
+      "link": "https://www.tiktok.com/search?q=sonae+160+aquisicao"
      },
      {
       "rede": "Instagram",
-      "termo": "#aquisicaodiorren160",
-      "link": "https://www.instagram.com/explore/tags/aquisicaodiorren160/"
+      "termo": "#sonae160aquisicao",
+      "link": "https://www.instagram.com/explore/tags/sonae160aquisicao/"
      },
      {
       "rede": "YouTube",
-      "termo": "aquisicao diorren 160",
-      "link": "https://www.youtube.com/results?search_query=aquisicao+diorren+160"
+      "termo": "sonae 160 aquisicao",
+      "link": "https://www.youtube.com/results?search_query=sonae+160+aquisicao"
      },
      {
       "rede": "X",
-      "termo": "aquisicao diorren 160",
-      "link": "https://x.com/search?f=live&q=aquisicao+diorren+160"
+      "termo": "sonae 160 aquisicao",
+      "link": "https://x.com/search?f=live&q=sonae+160+aquisicao"
      }
     ]
    },
@@ -1954,8 +1949,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "tira cbia cria relator anpd",
-    "busca_social": "tira cbia cria",
+    "busca_contexto": "anpd cria relator cbia tira",
+    "busca_social": "anpd cria relator",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -1981,23 +1976,23 @@
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "tira cbia cria",
-      "link": "https://www.tiktok.com/search?q=tira+cbia+cria"
+      "termo": "anpd cria relator",
+      "link": "https://www.tiktok.com/search?q=anpd+cria+relator"
      },
      {
       "rede": "Instagram",
-      "termo": "#tiracbiacria",
-      "link": "https://www.instagram.com/explore/tags/tiracbiacria/"
+      "termo": "#anpdcriarelator",
+      "link": "https://www.instagram.com/explore/tags/anpdcriarelator/"
      },
      {
       "rede": "YouTube",
-      "termo": "tira cbia cria",
-      "link": "https://www.youtube.com/results?search_query=tira+cbia+cria"
+      "termo": "anpd cria relator",
+      "link": "https://www.youtube.com/results?search_query=anpd+cria+relator"
      },
      {
       "rede": "X",
-      "termo": "tira cbia cria",
-      "link": "https://x.com/search?f=live&q=tira+cbia+cria"
+      "termo": "anpd cria relator",
+      "link": "https://x.com/search?f=live&q=anpd+cria+relator"
      }
     ]
    },
@@ -2012,8 +2007,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "nasceu negocio passa sorveteria divorciou",
-    "busca_social": "nasceu negocio passa",
+    "busca_contexto": "caminhao num casal divorciou sorveteria",
+    "busca_social": "caminhao num casal",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -2027,59 +2022,28 @@
       "publicado": "2026-12-20T12:51:53+00:00"
      }
     ],
-    "contexto": [
-     {
-      "titulo": "Ações da Magazine Luiza sobem 72% em novembro após balanço e aceleração das vendas",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HUGZVMThFSjNWcDAwR29vT0NPR3o2YTRkU1NxSGhINjFrV2hrQjN6Y1Y2WlhHRmljZFJ1OU50enFJOEhPRnR0YVNLUERlYzl3REo2MjZkaV8?oc=5",
-      "fonte": "TradeMap",
-      "publicado": "2026-11-24T08:00:00+00:00"
-     },
-     {
-      "titulo": "Inflação oficial acelera para 0,36% em novembro e acumula 4,82% em 12 meses, acima da projeção",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00T2RaZEtUd3pTVjk2eVBWRVhsY1VqbDFDbU53RUxCSUdwNjRXMFJ0X2JqMGRieWloVmo5SV9XRFBCYjN2TllQWVhfellLNGlIUUlyU200NGQ?oc=5",
-      "fonte": "TradeMap",
-      "publicado": "2026-12-11T08:00:00+00:00"
-     },
-     {
-      "titulo": "Grupo italiano de 2 bilhões de euros, SOL amplia operação no Brasil com duas aquisições",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLXdpZldZZFlTaFZnYmNVRTFINW1CNG5BYlY5SVJUTWxJb21WdkpYeEtoclJDWHRsNEVrX1dld2I2N1I1S0g2cnBUQkw4ekVqcU9NZmRVTlZtZlIwVnZVcVpwTFNWck5VaDhwVXFIT1Jhb2pILWZzMXNhR1lBYlNNaTZ3YldzcjlGWWYxSEE0U25JZ2lSVUl1d0lSMTlPY3EtZkVkT3pJT1FWMk9SRnlZREJEcDFUVWsxM1lyN1hLNTk?oc=5",
-      "fonte": "Exame",
-      "publicado": "2026-12-17T12:04:35+00:00"
-     },
-     {
-      "titulo": "Boletim Cambial (07/12): Euro e Dólar PTAX",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2bEhUYl82WUo1ZEF2NzZqcHlKZ204bUVvNWxTMVBrVUdIMGFPOXE3S2kxbFAzbHpkWERnN3l6bXJsSmhXZzdvOGtCZUJBM05ERmFtMm9tOUY?oc=5",
-      "fonte": "TradeMap",
-      "publicado": "2026-12-07T08:00:00+00:00"
-     },
-     {
-      "titulo": "Após captar US$ 66 milhões, startup Humand avança no Brasil com 'RH longe do computador'",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOUZZUkd2SkxmVzVqdmtYWFBtSUpHeEMyMnduM1ZaenZITzNIR2NMNkgwUGtiTnRraHZ1T3c2N3FTOUZpWkhQZFROeHJTbDVkdFMxNnUwRDlFR1NKQVBuaXJscklyeUlKOEQ3SVN2N0NfRjNEc0x2amRiV3R5LS1DbGxBVmRUV2ItS0dxa0c3d29VbUt3QXcwOXA0ZjNKSUhsQU50Wl9vS3Y?oc=5",
-      "fonte": "Exame",
-      "publicado": "2026-12-16T14:54:41+00:00"
-     }
-    ],
+    "contexto": [],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "nasceu negocio passa",
-      "link": "https://www.tiktok.com/search?q=nasceu+negocio+passa"
+      "termo": "caminhao num casal",
+      "link": "https://www.tiktok.com/search?q=caminhao+num+casal"
      },
      {
       "rede": "Instagram",
-      "termo": "#nasceunegociopassa",
-      "link": "https://www.instagram.com/explore/tags/nasceunegociopassa/"
+      "termo": "#caminhaonumcasal",
+      "link": "https://www.instagram.com/explore/tags/caminhaonumcasal/"
      },
      {
       "rede": "YouTube",
-      "termo": "nasceu negocio passa",
-      "link": "https://www.youtube.com/results?search_query=nasceu+negocio+passa"
+      "termo": "caminhao num casal",
+      "link": "https://www.youtube.com/results?search_query=caminhao+num+casal"
      },
      {
       "rede": "X",
-      "termo": "nasceu negocio passa",
-      "link": "https://x.com/search?f=live&q=nasceu+negocio+passa"
+      "termo": "caminhao num casal",
+      "link": "https://x.com/search?f=live&q=caminhao+num+casal"
      }
     ]
    },
@@ -2094,8 +2058,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "saint brasil quimicos vai gobain",
-    "busca_social": "saint brasil quimicos",
+    "busca_contexto": "brasil sua construcao saint gobain",
+    "busca_social": "brasil sua construcao",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -2109,28 +2073,59 @@
       "publicado": "2026-12-20T12:50:20+00:00"
      }
     ],
-    "contexto": [],
+    "contexto": [
+     {
+      "titulo": "Comasp define ações para 2027 - Sinduscon-SP",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxMzZOSURTNktIYUNSeWxabU1aWENqUklIMDc4LThMWWpxcG1FLUZLNEJXdjBCdkxkYTE5S0Z3Ukpid01tNGRNRVVhLU1lNTRMTHZzMzBBYy1vb3R5anJRWkZVOWh2eVlw?oc=5",
+      "fonte": "Sinduscon-SP",
+      "publicado": "2026-12-02T08:00:00+00:00"
+     },
+     {
+      "titulo": "Após 75 anos no Brasil, multinacional francesa fecha sua única fábrica e encerra toda a produção no país",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOHQtWlJDc0pLYzYtM0xYN1NQRUV0ZkFza1BpbHBRZGR3TjgtNkQ2VVZNSXdxbEhrd3M4dGRLS2Zyb0xQeVQ0YW9yaTg1Q3E2dUxCd2RPWVhtQlhVRXdsQTNJT2E5NXYtd2dDeGZ1NTk4c0RxcU9IOGtvUVpuY0cwWndyOUxzb1JEMHpUUVpqb0g4TmFWVjJiTFlHXzZDSUlGTHNKOVdQc0I?oc=5",
+      "fonte": "Portal Tempo Novo",
+      "publicado": "2026-11-23T08:00:00+00:00"
+     },
+     {
+      "titulo": "Conexão CBIC: segmentos apostam em futuro com industrialização, formação e atração de mão de obra - CBIC",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVFhYZE1ZY1VObGhubGppUTYtQ2ZXZkZEUFJhaTBDUVlaVF9nVVpNUVBFd0xvYldzWVlMd3hHcFd5VklIcjNPRjVUZ2YxLTQzUVpxNDZFcTQ5ZWs5WXFma2lKUWgwZ2IwT0V6UHBPLWxBeWxCZm5SLUpMNE81WVF0VGhTUS1OU1BfUWVUVEdTdkdIc1ZvelVabThQQ0dQTi1zdTRFRzNjVWNpa3BzRFNPNFFxMUpWdHM?oc=5",
+      "fonte": "CBIC - Câmara Brasileira da Indústria da Construção",
+      "publicado": "2026-12-01T08:00:00+00:00"
+     },
+     {
+      "titulo": "PAM amplia funcionalidades em tubos de ferro fundido",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNzJmQm5PR0FiNTJjQ0pGVkg2WDNEajVWNzBlRW82WHVzc3pGV1Q1RmVDZkhGb0dYWWtXT2V2bVVDbDB0WlA5Skp3d2lmZGR3N2tfenFEbVFXbkpleWlyWnhmMHJVb3UxUU9vaVRhZmRFOUJxR3JGVlVscWo5djVHSm1ZUm1BVjRaNm40bU81dlBKQ1FERUxYZ05pV2Y1Ukh1dHlZajZ4dDhoS1FIWC1yTEkyN28xSjNFQTZDadIBywFBVV95cUxQbVU1Y2l3aWM4Qkswa2RSQTJRRFdJd1NiZUNpSTR3WElmdXQ5NjJHMTFTZlh6UHlaajR2NWVselpEenZCd3BwRU4wX2VTXzkzMWFFQVhnTklfSW5EU1ZyWEZnSTBHVkJpcWNOemdCdlhOc0dKdWN1RkllbzJGX0dkZGFyX2hyMnZVTDF4djFZdF9ZdDNoM3J5VDNneWcxd20tbVIxMklkdDR0eHNiMEZCNkxvaS1LU0RVUFJTLUhFUkRjQUhnbDVBVXB2cw?oc=5",
+      "fonte": "Valor Econômico",
+      "publicado": "2026-11-23T08:00:00+00:00"
+     },
+     {
+      "titulo": "77% das empresas francesas planejam investir no Brasil nos próximos três anos, mostra estudo",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSnRoaDBBY2JOcWJPTmVRZWk0alhsRWlacXRINEdaSXZRazNyLXJmenFoOGtIbWNLbEJWWGx2WXphbGplRFJkVURVbzF4TFktNWRWa3dYd2d3Snp5R1NsWW9fVE5OWndwbzJXOVExRjZUb19FckEzeEpWME1UWjRmSHYtRmxFX0JJWGJOdmpLa0NfUWZEZHVkaC1mRWdnNExQMklhMjhvWVBjTVVSbDhEOUF6N3Fpdw?oc=5",
+      "fonte": "Exame",
+      "publicado": "2026-11-30T19:49:41+00:00"
+     }
+    ],
     "videos": [],
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "saint brasil quimicos",
-      "link": "https://www.tiktok.com/search?q=saint+brasil+quimicos"
+      "termo": "brasil sua construcao",
+      "link": "https://www.tiktok.com/search?q=brasil+sua+construcao"
      },
      {
       "rede": "Instagram",
-      "termo": "#saintbrasilquimicos",
-      "link": "https://www.instagram.com/explore/tags/saintbrasilquimicos/"
+      "termo": "#brasilsuaconstrucao",
+      "link": "https://www.instagram.com/explore/tags/brasilsuaconstrucao/"
      },
      {
       "rede": "YouTube",
-      "termo": "saint brasil quimicos",
-      "link": "https://www.youtube.com/results?search_query=saint+brasil+quimicos"
+      "termo": "brasil sua construcao",
+      "link": "https://www.youtube.com/results?search_query=brasil+sua+construcao"
      },
      {
       "rede": "X",
-      "termo": "saint brasil quimicos",
-      "link": "https://x.com/search?f=live&q=saint+brasil+quimicos"
+      "termo": "brasil sua construcao",
+      "link": "https://x.com/search?f=live&q=brasil+sua+construcao"
      }
     ]
    },
@@ -2145,8 +2140,8 @@
     "ganchos": [],
     "perguntas": [],
     "hashtags": [],
-    "busca_contexto": "balneario metros vizinha gigante vesperas",
-    "busca_social": "balneario metros vizinha",
+    "busca_contexto": "balneario natal vizinha metros vesperas",
+    "busca_social": "balneario natal vizinha",
     "empresa": "",
     "raio_x": {},
     "estrutura_video": [],
@@ -2165,105 +2160,23 @@
     "buscas_sociais": [
      {
       "rede": "TikTok",
-      "termo": "balneario metros vizinha",
-      "link": "https://www.tiktok.com/search?q=balneario+metros+vizinha"
+      "termo": "balneario natal vizinha",
+      "link": "https://www.tiktok.com/search?q=balneario+natal+vizinha"
      },
      {
       "rede": "Instagram",
-      "termo": "#balneariometrosvizinha",
-      "link": "https://www.instagram.com/explore/tags/balneariometrosvizinha/"
+      "termo": "#balnearionatalvizinha",
+      "link": "https://www.instagram.com/explore/tags/balnearionatalvizinha/"
      },
      {
       "rede": "YouTube",
-      "termo": "balneario metros vizinha",
-      "link": "https://www.youtube.com/results?search_query=balneario+metros+vizinha"
+      "termo": "balneario natal vizinha",
+      "link": "https://www.youtube.com/results?search_query=balneario+natal+vizinha"
      },
      {
       "rede": "X",
-      "termo": "balneario metros vizinha",
-      "link": "https://x.com/search?f=live&q=balneario+metros+vizinha"
-     }
-    ]
-   },
-   {
-    "id": "28e52bfd3c",
-    "frente": "STARTUPS",
-    "titulo": "Empresa de saúde de R$ 360 milhões quer encurtar caminho entre dúvidas no ChatGPT e o médico",
-    "resumo": "",
-    "por_que_importa": "",
-    "nota": 4,
-    "angulos": [],
-    "ganchos": [],
-    "perguntas": [],
-    "hashtags": [],
-    "busca_contexto": "chatgpt duvidas 360 milhoes encurtar",
-    "busca_social": "chatgpt duvidas 360",
-    "empresa": "",
-    "raio_x": {},
-    "estrutura_video": [],
-    "primeira_publicacao": "2026-12-20T12:03:50+00:00",
-    "ultima_publicacao": "2026-12-20T12:03:50+00:00",
-    "materias": [
-     {
-      "titulo": "Empresa de saúde de R$ 360 milhões quer encurtar caminho entre dúvidas no ChatGPT e o médico",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT3dSclZlRUptSGZza19sZmlTZHJYM05BZENTenNfbUVzMVJuaV9BdE54TC0tSUttOVJxRmpFbzZMd2pZXzNvb3lZTjhJLWhKMHBZamJaaW5MVEt5MFNtdHhnTGpfRmNDMHlsbFBzemc2d3p3cmQ3dG0zbnBrN2cyQjN0MDlsTVhoWW5BRlB4ZjlyQzFRRnJGWE5jVlRMMU9BZTRKMGdMaDFYTUJNaWJtc2xfWGMyTFFIeHg4?oc=5",
-      "fonte": "Exame",
-      "publicado": "2026-12-20T12:03:50+00:00"
-     }
-    ],
-    "contexto": [
-     {
-      "titulo": "Ações da Magazine Luiza sobem 72% em novembro após balanço e aceleração das vendas",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HUGZVMThFSjNWcDAwR29vT0NPR3o2YTRkU1NxSGhINjFrV2hrQjN6Y1Y2WlhHRmljZFJ1OU50enFJOEhPRnR0YVNLUERlYzl3REo2MjZkaV8?oc=5",
-      "fonte": "TradeMap",
-      "publicado": "2026-11-24T08:00:00+00:00"
-     },
-     {
-      "titulo": "Grupo italiano de 2 bilhões de euros, SOL amplia operação no Brasil com duas aquisições",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLXdpZldZZFlTaFZnYmNVRTFINW1CNG5BYlY5SVJUTWxJb21WdkpYeEtoclJDWHRsNEVrX1dld2I2N1I1S0g2cnBUQkw4ekVqcU9NZmRVTlZtZlIwVnZVcVpwTFNWck5VaDhwVXFIT1Jhb2pILWZzMXNhR1lBYlNNaTZ3YldzcjlGWWYxSEE0U25JZ2lSVUl1d0lSMTlPY3EtZkVkT3pJT1FWMk9SRnlZREJEcDFUVWsxM1lyN1hLNTk?oc=5",
-      "fonte": "Exame",
-      "publicado": "2026-12-17T12:04:35+00:00"
-     },
-     {
-      "titulo": "Boletim Cambial (30/11): Euro e Dólar PTAX",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tTUR2RVN1eWM0ZXh4OVlPYUlCRDVYZjJvbzJXMGRLbTl6dFI4ZktNb1hmM0x0Slp4TWhyYTNhR0prTlN0VDFvQURpWDVHWlczdEVhX3lkb1A?oc=5",
-      "fonte": "TradeMap",
-      "publicado": "2026-11-30T08:00:00+00:00"
-     },
-     {
-      "titulo": "O verão tem mais de tudo, menos passagem barata",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPXzUxQ3hXS2V4SjRUYmpPU01ETkFKRGFHUUpKQVFfUmVvOUhYZXV2aHAxejhZTmRoTDlkY0dIaWxOTW5TSnh6Mk1hd3NWb2NWa3JDNEJQbVNtUVMtbVBzRmhBRzNYUV9SMTJNRElVS2g2MjBnODJQYVFteTBFYmgyRg?oc=5",
-      "fonte": "Exame",
-      "publicado": "2026-12-13T10:02:36+00:00"
-     },
-     {
-      "titulo": "A aposta da Cosan ao vender uma fatia menor da Rumo por R$ 3,42 bilhões",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcXl0SVlvUDRwM0lCRmNVX2VqRVBsVlJjZERUSnVsN1VnRENiSzdsRk1ZVDEtU3BMb2NHWHoxUmVmakYwYmxBeWFmcG1FVnNHQVNyb2RmSVBKLVA2amZLVDNMdE1RbUQ4bjY0Uzk1T1BrVVJIZVh6UGtwQnFvRGhienBGcUlaTktxNmpWTnBUMmVHZHJ6cXdJS3RLTnhBTnM?oc=5",
-      "fonte": "Exame",
-      "publicado": "2026-12-09T08:00:00+00:00"
-     }
-    ],
-    "videos": [],
-    "buscas_sociais": [
-     {
-      "rede": "TikTok",
-      "termo": "chatgpt duvidas 360",
-      "link": "https://www.tiktok.com/search?q=chatgpt+duvidas+360"
-     },
-     {
-      "rede": "Instagram",
-      "termo": "#chatgptduvidas360",
-      "link": "https://www.instagram.com/explore/tags/chatgptduvidas360/"
-     },
-     {
-      "rede": "YouTube",
-      "termo": "chatgpt duvidas 360",
-      "link": "https://www.youtube.com/results?search_query=chatgpt+duvidas+360"
-     },
-     {
-      "rede": "X",
-      "termo": "chatgpt duvidas 360",
-      "link": "https://x.com/search?f=live&q=chatgpt+duvidas+360"
+      "termo": "balneario natal vizinha",
+      "link": "https://x.com/search?f=live&q=balneario+natal+vizinha"
      }
     ]
    }
@@ -2274,7 +2187,7 @@
    "nome": "Valor Econômico",
    "frente": "ECONOMIA",
    "ok": true,
-   "itens": 36,
+   "itens": 23,
    "erro": null
   },
   {
@@ -2288,71 +2201,71 @@
    "nome": "Exame Economia",
    "frente": "ECONOMIA",
    "ok": true,
-   "itens": 44,
+   "itens": 45,
    "erro": null
   },
   {
    "nome": "Folha Mercado",
    "frente": "ECONOMIA",
    "ok": true,
-   "itens": 15,
+   "itens": 12,
    "erro": null
   },
   {
    "nome": "Estadão Economia",
    "frente": "ECONOMIA",
    "ok": true,
-   "itens": 38,
+   "itens": 30,
    "erro": null
   },
   {
    "nome": "Bloomberg Línea",
    "frente": "ECONOMIA",
    "ok": true,
-   "itens": 31,
+   "itens": 24,
    "erro": null
   },
   {
    "nome": "Brazil Journal",
    "frente": "ECONOMIA",
    "ok": true,
-   "itens": 11,
+   "itens": 8,
    "erro": null
   },
   {
    "nome": "Google News - Economia BR",
    "frente": "ECONOMIA",
    "ok": true,
-   "itens": 70,
+   "itens": 60,
    "erro": null
   },
   {
    "nome": "NeoFeed",
    "frente": "STARTUPS",
    "ok": true,
-   "itens": 2,
+   "itens": 1,
    "erro": null
   },
   {
    "nome": "Startups.com.br",
    "frente": "STARTUPS",
    "ok": true,
-   "itens": 1,
+   "itens": 0,
    "erro": null
   },
   {
    "nome": "Pipeline (Valor)",
    "frente": "STARTUPS",
    "ok": true,
-   "itens": 5,
+   "itens": 4,
    "erro": null
   },
   {
    "nome": "Brazil Journal - startups",
    "frente": "STARTUPS",
-   "ok": true,
-   "itens": 1,
-   "erro": null
+   "ok": false,
+   "itens": 0,
+   "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Abraziljournal.com%20startup%20OR%20rodada%20OR%20unic%C3%B3rnio%20OR%20fundador%20when%3A3d&hl=pt-BR&gl=BR&ceid"
   },
   {
    "nome": "Exame - startups",
@@ -2365,21 +2278,21 @@
    "nome": "Google News - Rodadas",
    "frente": "STARTUPS",
    "ok": true,
-   "itens": 9,
+   "itens": 8,
    "erro": null
   },
   {
    "nome": "Google News - Unicórnios e aquisições",
    "frente": "STARTUPS",
    "ok": true,
-   "itens": 27,
+   "itens": 25,
    "erro": null
   },
   {
    "nome": "Google News - Expansão e viradas",
    "frente": "STARTUPS",
    "ok": true,
-   "itens": 11,
+   "itens": 8,
    "erro": null
   },
   {
